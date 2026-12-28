@@ -1,6 +1,6 @@
 {
  "id": "tripsdrill",
- "version": 4,
+ "version": 5,
  "name": {
   "de": "Wildparadies Tripsdrill",
   "en": "Wildparadies Tripsdrill",
@@ -29,16 +29,16 @@
    "bytes": 19210
   },
   "species.json": {
-   "sha256": "9ee28b64946713c416b38c64f2c7385d21b1d656c051a02a0047f25f5cab9a7d",
-   "bytes": 263241
+   "sha256": "4309bd700e18fe8ef22b12b073937f9cd9b32ebf4f56e6a7f0581b88a81838fe",
+   "bytes": 269194
   },
   "paths.geojson": {
    "sha256": "4af1917890ad5d2b98bb1641ecb6b048a00e80e235016cdf6d45640aec73c87d",
    "bytes": 24555
   },
   "catalogue.json": {
-   "sha256": "e5eea03ef1633ac8c340a5977b245ff8c0044d266e2a98393e9323edde941fd8",
-   "bytes": 11854
+   "sha256": "51569282f5399495cfbd7b6de43a77b9bc79fb2efdad11e20bf6d0d41d57decf",
+   "bytes": 11865
   },
   "animal-locations.json": {
    "sha256": "d801aa1fb7ddcc330a5e3173372ea6af4a3d08ec58074478e85aa5603e926658",
@@ -67,6 +67,10 @@
   "images/taxon-bubo-bubo.jpg": {
    "sha256": "36567182aedb91f797ba2ce950d0d64d218b34be2f1c559ece44897566cce769",
    "bytes": 745995
+  },
+  "images/taxon-cathartes-aura.jpg": {
+   "sha256": "ce35ec30c20b2df798148c1e0786bb9a8958c54c096a75d6d15a24165ac81fbe",
+   "bytes": 114199
   },
   "images/taxon-meles-meles.jpg": {
    "sha256": "c32d4ddc1f20a453dcc2cd3780ab7ee2ac2ec6245f4ac528c831e1676bd4e8d1",
@@ -212,13 +216,29 @@
    "sha256": "240a2ace0974e9de64ab184ecc0d1430e53442b3bc5bb83603895030dc8a61d3",
    "bytes": 353332
   },
+  "audio/mufflon_es_fact2.m4a": {
+   "sha256": "b0f2a17045fcd04e7feef489f72c567d2b4e314fc06288bcdef615528b5f8fd4",
+   "bytes": 30650
+  },
   "audio/europaeische-sumpfschildkroete_en_fact3.m4a": {
    "sha256": "cd9b73d3240ddd1924a8749a50705bcef3b94c8ea45945a20467f0915c654295",
    "bytes": 19640
   },
+  "audio/koikarpfen_de_fact3.m4a": {
+   "sha256": "19e264a10faad5c5a7fa4aabd68370d2eb2d569857c0f953e65a922ebe58096d",
+   "bytes": 42712
+  },
   "audio/wildschwein_en_fact2.m4a": {
    "sha256": "87e9a247cfe7ccff93e5f37f8b82e2394509be48d7d8418bc498ee657ca1d588",
    "bytes": 45338
+  },
+  "audio/uhu_en_fact2.m4a": {
+   "sha256": "e053cc3583b95711b60df095e897550a06a4ad5e40b0d2a145a9cedcfea77562",
+   "bytes": 33870
+  },
+  "audio/spiegelkarpfen_en_fact1.m4a": {
+   "sha256": "b7ed553a1dd57872faa838519e3b7036bfc84357677a2b717d3a16191b363683",
+   "bytes": 33203
   },
   "audio/weissstorch_en_fact4.m4a": {
    "sha256": "85d47f0caf746926667cbb67f4eafadde82891f1d13621436c2cc85dd7a48640",
@@ -228,9 +248,21 @@
    "sha256": "75123155ad149d175a66cb49411f5f6eced62152538b85833b676c304551d63d",
    "bytes": 36970
   },
+  "audio/honigbiene_de_fact5.m4a": {
+   "sha256": "8da848323805ce1c9ecd7ed8aebbc97df1ce1e2f7995140189d3f95b97bcbedb",
+   "bytes": 34626
+  },
   "audio/waschbaer_es_fact2.m4a": {
    "sha256": "db10e9d8ac9c806e8fb18e033d002883ec9f2d1c4b9ad9a83b03aa566e7f252a",
    "bytes": 22469
+  },
+  "audio/truthahngeier_en_fact3.m4a": {
+   "sha256": "27bd3bb3d275921770bc347fa6be68e3e9a25417e819f6606c21798575d6a556",
+   "bytes": 39360
+  },
+  "audio/mandarinente_es_fact5.m4a": {
+   "sha256": "53abd4ffbcf3e3001856c02d67d4774bac2d96d44fd39f52fa5364c9cbdfdc7d",
+   "bytes": 28581
   },
   "audio/weisskopfseeadler_de_fact1.m4a": {
    "sha256": "d7428e21ea87382358e672a401b4d4f79bd0d1ce635a0835fa0350e2f872fabd",
@@ -240,9 +272,25 @@
    "sha256": "af8f55bf4ecb88f3426c36c9cf1180b5f4183525b3237d865ac258eda5cc7124",
    "bytes": 36838
   },
+  "audio/schopfkarakara_en_fact2.m4a": {
+   "sha256": "94a5167a5b0ba9ff9f6561fdab856c508c1ae3b98d0a6a309ed7b836675a1d81",
+   "bytes": 35214
+  },
   "audio/wildschwein_en.m4a": {
    "sha256": "96db744466027491946ba51a1abbe9d75599888a7fc19c68365e1d125861dc96",
    "bytes": 252638
+  },
+  "audio/frettchen_de_fact2.m4a": {
+   "sha256": "7eb4d98a4b248bc1f90e2d096b159ed997a46a57c32124f0fc0afc53bd0f55b6",
+   "bytes": 34306
+  },
+  "audio/ouessant-schaf_en_fact5.m4a": {
+   "sha256": "dab32e5f06f0ff0ae75e915220c7595fdcc8144cdc9fe8cdd381cccd6169ea4f",
+   "bytes": 32079
+  },
+  "audio/europaeischer-dachs_de_fact3.m4a": {
+   "sha256": "50d94e14892a9229e12128208fb0f26d0de589d90fccf388cfb11c78bcafb379",
+   "bytes": 45495
   },
   "audio/zwergziege_es_fact5.m4a": {
    "sha256": "0ffce805b66de5c6f3c0239001ce6d3053fa939f2865fa00faef421a21619bee",
@@ -260,9 +308,25 @@
    "sha256": "20969e712bf4539729257f7cadd2ab3ebddd699dea2f932ba495760192237bc4",
    "bytes": 35817
   },
+  "audio/europaeischer-dachs_de_fact2.m4a": {
+   "sha256": "22ceb1676a4115fb13eb802b59ae92f42e4020910e23d5fad213608fbba6ac94",
+   "bytes": 51738
+  },
+  "audio/frettchen_de_fact3.m4a": {
+   "sha256": "3813c1e07cd2f13fdd610d95b8cc9f9cba92e8d2b7ac0f8d61de69e9269b3194",
+   "bytes": 46730
+  },
+  "audio/ouessant-schaf_en_fact4.m4a": {
+   "sha256": "ccc00edbef401c4013d7d0db4ffbc995e0f9c5c1b150d2cc84cda698d74597af",
+   "bytes": 35630
+  },
   "audio/zwergziege_en.m4a": {
    "sha256": "befb5bd49ed908c920317627b65d12e6d4794d390718f04753fd4c81a9e9964f",
    "bytes": 208786
+  },
+  "audio/schopfkarakara_en_fact3.m4a": {
+   "sha256": "674d5ea0305949a03f29a13b97093497ac3a0fbf3748564a564ab39325b49d75",
+   "bytes": 44376
   },
   "audio/wildkatze_es_fact1.m4a": {
    "sha256": "8891083a09c5459bc5fcfe9fada8af9245151124711359cf475e38ebe5a4f13e",
@@ -280,9 +344,25 @@
    "sha256": "089ba20075dff4c1f445d185b47f8642492695ec0986ef6956121e8e91079c96",
    "bytes": 255268
   },
+  "audio/mandarinente_es_fact4.m4a": {
+   "sha256": "6c6f02b511111e9f90331935885b92d3beadc249747e9a82482cd78f694ecf40",
+   "bytes": 27107
+  },
   "audio/braunbaer_de.m4a": {
    "sha256": "1e191e7015dcb10794784645ddb682f3d1cd8334f8ada4be5351fbba1404f000",
    "bytes": 248838
+  },
+  "audio/mufflon_de.m4a": {
+   "sha256": "1363ddd1ed4bd1747423e7dec7153ff14b6a3d1c18950e610fe7d03d6568e3d1",
+   "bytes": 266174
+  },
+  "audio/graugans_en_fact1.m4a": {
+   "sha256": "dd51cd8b71e8d3c1e801cdd42161757a5ee455738bbba4baa6054057e33d7f42",
+   "bytes": 43959
+  },
+  "audio/truthahngeier_en_fact2.m4a": {
+   "sha256": "345c15b9ad3256a71a238c885eca2294f4a5c1471f710f3de79d0be1495deb3e",
+   "bytes": 26664
   },
   "audio/zwergesel_es_fact1.m4a": {
    "sha256": "f5b83ffe445d6560911f9c2bade82e686ca1af487900020517a3d0a8d0ba30de",
@@ -316,17 +396,41 @@
    "sha256": "401e73da0d6f34582b2393ea3ba321116aed340cb3ad01a51723561cf5d0210c",
    "bytes": 28508
   },
+  "audio/frettchen_es.m4a": {
+   "sha256": "03be89464ff4e86c00c041102d91d4233b710c83afa5a2097d2159e354b9cfc5",
+   "bytes": 207274
+  },
   "audio/wildschwein_en_fact3.m4a": {
    "sha256": "c15e2e9002f18684f4e3e27ee286b206fa2cba1ab88425d69105232f1022470c",
    "bytes": 37263
+  },
+  "audio/koikarpfen_de_fact2.m4a": {
+   "sha256": "e5c8397987cc6cea24a480d6954b6c38880ca186e710e6877b80c02ba1e6cd85",
+   "bytes": 35259
+  },
+  "audio/andenkondor_de_fact1.m4a": {
+   "sha256": "82febc13a0db153f6288baa8c01ea42c699f6df72263a9a7ce907b53da0770bd",
+   "bytes": 24762
   },
   "audio/europaeische-sumpfschildkroete_en_fact2.m4a": {
    "sha256": "503b0078895fd31c728d6bc686e3d02b9ea079b1bbc7dc702283b3d42d932e25",
    "bytes": 25102
   },
+  "audio/mufflon_es_fact3.m4a": {
+   "sha256": "1c50045ae59587681ca8eadb09520e817cb481170a98478a149cfe12134067df",
+   "bytes": 49567
+  },
+  "audio/europaeischer-dachs_en.m4a": {
+   "sha256": "676fbc8caf441aa13a4df69cb1bf4b43ba7f985b8c4ca06ae421b72cb28950e6",
+   "bytes": 215383
+  },
   "audio/europaeischer-fischotter_en_fact4.m4a": {
    "sha256": "042c95eb3b7f3517d1e87512ead32ae317e151772439e1e1aa843bf64ddcb21d",
    "bytes": 22946
+  },
+  "audio/mufflon_es_fact1.m4a": {
+   "sha256": "06af748126cf751b62c89392eb40ae6b67bf9dca4496a271b90ada7a5dbe35bf",
+   "bytes": 40337
   },
   "audio/auerochse-rueckzuechtung_en.m4a": {
    "sha256": "dfea23eee3d7b00f817d3140679a22b47c58fd065b620e171899b4d9f452ae4f",
@@ -336,6 +440,10 @@
    "sha256": "0dc2674dd8a6b86c9f09b55ae1f9b6cc6bde8fb9bf96a317e996e90e96836868",
    "bytes": 39070
   },
+  "audio/andenkondor_de_fact3.m4a": {
+   "sha256": "fb3534d93b5be83fd32de6aad2c20b6fce5766248f217eb4b25c10f15394bcc8",
+   "bytes": 49873
+  },
   "audio/wildschwein_en_fact1.m4a": {
    "sha256": "2e8d5c0a1a5783ce27c75a62375093b5f1190d086d3bc85ababadb975ee726a7",
    "bytes": 34023
@@ -344,9 +452,21 @@
    "sha256": "d1d5ce81b3255f6f886cdc3ab06bfed671e8484c3427353abac3abafeafb1dbd",
    "bytes": 29946
   },
+  "audio/wuestenbussard_en_fact5.m4a": {
+   "sha256": "ad0e0bbebca8b778e027f90514b50b822222e31db3add0aa5026bb6a99aa8276",
+   "bytes": 24818
+  },
+  "audio/spiegelkarpfen_en_fact2.m4a": {
+   "sha256": "237a4ede4f632743641ed0bc38d09ad2deed5ad01cf477e8422d4cbcbf554450",
+   "bytes": 30429
+  },
   "audio/braunbaer_de_fact4.m4a": {
    "sha256": "578bb7972b9cdee4bd44f151f3732d100f20c0883af657f2220aa6f9920999f3",
    "bytes": 29429
+  },
+  "audio/andenkondor_de.m4a": {
+   "sha256": "d503cfe3da536dded19d3b85b2495bf7e2192e128d7aa9f54536176e6b9aaa9d",
+   "bytes": 263404
   },
   "audio/zwergesel_es_fact3.m4a": {
    "sha256": "e6447670d5e6ea264be9f0e4e31b9b9be9d4d02afd06aeef9099dcb27c6c4e26",
@@ -355,6 +475,14 @@
   "audio/waschbaer_es_fact1.m4a": {
    "sha256": "263bde715d023b8483f0f3aaa2e87e9c60587f9c17cc610dba5d92a54e165e71",
    "bytes": 32787
+  },
+  "audio/spiegelkarpfen_de.m4a": {
+   "sha256": "6e81998cb2a3670cee6479da0c4296d61d4f877f56ce66a3ab769e11df98ac2a",
+   "bytes": 239913
+  },
+  "audio/graugans_en_fact3.m4a": {
+   "sha256": "c599ef5eb5a9cd50f446efbff8b5ecac2da2dbec444c5181bbf8825505780cb3",
+   "bytes": 42590
   },
   "audio/rotwild_de_fact1.m4a": {
    "sha256": "580920e0a5f2e03f49f2b9b4141a5d14c4f1c7b38d881f06918b84ee0c21f407",
@@ -368,13 +496,33 @@
    "sha256": "1c1533e2436b8b526084c177edeedebdc74483380cc2417cfa3b3c4c02c754f4",
    "bytes": 27993
   },
+  "audio/honigbiene_en.m4a": {
+   "sha256": "e645edc4c78aeb7c545b2d4c081a96974840e9d9d6eed2547ca2316b13ed69a4",
+   "bytes": 227817
+  },
+  "audio/truthahngeier_en.m4a": {
+   "sha256": "a8360aab30699ffdc2d5769c6a35390bbb0d01ef4aa0eb2c5bf53509ef424781",
+   "bytes": 229532
+  },
   "audio/wildkatze_es_fact3.m4a": {
    "sha256": "a0aa25d28b49af6a08ad108fb1dfccba6f7d57b7654db3ae5d849e9b51fcf01f",
    "bytes": 25239
   },
+  "audio/schopfkarakara_en_fact1.m4a": {
+   "sha256": "75d6eeb77144762c366c35abbdeb2a3d6f02f5606597cc9a6eb594f07cc189a7",
+   "bytes": 48791
+  },
+  "audio/sperbereule_de_fact5.m4a": {
+   "sha256": "af6da613f4c31262459c7ecefe98a21f6ac2fc5d3bab0c4a66abcffd7101b383",
+   "bytes": 44441
+  },
   "audio/europaeischer-wolf_en_fact5.m4a": {
    "sha256": "717e90246c5a66506cb4d135cc141d802122e36b1c5f0b1dc40299232e6421af",
    "bytes": 49734
+  },
+  "audio/frettchen_de_fact1.m4a": {
+   "sha256": "b204da8c7f8ee32844062e99da437dc2d104571fbc709ca51eb9c4c1e83d1d19",
+   "bytes": 39232
   },
   "audio/schwarzstorch_de_fact2.m4a": {
    "sha256": "bacb1a05ba2a31d4d0760e67122ba7fb33c00bb99e69885cabf89af9605c7809",
@@ -388,6 +536,14 @@
    "sha256": "f34b62bc5ce51dbe9c77d75778673b95f8620304b0425d914817e5545a6adbf6",
    "bytes": 41575
   },
+  "audio/europaeischer-dachs_de_fact1.m4a": {
+   "sha256": "c5f3e7278a54c6f24784367d0629fe44a8f75054df0fae908b2b8b3727b2b5ed",
+   "bytes": 57592
+  },
+  "audio/sperbereule_de_fact4.m4a": {
+   "sha256": "bb12532a953c9298922887277682e5790d93b1159f818e82d167190b5058411a",
+   "bytes": 21935
+  },
   "audio/wildkatze_es_fact2.m4a": {
    "sha256": "6c179c58edf9abccadf20f5b0429a736e1d7aebec40b3e2c77f6a4768d1b5f54",
    "bytes": 26966
@@ -399,6 +555,14 @@
   "audio/weisskopfseeadler_de_fact3.m4a": {
    "sha256": "980f75a42aef94aa0c5b5c535f08b345ed73f4382c49d50b1bf26bc925000f27",
    "bytes": 33517
+  },
+  "audio/graugans_en_fact2.m4a": {
+   "sha256": "9d8c408be8f0b030db47bce49a8555f9351a1d4aa34f0bcaee7b720b9ba111ed",
+   "bytes": 32148
+  },
+  "audio/truthahngeier_en_fact1.m4a": {
+   "sha256": "56e09902ea946e31822b95a8f70355b830a7bc36f4884c685d7de386dcacb4b2",
+   "bytes": 38984
   },
   "audio/zwergesel_es_fact2.m4a": {
    "sha256": "4dcb5c664eb9e371fcd4dffdf1c972853c7f7f3c9731bb0992f1b0a42fec1903",
@@ -412,13 +576,29 @@
    "sha256": "6136a5191ce0916ebb6d06e55e72cea30f925e8b1dc8cff0c823fc74fbf94d6e",
    "bytes": 47213
   },
+  "audio/spiegelkarpfen_en_fact3.m4a": {
+   "sha256": "540f3f6a92b5c3a5262bce01ebfd977622af35f4a85b11c1006b482f1da81fd8",
+   "bytes": 43622
+  },
+  "audio/wuestenbussard_en_fact4.m4a": {
+   "sha256": "af231c94f4f064422182fc7b93fa14ea8a66299c02841bc43b7fc53a9b9ab1c9",
+   "bytes": 32612
+  },
   "audio/europaeischer-wolf_es.m4a": {
    "sha256": "5855725eb9330c8ebb78410d68824868f298633754f42f3afc4ce6867c211258",
    "bytes": 298731
   },
+  "audio/andenkondor_de_fact2.m4a": {
+   "sha256": "6907ef898fceb04ab6a388d5bc642847ac424c6ec6d938df50fd3fc8a454d986",
+   "bytes": 43014
+  },
   "audio/dybowskiwild_es_fact4.m4a": {
    "sha256": "191ef80c0c1a305b554ba33366009bdfc88e11e6771440bd8e14304fb2c6aea7",
    "bytes": 31468
+  },
+  "audio/koikarpfen_de_fact1.m4a": {
+   "sha256": "d084a0e6eee72c958a2c8413e1aef3e4b217142d483fd4befd7c382b957a8598",
+   "bytes": 34773
   },
   "audio/europaeische-sumpfschildkroete_en_fact1.m4a": {
    "sha256": "eaa1d7bf7a5e7710bc0af123fce440992913fa16d8e9035706223029a34f9920",
@@ -427,6 +607,10 @@
   "audio/europaeischer-fischotter_en_fact5.m4a": {
    "sha256": "c56ccff0860141d7490a3cf1b8b2fd69fc87898f3570701935093de0351bbda9",
    "bytes": 39985
+  },
+  "audio/mufflon_es_fact4.m4a": {
+   "sha256": "1f1bcd430f211cf4a01898b7b2e72fd4f1b4d7cd3943674fd7c791b5c0bbaaea",
+   "bytes": 36092
   },
   "audio/europaeische-sumpfschildkroete_en_fact5.m4a": {
    "sha256": "9146242a9d76eb88bbc2206bd1a78a86017dbd01b21b327fe92e581a482caff9",
@@ -444,6 +628,14 @@
    "sha256": "a43a05070673cc30180479910721665b8aea500d973a627a43033a64b08d6323",
    "bytes": 41220
   },
+  "audio/koikarpfen_de_fact5.m4a": {
+   "sha256": "ce54d01321f108ff2abe3d2787b7b22c0d3acd35e60e951772d5b57349529648",
+   "bytes": 30038
+  },
+  "audio/uhu_en_fact4.m4a": {
+   "sha256": "b7700e8d05a8d3d7acd46ad7656b1da9af4ec79d9b7b0d366efd70c767a6aec0",
+   "bytes": 53306
+  },
   "audio/braunbaer_de_fact1.m4a": {
    "sha256": "8c14a3cc581b4f56e9bef8d23f5ea715b0150bf4ce4fa5b6739952957f7a755f",
    "bytes": 43559
@@ -460,29 +652,81 @@
    "sha256": "a54193ba97d3c05a12f2383c20e1349f8e35417232aaa985b7a87dbf485cc217",
    "bytes": 33126
   },
+  "audio/mandarinente_es_fact3.m4a": {
+   "sha256": "a249ba03478b3c507298d4e2eb12bfe7977bb5ba6a05bfe86198e49174a408ac",
+   "bytes": 30933
+  },
   "audio/weisskopfseeadler_en.m4a": {
    "sha256": "a7da92167a7fdabc845edee23828b0eb83d8ced4c5eba88d5c4ea60256951a60",
    "bytes": 191303
+  },
+  "audio/andenkondor_es.m4a": {
+   "sha256": "c3880fbfbd0273b8c342b35e0afb8b5aa5b62677c127c115d473edef88b8beb6",
+   "bytes": 259715
+  },
+  "audio/truthahngeier_en_fact5.m4a": {
+   "sha256": "5d4452fd18bdfd5bba0db1f07c16910d3c838a7a8bb4b1099205a0e38139447d",
+   "bytes": 32686
   },
   "audio/waschbaer_es_fact4.m4a": {
    "sha256": "e818c023a7f1bfb5720bfcda1dffafac12f76c85dc1a7c6d6ea748b33f33f4c6",
    "bytes": 42861
   },
+  "audio/spiegelkarpfen_es.m4a": {
+   "sha256": "d1626a09c99a85758c2d57c5fcc4bf2cb12b1121caa11e4ff87801468a68e772",
+   "bytes": 260478
+  },
   "audio/rotwild_de_fact4.m4a": {
    "sha256": "7927815fa4ae9d4c31747fd4a2718118a6ff952e310582dd74b0265ce2d1b831",
    "bytes": 35074
+  },
+  "audio/schopfkarakara_en_fact4.m4a": {
+   "sha256": "904b293b86f0af1d21c9b8ff498780180b6eb658387bc8e6c2177d37c96774c7",
+   "bytes": 43427
   },
   "audio/zwergziege_es_fact3.m4a": {
    "sha256": "371e8926561282f43e793320373f7073b77cc40687d05660b00057ae5fe78bed",
    "bytes": 53809
   },
+  "audio/europaeischer-dachs_de_fact5.m4a": {
+   "sha256": "8888149dd80774ff906e5687bebd2ae8f3293a4b9ff0a2bb6ebf072499077a74",
+   "bytes": 54600
+  },
+  "audio/frettchen_de_fact4.m4a": {
+   "sha256": "920401c77b35adfbef58347dd76a7758220b4b7ce64ab12382ca367bf209959c",
+   "bytes": 59488
+  },
+  "audio/ouessant-schaf_en_fact3.m4a": {
+   "sha256": "eb5128619fc8a580cae9b3b695e4658228d6c9d67798b7045311230deca95777",
+   "bytes": 37876
+  },
+  "audio/frettchen_de_fact5.m4a": {
+   "sha256": "09ca01bb98bec14a55401468315d2c86c413033658b8f93910af4b3d9b1a9fef",
+   "bytes": 46799
+  },
+  "audio/ouessant-schaf_en_fact2.m4a": {
+   "sha256": "6dbcb8a41d56b96e49d843efbb2254bd3327b80cc2cd779876b25aa1bd36d6ad",
+   "bytes": 38539
+  },
   "audio/europaeischer-wolf_en_fact1.m4a": {
    "sha256": "8f09872c161ef8c6ff8d63cb5a80e9e6572e7cb02c86529d950e8390bfa1b9a5",
    "bytes": 30898
   },
+  "audio/europaeischer-dachs_de_fact4.m4a": {
+   "sha256": "d6928e39e14103e9a1b78b1a8d33d9a88ae95407ba2a4899a85bf16ca4849d83",
+   "bytes": 43387
+  },
   "audio/zwergziege_es_fact2.m4a": {
    "sha256": "c7b01a11e06fac07b3529459e3d1e74d817093c753256edce7cf23514e3b957e",
    "bytes": 46059
+  },
+  "audio/schopfkarakara_en_fact5.m4a": {
+   "sha256": "b492a47cf6835e3123b24148c4021510b0fa495a26e4a1f56f739e75902709f8",
+   "bytes": 54231
+  },
+  "audio/sperbereule_de_fact1.m4a": {
+   "sha256": "14f06f056aaf7d12fc38d3105098a8bb46b201994fb8e2ea7bccde23c4478041",
+   "bytes": 21978
   },
   "audio/rotwild_de_fact5.m4a": {
    "sha256": "cd608f7111c497e6468e00acbe95042c3617c4765778baa77ef22a9d6a5181ed",
@@ -492,6 +736,14 @@
    "sha256": "a21c1a5df91691e98091a37da80e8de818cff1c9bd8d9a402f34f044d39aabf4",
    "bytes": 29041
   },
+  "audio/truthahngeier_en_fact4.m4a": {
+   "sha256": "1558dd7b4c6b4f27f181a78771acb46f860a68db1d3e8a680512f61a06fe5769",
+   "bytes": 28905
+  },
+  "audio/mandarinente_es_fact2.m4a": {
+   "sha256": "26f32b300e8165527d4caed5d4592015e17a41cb331b23c0250c358d14bcb5c3",
+   "bytes": 34801
+  },
   "audio/weissstorch_en_fact3.m4a": {
    "sha256": "afd5b9fab760c8a214cad9b792f002c5e665d94899df7ce22a99392605871fee",
    "bytes": 26459
@@ -499,6 +751,18 @@
   "audio/luchs_es_fact2.m4a": {
    "sha256": "f94693e4864ff307db3e477b8a37f582542b8691bb3f3ce41b066c27576569e8",
    "bytes": 27882
+  },
+  "audio/honigbiene_de_fact2.m4a": {
+   "sha256": "db4f4c0b4639890e091792a914b329b584cf43a81461cf7a79b0bc3c1966c44c",
+   "bytes": 84697
+  },
+  "audio/wuestenbussard_en_fact1.m4a": {
+   "sha256": "0f8d699e44c6a7479d354bab2576f25034106eb62ca9aec1e2d3f1ed8f25f49b",
+   "bytes": 22353
+  },
+  "audio/uhu_en_fact5.m4a": {
+   "sha256": "e177d8aca9938ab117e1934e0c9089b1bbbb09a25c943325bc55ac9477645ec4",
+   "bytes": 33962
   },
   "audio/europaeischer-wolf_de.m4a": {
    "sha256": "06de39a57e2c89668270eb174ee2365ace7c38420cb770e66ce69e0203451da4",
@@ -508,6 +772,10 @@
    "sha256": "c4baca09239d73fc4243bf2499883c6240bbe6032b47e2b07dd5ff906c5e4f8a",
    "bytes": 31022
   },
+  "audio/koikarpfen_de_fact4.m4a": {
+   "sha256": "49eda120c35bdf2e4e15ebe4447e8641b3c947bdea631a90fcc97d524f1806e7",
+   "bytes": 52945
+  },
   "audio/wildschwein_en_fact5.m4a": {
    "sha256": "15a64bd0c8212659f7a9e2a36f396d20b2964cba35cf9e79d4903140200c1393",
    "bytes": 29372
@@ -515,6 +783,10 @@
   "audio/europaeische-sumpfschildkroete_en_fact4.m4a": {
    "sha256": "1b8ce3bce5036ab649808346ee48ee5f08c5b531f41f1b4c3ccc4a94bbe5d65a",
    "bytes": 30912
+  },
+  "audio/mufflon_es_fact5.m4a": {
+   "sha256": "a4a2475f22b2177a27f74230fca93a30d86f7fb1d8f3513e2fc784efe9e59abb",
+   "bytes": 43553
   },
   "audio/luchs_en.m4a": {
    "sha256": "e0457353d51c9cb63b2f30c322cbf3d5e8631b4eeed5ce7178b1b5ae0f2549f7",
@@ -524,9 +796,21 @@
    "sha256": "9fa2707ac5c7f5919bdd4e1ae7a9c937a6d1d07c1a2e4035b33f3d6241343d97",
    "bytes": 43402
   },
+  "audio/andenkondor_de_fact5.m4a": {
+   "sha256": "c9c0acfe46bda6c470552a34db776fe4a6752dcdfa3d128fcbe403402517f820",
+   "bytes": 18844
+  },
   "audio/dybowskiwild_es_fact3.m4a": {
    "sha256": "0f5225e4c178324c238f06a8f84f756a754b0c9b2d6ab7560fe58fa4677857b0",
    "bytes": 47177
+  },
+  "audio/spiegelkarpfen_en_fact4.m4a": {
+   "sha256": "7eb8c2b30c0370a14d0fc31da543ab056a972d58186f402bf1675762f38383bc",
+   "bytes": 45410
+  },
+  "audio/wuestenbussard_en_fact3.m4a": {
+   "sha256": "25f2319442a9cfef0f439eaac5d725fe7f545dcad0b44709df59658dbb6114ea",
+   "bytes": 18282
   },
   "audio/braunbaer_de_fact2.m4a": {
    "sha256": "ea624bbad252afe6f51e9ae6e4d92a9eaa4c1f0d3dd87a1d85a02e0ad692de6c",
@@ -535,6 +819,10 @@
   "audio/weissstorch_en_fact1.m4a": {
    "sha256": "5a8f933a52542ae33631c47d5f0268b542776c855bbf492b84465a7bd4ba96f5",
    "bytes": 34316
+  },
+  "audio/graugans_en_fact5.m4a": {
+   "sha256": "9a57223d82f4ec3d4f7688d8e7036462871fce313526f3257ecf96b42329b038",
+   "bytes": 43915
   },
   "audio/zwergesel_es_fact5.m4a": {
    "sha256": "8569e89fd614dd5cca5c436d1889e0ef7feecc4ad67db9617dcbcac8eaa1b63e",
@@ -552,6 +840,10 @@
    "sha256": "967a27f49e3df4e53257771846ed45e3efa6bc78580d877154347164a30ef4f0",
    "bytes": 33824
   },
+  "audio/sperbereule_de_fact3.m4a": {
+   "sha256": "16ceb8b2067a76513bc836aad568a9cfe22c8f820d1ac56958daec4e35e9331e",
+   "bytes": 34742
+  },
   "audio/schwarzstorch_de_fact4.m4a": {
    "sha256": "ccb2b0c5d75e6fd50d4e7a635a366df8973d08360cb226522ef8fc34b6c8cc08",
    "bytes": 21529
@@ -564,6 +856,10 @@
    "sha256": "2e26c6bb1883628afd37d3a186405196428d30473078ea8a2358e2fd4c460e75",
    "bytes": 215867
   },
+  "audio/ouessant-schaf_en_fact1.m4a": {
+   "sha256": "ae1b8339eb4b4f74536e20df14efd7d8085ec97bbc8ee222bcfe764500b5440b",
+   "bytes": 37738
+  },
   "audio/europaeischer-wolf_en_fact2.m4a": {
    "sha256": "18b811677e4ab4246f12f95b3daf78d84c1b693f61fca54b7dc59df6af83f221",
    "bytes": 32488
@@ -575,6 +871,10 @@
   "audio/zwergziege_es_fact1.m4a": {
    "sha256": "a743191db060d30fb584c4d32f1f0d50dd520b9e9b568938918e603427082f84",
    "bytes": 62706
+  },
+  "audio/sperbereule_de_fact2.m4a": {
+   "sha256": "fa6a45cd4ec8504c87b93094714f96c0542693217823582e1898504491ea9c74",
+   "bytes": 57802
   },
   "audio/weisskopfseeadler_de_fact5.m4a": {
    "sha256": "f5a19c606198353a67bca924b220bed448bf796fec9a6b71e14e95ba0f8d833d",
@@ -592,6 +892,14 @@
    "sha256": "08457a49bb99e780f15b9d69d2be9a649d2774fde60ddebf90c499ce58182d5f",
    "bytes": 33833
   },
+  "audio/uhu_en.m4a": {
+   "sha256": "8f0516977232d638884d5cc5864d8e09a5d9b243bec8d8b9f8b0a3c31e57e729",
+   "bytes": 238748
+  },
+  "audio/mufflon_es.m4a": {
+   "sha256": "699a6667c317965e47937fcf9d65c4e40af430148d79eebe8aa315feb0ef5d9d",
+   "bytes": 274293
+  },
   "audio/zwergesel_es_fact4.m4a": {
    "sha256": "84ddd4c60f0abf77bf13ea0b7c9dca111d47f5939ccc3f84c92ff2043b3dfe00",
    "bytes": 36233
@@ -599,6 +907,22 @@
   "audio/braunbaer_es.m4a": {
    "sha256": "64b24af79efb54aec38107110c82ec2fa3cce9e16837e61ea92502a74e599b7f",
    "bytes": 232670
+  },
+  "audio/mandarinente_es_fact1.m4a": {
+   "sha256": "278a5c33805a37fa39fbf95abf414825e88a7dcb1dd7e70a938aa9ecd067b028",
+   "bytes": 39519
+  },
+  "audio/graugans_en_fact4.m4a": {
+   "sha256": "9a0a29275a59d15f91e9bdf3aa2133292c2399e855e6b3aace2f43c342801682",
+   "bytes": 48452
+  },
+  "audio/honigbiene_de_fact1.m4a": {
+   "sha256": "bea470a4cae703f727183cbbd697439676bd99d79a13a92028b8d88004a221cc",
+   "bytes": 37357
+  },
+  "audio/wuestenbussard_en.m4a": {
+   "sha256": "04bfa5bae59efc097ad7f0a630a65dd0ca58f6fd4bf500e06bd45ceb92d3417d",
+   "bytes": 224154
   },
   "audio/luchs_es_fact1.m4a": {
    "sha256": "cad38a28732ad22a965d44c1d944630d03c40d7b4ca10271dfdf084edd53ce67",
@@ -612,9 +936,21 @@
    "sha256": "24454b9c9655fce1f25f80bb835cf1802661f771c83ab04e10e9c6d913995d54",
    "bytes": 45763
   },
+  "audio/wuestenbussard_en_fact2.m4a": {
+   "sha256": "a2852e778cdb27ac63d3d3b1bcefc854b179955946636e0a69be67e8cf7577e8",
+   "bytes": 32681
+  },
+  "audio/spiegelkarpfen_en_fact5.m4a": {
+   "sha256": "2faa8c2418accfb82dc0b5a2d1168cf07159a78583cd0318180abdc325450a76",
+   "bytes": 31699
+  },
   "audio/dybowskiwild_es_fact2.m4a": {
    "sha256": "b181bf635f6d57845ea1a81ee9d087447a180aaed5a1ee12725a4c683ed5eb0a",
    "bytes": 21812
+  },
+  "audio/andenkondor_de_fact4.m4a": {
+   "sha256": "e2760b7ac3a08b02755bce171f692637a3a4fe4a7ac0b68245e0daa74c2a082c",
+   "bytes": 48866
   },
   "audio/frettchen_de.m4a": {
    "sha256": "538c387de01b73716d97952a316c956b57a0b656746a20c709d1c7057b2d63d2",
@@ -623,6 +959,10 @@
   "audio/europaeischer-fischotter_en_fact3.m4a": {
    "sha256": "443362ae0c1f8057eb4c3d470898e9de1e819787f2fd092578497add3d08bf9d",
    "bytes": 27272
+  },
+  "audio/damwild_en.m4a": {
+   "sha256": "20da887f7e14656e2ab2ae7824cd310997729949249a42f562b562cb83adde88",
+   "bytes": 215177
   },
   "audio/braunbaer_es_fact1.m4a": {
    "sha256": "a4aac983d7532a08b35f2d9a4bb692f73dc87545de03c0288093116e100f1516",
@@ -644,9 +984,21 @@
    "sha256": "d26b5ba9f024443a7b2c16016a14485d59b7f6d681185f5b463da62e765fdc51",
    "bytes": 216019
   },
+  "audio/koikarpfen_es_fact5.m4a": {
+   "sha256": "e4ead55dad9c0cabd3dfe02dddac3c39dc8cb7c8fc23697c18956e79936bdc7d",
+   "bytes": 36577
+  },
   "audio/schnee-eule_en_fact1.m4a": {
    "sha256": "d1093ad2f7e21bbb2ff57fcb352d105b009e6968dd22a7ce73a38978244ff3aa",
    "bytes": 32587
+  },
+  "audio/mufflon_de_fact4.m4a": {
+   "sha256": "296807f8bb0addf9966246a4007e903a17c29f950fd313139f0116c1e1b9faf4",
+   "bytes": 37056
+  },
+  "audio/moenchsgeier_en_fact4.m4a": {
+   "sha256": "a97768f151ea1a2531de894b81582382ad0d35a9f8afae581b28286ef952a4ff",
+   "bytes": 38564
   },
   "audio/waldrapp_en_fact2.m4a": {
    "sha256": "e73cc5e4ab8d6610979e898b48b5ea7196eecc724aade34d7ae9dea40d3d7f3f",
@@ -656,6 +1008,18 @@
    "sha256": "4ae6bf41ae2126864b5c211eb366990a8aad954ec3b075213bcd042d3e65fb5e",
    "bytes": 46731
   },
+  "audio/europaeischer-dachs_es_fact5.m4a": {
+   "sha256": "c503d5839722ea5d05e895aa5d28c50f9cbddc1a0189b60012070d75edfdccd6",
+   "bytes": 58834
+  },
+  "audio/frettchen_es_fact4.m4a": {
+   "sha256": "d0a1e4cf1c2e65005516bae42232158d38ae839bd06c5fb09d3f5c2ccdd325ae",
+   "bytes": 53171
+  },
+  "audio/damwild_en_fact4.m4a": {
+   "sha256": "2710e49cb138bc6035f5e68b4f4092fc2e72a522b64165e42c1db0ec71acd992",
+   "bytes": 19034
+  },
   "audio/gaensegeier_en_fact4.m4a": {
    "sha256": "dc889c02a34fb06742891977bee57aab54cbf63f9e3c1f596fd13f71a924f9f9",
    "bytes": 22597
@@ -663,6 +1027,10 @@
   "audio/rotwild_es_fact4.m4a": {
    "sha256": "65e444d60dbc835a0d4921d87a4461b5786cfbc34b52f955e53bfc65c289fa3c",
    "bytes": 33576
+  },
+  "audio/mandarinente_de_fact3.m4a": {
+   "sha256": "8d7536398ff9a36f9b994acc130c97197b3a876242e38f4d5478ebb7c660e032",
+   "bytes": 27970
   },
   "audio/rotfuchs_en_fact4.m4a": {
    "sha256": "7baa0a2fc97686f746a8b3eabe0d798c8cb9c470e2c2e35455458c6dac27756e",
@@ -684,6 +1052,14 @@
    "sha256": "d9aa8cc77327933e2beca7d09a6cabab3b87d05a4ec8531ee57e346060f98d11",
    "bytes": 37443
   },
+  "audio/sperbereule_en.m4a": {
+   "sha256": "22edbeaef1c0db7c09262326d4612ae66a4d6c7d2aad24106a09a4e2ca9dd4a3",
+   "bytes": 213342
+  },
+  "audio/mandarinente_de_fact2.m4a": {
+   "sha256": "1c108998d2428ddf473adeae43f4b6a9e4ad086260c7f14cac44ebaeda346a7a",
+   "bytes": 37306
+  },
   "audio/weissstorch_es.m4a": {
    "sha256": "8265e7d1bb198514ce80aab38e62ed6686950f573bd844c5bdbe0b5a57802666",
    "bytes": 286685
@@ -696,9 +1072,25 @@
    "sha256": "651cfecfd1d9de0dc5bcaf7c48665e08b83137e29c411147d8f872c76e789dc4",
    "bytes": 23757
   },
+  "audio/damwild_en_fact5.m4a": {
+   "sha256": "6debb432ba24f6ccdd90acd4fc8e416cbf780392f1fc02b661d5f30d256f5a4a",
+   "bytes": 30970
+  },
   "audio/europaeische-sumpfschildkroete_en.m4a": {
    "sha256": "c0c5d8753ed8a7cb8834ea64c2b274266a2e5544f94e10d3b81f704d9f876c20",
    "bytes": 265916
+  },
+  "audio/sperbereule_es_fact1.m4a": {
+   "sha256": "78ddac96e345245b2bdf978da523339c3faa6d1bc1c505b9d35b5b549737f82c",
+   "bytes": 23193
+  },
+  "audio/frettchen_es_fact5.m4a": {
+   "sha256": "3eb51a58c776ada42951ff3412a09147336e8cca53f093e4c3ddba193c31b033",
+   "bytes": 47995
+  },
+  "audio/europaeischer-dachs_es_fact4.m4a": {
+   "sha256": "1918c8d11f4190cb48f83c86578b316225563e515d2459ae116003a401ca928c",
+   "bytes": 43484
   },
   "audio/zwergziege_de_fact2.m4a": {
    "sha256": "533026f5b3172523e56a61e58609e9620457e8de986c82e5462c4b3adc86d3fb",
@@ -707,6 +1099,22 @@
   "audio/waldrapp_en_fact3.m4a": {
    "sha256": "1b3e4a18c1f8618bc5299088916882b3e9bc0bf0c0d815cc78d171b2d2335450",
    "bytes": 19359
+  },
+  "audio/moenchsgeier_en_fact5.m4a": {
+   "sha256": "984c4be1c72a941418175f4f10d3795bb27b516980bb68aa62cf6015d4ac5666",
+   "bytes": 28967
+  },
+  "audio/mandarinente_en.m4a": {
+   "sha256": "2075819ddb4d25f8917b6c963c01bb40bff80f3b75df6b0b7f872873a0e63470",
+   "bytes": 259094
+  },
+  "audio/mufflon_de_fact5.m4a": {
+   "sha256": "a64fc07e1249700f8f7a86bd30b1d26541e0ab9f0c29c82cd2f344fd74893a31",
+   "bytes": 36434
+  },
+  "audio/koikarpfen_es_fact4.m4a": {
+   "sha256": "eaed62d1dd775cf512efaa83f22dab1bb4d908aeaaea4376ae6f8318c218d3cb",
+   "bytes": 46726
   },
   "audio/dybowskiwild_de_fact1.m4a": {
    "sha256": "08b09712c8b2a210bec359ebe612c725f584f3716abc7542aa659b954a7f9822",
@@ -720,9 +1128,25 @@
    "sha256": "768d33e22469cc77a8251671aa6904291db497b11abf70001d6c25b344595794",
    "bytes": 25366
   },
+  "audio/schopfkarakara_de.m4a": {
+   "sha256": "808971e82d1e815a9a3e9e2853558e104a70789487ff39ad965ca7f045789a7c",
+   "bytes": 251275
+  },
+  "audio/honigbiene_es_fact2.m4a": {
+   "sha256": "f2ef368428547a13063de2f5ec5631d4597a68959948d198a1021f0031e2a6de",
+   "bytes": 91267
+  },
   "audio/braunbaer_es_fact2.m4a": {
    "sha256": "3926240f09b21b97a8d6e63a141471bb43a602b36ab52a0b911dec56f5ed6b19",
    "bytes": 27389
+  },
+  "audio/koikarpfen_es.m4a": {
+   "sha256": "d1626a09c99a85758c2d57c5fcc4bf2cb12b1121caa11e4ff87801468a68e772",
+   "bytes": 260478
+  },
+  "audio/andenkondor_es_fact5.m4a": {
+   "sha256": "b836194917282f4d6a49436d92f4a14752c75a1c15c77dc58de4b874a7d56165",
+   "bytes": 20742
   },
   "audio/schnee-eule_en_fact2.m4a": {
    "sha256": "53691501faeced399a73e18c153c2206206942da1a683eb9434746ccbeac1708",
@@ -739,6 +1163,10 @@
   "audio/waldrapp_en_fact1.m4a": {
    "sha256": "b9d82a49879b5af7f15f64fc5a2429059d77fd0f77ab35c4901d73531da64779",
    "bytes": 14480
+  },
+  "audio/sperbereule_es_fact3.m4a": {
+   "sha256": "a7fac1be148a7e393ee0946e73e17dc2648a6d465d55052bea4fb6f039d2841a",
+   "bytes": 31566
   },
   "audio/polarwolf_en_fact4.m4a": {
    "sha256": "3a29acef5b856fc522239952357104e8b8312afa9c5ab76ac741bff311ce9dc6",
@@ -768,6 +1196,10 @@
    "sha256": "5ba2634aad5f30d60a068968849aa99cadd5d098b63e4b80b45f34b43f4719ad",
    "bytes": 43973
   },
+  "audio/mandarinente_de_fact1.m4a": {
+   "sha256": "728410abf52fa12080c30473ee494cb836b82a7bae34a60524f1ff31c8fa494b",
+   "bytes": 43077
+  },
   "audio/weisskopfseeadler_es_fact5.m4a": {
    "sha256": "4d866c034ed8fa5b4d095da9f2bff2b51d8eef1ec84483d883b619fffc0240c1",
    "bytes": 28286
@@ -783,6 +1215,10 @@
   "audio/polarwolf_en_fact5.m4a": {
    "sha256": "4bd610e29f623d163dd27e543ea5436a967c9fd3e9891026e83a22db54a5c629",
    "bytes": 30518
+  },
+  "audio/sperbereule_es_fact2.m4a": {
+   "sha256": "c638407f1a7e54509c312ab08c8a20694d295ed551c424606bc52335519f7338",
+   "bytes": 66028
   },
   "audio/zwergziege_de_fact1.m4a": {
    "sha256": "22d5f2c1a6e477a64ee8887c0ff3b4fd9015cdc521e4149aa4e3398f6bac719c",
@@ -800,9 +1236,17 @@
    "sha256": "c4e24a9f4cf5075903d52565c31cd305527d745e16aa8927e5b8081155daa88e",
    "bytes": 263196
   },
+  "audio/andenkondor_es_fact4.m4a": {
+   "sha256": "69f5513341cd00d508b5e50dd114123443590fcebe1f2004aaa3096b74d5b955",
+   "bytes": 48244
+  },
   "audio/schnee-eule_en_fact3.m4a": {
    "sha256": "6a2acf54ec46b98fcbc3d4aa7a65da9c481203434d309e54b16eb7a9cda8119d",
    "bytes": 31703
+  },
+  "audio/honigbiene_es_fact1.m4a": {
+   "sha256": "320bf2cf599b1c4b17b3b8e998f6928559bc07e13d2bbd4339c7876c8b1390e1",
+   "bytes": 34045
   },
   "audio/luchs_de_fact1.m4a": {
    "sha256": "4baa9132e8cb8a23a44b2b30f3a1dbde6cc7b4242cb64f54f4969ac2f1bf39fb",
@@ -816,13 +1260,37 @@
    "sha256": "68b2a167a14e179350b8cb1bacfcfb9fc851cad030a3d4ff86cf00f3d936b8d5",
    "bytes": 39147
   },
+  "audio/honigbiene_es_fact5.m4a": {
+   "sha256": "4c6654ef688588273ceaab9080c89dc85bbe9848eae6f57023de59e1d03a34e5",
+   "bytes": 32180
+  },
+  "audio/koikarpfen_de.m4a": {
+   "sha256": "6e81998cb2a3670cee6479da0c4296d61d4f877f56ce66a3ab769e11df98ac2a",
+   "bytes": 239913
+  },
   "audio/schwarzstorch_en.m4a": {
    "sha256": "99a80eb6680ad08c11d1677632bb5e5fa2acabae13fd7fd256009ab756e5ce07",
    "bytes": 210542
   },
+  "audio/koikarpfen_es_fact3.m4a": {
+   "sha256": "4fd10a209f68c861a2f75a1f25eb29bb1a91b3090dc9be8177beaed0ff131bbb",
+   "bytes": 45442
+  },
   "audio/zwergesel_en.m4a": {
    "sha256": "6216e52dd95898c74bedb1007bf00096ef84229cf6b01c579acbebab404962f5",
    "bytes": 260070
+  },
+  "audio/mufflon_de_fact2.m4a": {
+   "sha256": "57a9148c711c58dde048a7ab9829f15ee59513eca43e1646f375b5f288fef3c5",
+   "bytes": 31755
+  },
+  "audio/frettchen_es_fact2.m4a": {
+   "sha256": "da97d47fa241c0e02e8e38e225b830938d477c0dd795f6542c029f427ff741f6",
+   "bytes": 37285
+  },
+  "audio/europaeischer-dachs_es_fact3.m4a": {
+   "sha256": "a876ce0a5526f452c66193306147f95e9ad837a5770f23a4d599e8f3eec5751a",
+   "bytes": 46842
   },
   "audio/schwarzstorch_es_fact1.m4a": {
    "sha256": "e020b4a91809d291607d44a2ce5afd120739edf1c2ba5f1bbd7aaac170418bcf",
@@ -836,6 +1304,10 @@
    "sha256": "fdc62da9bc4537f3a3f02f0cc6bab3f247e40b61c5bac5b1d796d0024ab6034d",
    "bytes": 21116
   },
+  "audio/moenchsgeier_en_fact2.m4a": {
+   "sha256": "b92dc69d7b7292486c0d8826d3bd838b97fcebb905c81327231eee56d92d948b",
+   "bytes": 25502
+  },
   "audio/polarwolf_en_fact1.m4a": {
    "sha256": "9ac499a5131aec5842a9e0d40ab2092dfd407f9477a8ff7bd9ba31a2d5807a4f",
    "bytes": 40755
@@ -843,6 +1315,10 @@
   "audio/gaensegeier_en_fact2.m4a": {
    "sha256": "964d4fb53f109a4ef766f5cfff91391d83f2e7616cb9a2777671bcf506f3ad72",
    "bytes": 18462
+  },
+  "audio/damwild_en_fact2.m4a": {
+   "sha256": "0f643e9c1f986fb444995a78193926b72191a5c6e9dd6054e0e835bfd9f637c0",
+   "bytes": 33767
   },
   "audio/schnee-eule_de.m4a": {
    "sha256": "ee347a6ba896d70363d2cb4bac7b9fe0e273d2f08f60969b6c57e8bf72ab4b75",
@@ -863,6 +1339,14 @@
   "audio/rotfuchs_en_fact2.m4a": {
    "sha256": "e2c448378f87a9d9eec5e4d98974fdcd577fae1a589e5900ed7e692f9e2caea0",
    "bytes": 39724
+  },
+  "audio/mandarinente_de_fact5.m4a": {
+   "sha256": "02bfdc42c192d1a8e77be919eba2dc1c3cabcc7a2f2c1420bb59c6c89bb8c18f",
+   "bytes": 32375
+  },
+  "audio/mandarinente_de_fact4.m4a": {
+   "sha256": "3e127d89a53bb963550f9cd78662075275a17e03d2af0d2a5ec7cda62f9832a6",
+   "bytes": 28008
   },
   "audio/rotfuchs_en_fact3.m4a": {
    "sha256": "bf58941e9330417f6bbdef152f1a147c0e4158057b84fa496f736f98134360a0",
@@ -888,9 +1372,17 @@
    "sha256": "8c8bfb96649a2c2d0f2dab6e62f6c2b5a06eb6cb82efeb284aef5fbd1d7662b8",
    "bytes": 52018
   },
+  "audio/damwild_en_fact3.m4a": {
+   "sha256": "b7b80d42f47c9cc22602ec5e1cdc3c9832b18449c66b9ff8b26576af0754afe0",
+   "bytes": 42489
+  },
   "audio/gaensegeier_en_fact3.m4a": {
    "sha256": "7d81e22a94071f3fb7f5fb6185df4b7282909a0efc39780ea47e2820dc577350",
    "bytes": 32281
+  },
+  "audio/moenchsgeier_en_fact3.m4a": {
+   "sha256": "997b25266cfff45890d6087574d736f17cfc18db9cf7ea0774e92b8300310146",
+   "bytes": 31789
   },
   "audio/zwergziege_de_fact4.m4a": {
    "sha256": "0033bc84a94708f7321600eb3639821cc909ec58f3bcdaa2c9c7b044cd87adb7",
@@ -900,9 +1392,29 @@
    "sha256": "5ca56944234c66faaeaa94c5ed1b8863b8d44a252b8c5446c558208781f2ea48",
    "bytes": 30027
   },
+  "audio/europaeischer-dachs_es_fact2.m4a": {
+   "sha256": "7dea5a22252d72abb9dc4a8ed9f1c59eb9bf6fdb0d486e034d1913148f1b6ce2",
+   "bytes": 59260
+  },
+  "audio/frettchen_es_fact3.m4a": {
+   "sha256": "076f61539fa4a90cc6aeb7ecbb9ee8de8f75ad54d56cae322472ace85c925919",
+   "bytes": 51049
+  },
+  "audio/mufflon_de_fact3.m4a": {
+   "sha256": "55318adbbd1ed35af7554fbf0f6093078b98905d407d7b78bc125d180199fc15",
+   "bytes": 59467
+  },
   "audio/polarwolf_es.m4a": {
    "sha256": "486c25ea56793be3723a892bf47cf05bdc3c55b283a1d0f71c95e60f4f63b7b8",
    "bytes": 279484
+  },
+  "audio/koikarpfen_es_fact2.m4a": {
+   "sha256": "0d360c15a50f90d31d26888c4fb476340406d909f19a15c57c91bb0fbae1bfd6",
+   "bytes": 38817
+  },
+  "audio/andenkondor_es_fact1.m4a": {
+   "sha256": "75cbcfa631d75c0723e522bec2166d0427f107a94e6eb737ebada3a2d92aab24",
+   "bytes": 22500
   },
   "audio/honigbiene_es_fact4.m4a": {
    "sha256": "fbbabe6232f1a2f5628eff4ade063e683324f25557dfe6c6217bce114453d78c",
@@ -916,13 +1428,33 @@
    "sha256": "9168f2e10fb2d165fed8d93add59f9407098dced52fa4040f6046309889ec05e",
    "bytes": 28724
   },
+  "audio/graugans_en.m4a": {
+   "sha256": "c6b37d20a38f1d8819953c48d9a841292de620046b4f816011ac4171ddc13f51",
+   "bytes": 243956
+  },
   "audio/dybowskiwild_de_fact5.m4a": {
    "sha256": "1827b045cebeb8648b08ffde375d0c3795a0cb558885523edcd2117892499c44",
    "bytes": 37992
   },
+  "audio/andenkondor_es_fact3.m4a": {
+   "sha256": "c85cf84fced6a8c01c4355ae6c22e8e88c0b0abcc2ef381179853d49b2c5b0d6",
+   "bytes": 47858
+  },
   "audio/schnee-eule_en_fact4.m4a": {
    "sha256": "1fb16e8eba4344bfc2106383740c10e6b136ebce514ae0628629858f373a0635",
    "bytes": 25607
+  },
+  "audio/mufflon_de_fact1.m4a": {
+   "sha256": "66c606a6e220439f491326f33e5b822cfb7a0d05f162566a2833b3ac09f3c4d8",
+   "bytes": 36679
+  },
+  "audio/frettchen_es_fact1.m4a": {
+   "sha256": "3887da0d40693f58a89b07d313f74365ad332e8a5eb4a6864614b25b4830a887",
+   "bytes": 42548
+  },
+  "audio/moenchsgeier_en_fact1.m4a": {
+   "sha256": "bf98dd2bf3a3f06c2a2cf1fc6cc1b7b4c21e742f868672ad9612f9eca570e8f4",
+   "bytes": 20641
   },
   "audio/schwarzstorch_es_fact2.m4a": {
    "sha256": "ae8ebe938791d98896a05609100c772206c50e211ad139f2c63dc78629539254",
@@ -935,6 +1467,14 @@
   "audio/gaensegeier_en_fact1.m4a": {
    "sha256": "b0b527d17c7293d214db0dd1afb9c83f5d5e4c6b4a27c3972749cbe7aa6765d2",
    "bytes": 20217
+  },
+  "audio/sperbereule_es_fact5.m4a": {
+   "sha256": "6e956d9d76d0a753a410572cc17859ae027c125cb625aad14eb23709f9f9932e",
+   "bytes": 48428
+  },
+  "audio/damwild_en_fact1.m4a": {
+   "sha256": "7a3d00750e3178fc1107b8ebf2f08b11dad9769d635cd9d4da99e754ed4c476f",
+   "bytes": 32990
   },
   "audio/rotwild_es_fact1.m4a": {
    "sha256": "953cbd989598eb09216f1d09c40b1e047bef9ae9f9809890844c375c1d3e1c8c",
@@ -984,6 +1524,10 @@
    "sha256": "5fe3c1bde3f604d5643a3ac0904fbabc192986f109e994c33da1d8a6f4320e04",
    "bytes": 41031
   },
+  "audio/sperbereule_es_fact4.m4a": {
+   "sha256": "2fdca4942141235a937f2529c61d336e39b7a6058ec4fb9660a50640e283b6a3",
+   "bytes": 28357
+  },
   "audio/polarwolf_en_fact3.m4a": {
    "sha256": "7d14b6618472640ea8c770444b9037eee5846aeff0ff92a61967f5c3b3ce8067",
    "bytes": 36497
@@ -992,13 +1536,29 @@
    "sha256": "199436d6357ca189c952cdbf48e084e0d017d1f1752f82fb7c88e707454085f6",
    "bytes": 24124
   },
+  "audio/europaeischer-dachs_es_fact1.m4a": {
+   "sha256": "76361112d10795ea87639e2e53f22ff2e67e527ccb06c281c36bc3ba9be9e8e4",
+   "bytes": 71427
+  },
+  "audio/andenkondor_es_fact2.m4a": {
+   "sha256": "3bd30b2e20b352414bc16c7c53a6e3b8168df6b1a55c0f377f723adc4ca32aeb",
+   "bytes": 44270
+  },
   "audio/schnee-eule_en_fact5.m4a": {
    "sha256": "0ba284fe7ac7aee37430edb2f7f67d3d09ff089a2a54a45145e40c70cd3b2d2d",
    "bytes": 47998
   },
+  "audio/koikarpfen_es_fact1.m4a": {
+   "sha256": "486a318406e1b81b19cf0fb9f2abcac237cc1d46ecdb30eb80817574b966c2ba",
+   "bytes": 40330
+  },
   "audio/dybowskiwild_de_fact4.m4a": {
    "sha256": "8184e94e4268cd90ab0da759c29ad2fe00320d910da5768c82f4f6c964d8a1aa",
    "bytes": 33428
+  },
+  "audio/schopfkarakara_es.m4a": {
+   "sha256": "6434022032996ab1569070f0d3b4371f9c94019a1bfbb461d271b953bd4b156f",
+   "bytes": 248809
   },
   "audio/rotfuchs_de.m4a": {
    "sha256": "4e35ddd1863947aca0d4088165f90d9f63d4b4196ea0a10597e5c1bc7a32103c",
@@ -1024,9 +1584,29 @@
    "sha256": "022b703f7ce9dc861bed1c36d3680e1997007a3f07248e01a1c0c4111b84b271",
    "bytes": 50015
   },
+  "audio/andenkondor_en_fact2.m4a": {
+   "sha256": "761b10a449007c0caa8def8eaa8e28017207ce28ccc265b8ba439e070268a119",
+   "bytes": 40425
+  },
+  "audio/koikarpfen_en_fact1.m4a": {
+   "sha256": "b7ed553a1dd57872faa838519e3b7036bfc84357677a2b717d3a16191b363683",
+   "bytes": 33203
+  },
+  "audio/koikarpfen_en.m4a": {
+   "sha256": "19075b1647284484b1191046c87257e479fc55e942f1da16eaf3b7dde4614b9f",
+   "bytes": 233344
+  },
+  "audio/spiegelkarpfen_de_fact3.m4a": {
+   "sha256": "19e264a10faad5c5a7fa4aabd68370d2eb2d569857c0f953e65a922ebe58096d",
+   "bytes": 42712
+  },
   "audio/schwarzstorch_de.m4a": {
    "sha256": "42665b5b7c5949a0760e3c0f508fd694a89b96db9d139211dadf05ccccf354ac",
    "bytes": 222823
+  },
+  "audio/wuestenbussard_de_fact4.m4a": {
+   "sha256": "e203f2fe2025af61f8e99bfe093b9effb6b2170c39bd9d9272ae3dfc0555b1ec",
+   "bytes": 32560
   },
   "audio/braunbaer_en_fact5.m4a": {
    "sha256": "68b2415e6be392372ef528ac21f1adcc06268f0bb31a380a7d8212314843088e",
@@ -1036,6 +1616,14 @@
    "sha256": "8a35230278fb49f49a7c81fbc1e4d27dab389ad0ea818ece6ccc8962cdc80edd",
    "bytes": 251366
   },
+  "audio/truthahngeier_de_fact1.m4a": {
+   "sha256": "fe570d630eaaf7077ed0b8e0964aa6783bc34136dd95662cae45121b5bf672cb",
+   "bytes": 40123
+  },
+  "audio/graugans_de_fact2.m4a": {
+   "sha256": "2a21e8def21d79f133158b52474b95af1126861fd11fb49ec9def6c6eb2c5ee0",
+   "bytes": 33873
+  },
   "audio/weisskopfseeadler_en_fact3.m4a": {
    "sha256": "ea191549905bd72a55eb0964d76e6c845f903186bf9eb9c08d5d91cfb024cc9f",
    "bytes": 29146
@@ -1043,6 +1631,10 @@
   "audio/schnee-eule_en.m4a": {
    "sha256": "42a7f4b41cb6102b57900145a630fee89adc511efd2e38041f089bdb9266908f",
    "bytes": 252980
+  },
+  "audio/sperbereule_en_fact4.m4a": {
+   "sha256": "ad6cd1496ed14525e828e7e671fe3896205063811950ab908ab78f7afef1e17e",
+   "bytes": 20301
   },
   "audio/polarwolf_es_fact3.m4a": {
    "sha256": "040aa940fba272b82335cb0cb1c18e5184cfc047e3120bfd9177b2494946ccbc",
@@ -1056,9 +1648,21 @@
    "sha256": "053e9c050c88fe0d28af9d71e162af50ec5afc6973f45d6a9420ee2a53e232b6",
    "bytes": 35414
   },
+  "audio/europaeischer-dachs_en_fact1.m4a": {
+   "sha256": "31825873ff888efbb9473673f73a41f296a739774cc0e270cacf60a8cf3bb685",
+   "bytes": 58430
+  },
+  "audio/frettchen_en_fact1.m4a": {
+   "sha256": "f7049b0257b618fbe3cd0005bc14825794be40264e67e313c09a669d9c15fa8e",
+   "bytes": 36683
+  },
   "audio/europaeischer-wolf_de_fact5.m4a": {
    "sha256": "25fe8ffb6274c2b360d69b7afa89f1c9cfcc1ef4b14cf98e4ddb9d8dc6ba9308",
    "bytes": 43212
+  },
+  "audio/moenchsgeier_es_fact1.m4a": {
+   "sha256": "f886e903cac52b46842bbf4811a4cff991172642334bbdfb6816ee6782aa6eb5",
+   "bytes": 23763
   },
   "audio/schwarzstorch_en_fact2.m4a": {
    "sha256": "50089beb3f7984dd0495deaa5ca5d0893e5acd2cab1d425af73da6ded4263d05",
@@ -1072,6 +1676,18 @@
    "sha256": "f40ec939a2a3918d755dc8ba2e4659104be6a4f3e545956d1428b1f89e5ab511",
    "bytes": 24493
   },
+  "audio/schopfkarakara_de_fact1.m4a": {
+   "sha256": "da8ea28867d8e451f4e40098d8d82237dc1317ae6409a4b990027687000d6d54",
+   "bytes": 47154
+  },
+  "audio/sperbereule_en_fact5.m4a": {
+   "sha256": "6eae1b55bab5f4f2d9976106fb47d39d886ef280afab2c6e83149db3f2db05fc",
+   "bytes": 41672
+  },
+  "audio/damwild_es_fact1.m4a": {
+   "sha256": "0592801d3a0e2c5989a6a8317c6fbcfad4d42d1ad383de624c105ccd8691b404",
+   "bytes": 32180
+  },
   "audio/weisskopfseeadler_en_fact2.m4a": {
    "sha256": "3474207906a84deb3aa8ba1a355315c711c35af5b162d7350df123e7220ba450",
    "bytes": 32886
@@ -1084,6 +1700,10 @@
    "sha256": "6be958a2ed054e44d64480b9ea96e523fbcf2b3933f70a22eaa59a72008dae65",
    "bytes": 64812
   },
+  "audio/graugans_de_fact3.m4a": {
+   "sha256": "66fcec24845ae84b0f67e8a61fab122fe65e337577d658779e84e88d9d53b1a3",
+   "bytes": 40535
+  },
   "audio/braunbaer_en_fact4.m4a": {
    "sha256": "5e1273719b4d265074eee11a375fc6c1ce56cd64dd7a47eeb51458e07b7ad08e",
    "bytes": 27001
@@ -1092,9 +1712,21 @@
    "sha256": "d0eeeb87ca6c8b2f806948da1fab340501eecdc13718fd6515aba2c7c9327895",
    "bytes": 36967
   },
+  "audio/wuestenbussard_de_fact5.m4a": {
+   "sha256": "fa49d425b0bf4d5fc242c17621a33f2111ba3ff113da59e01c6f8951b99ebd46",
+   "bytes": 41832
+  },
+  "audio/spiegelkarpfen_de_fact2.m4a": {
+   "sha256": "e5c8397987cc6cea24a480d6954b6c38880ca186e710e6877b80c02ba1e6cd85",
+   "bytes": 35259
+  },
   "audio/schnee-eule_es_fact4.m4a": {
    "sha256": "18c9b81a260838f04d5a5498574e6b9ace020343e8ffb8956f71f73e1a6eccda",
    "bytes": 22581
+  },
+  "audio/andenkondor_en_fact3.m4a": {
+   "sha256": "77b07f9cb8a76a562c542b6c3580a233922350eaecd1d9bc5080c68a86a41649",
+   "bytes": 44439
   },
   "audio/wildschwein_de_fact1.m4a": {
    "sha256": "1bdcb2015602ca4ddb8660fb3201b23473c0232fd3bec9fda098ea884767e8a7",
@@ -1108,9 +1740,21 @@
    "sha256": "c3ed9fd7bc471d418d5a890a908839c366b86eefbf82c3bb36b92060501d3c96",
    "bytes": 30010
   },
+  "audio/graugans_de.m4a": {
+   "sha256": "caa80235d46a62417d041f11b4a8a228e5bc01f4267e4c060ebfe37f7d9b1eac",
+   "bytes": 287470
+  },
   "audio/wildschwein_de_fact3.m4a": {
    "sha256": "23fb1fb0343260615a460e2a955359d50250d8d2cd037401d81261bc41c8fc1c",
    "bytes": 38168
+  },
+  "audio/koikarpfen_en_fact2.m4a": {
+   "sha256": "237a4ede4f632743641ed0bc38d09ad2deed5ad01cf477e8422d4cbcbf554450",
+   "bytes": 30429
+  },
+  "audio/andenkondor_en_fact1.m4a": {
+   "sha256": "88fad1c0467a2d35fdbfe926a4c117ab059a72ae0081569b5a7c3cd5f98cdc9f",
+   "bytes": 20807
   },
   "audio/moenchsgeier_es.m4a": {
    "sha256": "1897e5aa08398f14aaa43c97ad4723cab3cb8a801b359d33e261ef57b7328f8d",
@@ -1124,9 +1768,21 @@
    "sha256": "d04a306893943ca98408174ff0c0fce562c62b3a74e20511972183bd5df8c0a5",
    "bytes": 30728
   },
+  "audio/honigbiene_en_fact4.m4a": {
+   "sha256": "639f2e4bb218afd267f6847900e976acedf8554d34508f88f39fc564d29705d7",
+   "bytes": 39007
+  },
   "audio/weissstorch_de_fact5.m4a": {
    "sha256": "24c9579ad3fe832d5a0346d0693c31fd0b984a8492245652a707cd292209aa11",
    "bytes": 29067
+  },
+  "audio/truthahngeier_de_fact2.m4a": {
+   "sha256": "2dbc24dacdb90cf445fe93b97ed23b9276be6e577475ad595b30f1a2f707cde7",
+   "bytes": 35696
+  },
+  "audio/graugans_de_fact1.m4a": {
+   "sha256": "18da5c41c58c2712713791fcb1536f2fea263cf804dfc4086c993b48770e6e11",
+   "bytes": 51282
   },
   "audio/rotfuchs_es_fact3.m4a": {
    "sha256": "cda98a1ee39feee790817bae1b77b1829ad965d431bf110e54ddbbf826596408",
@@ -1136,17 +1792,57 @@
    "sha256": "74e17da609e1ab74074a4d3321a3c7308bb96ff2cf7e99ea2a74e617fc4f6a27",
    "bytes": 36472
   },
+  "audio/damwild_es_fact3.m4a": {
+   "sha256": "6c8f62b8bd6a4bc84194c4e5b82dc10e76146a5d9a94d6f9a0f2b79b9cff1d7e",
+   "bytes": 38350
+  },
+  "audio/schopfkarakara_de_fact3.m4a": {
+   "sha256": "386ddf320c9487a3a03693879bc5bbe8493eaca216c785e75a598dc12478320a",
+   "bytes": 49753
+  },
   "audio/gaensegeier_es_fact3.m4a": {
    "sha256": "10c7158987ec105aa0ae25cddfce3f9c3d11d6721111acc7b18bee7a0c950fff",
    "bytes": 35520
+  },
+  "audio/moenchsgeier_es_fact3.m4a": {
+   "sha256": "57f330af8e3fd76d146e3710f367ff3040d49bb26a611f2137d5e90da0433dd3",
+   "bytes": 30257
   },
   "audio/waldrapp_es_fact5.m4a": {
    "sha256": "571a4b0c8a1bcea9c35b34cbbfb243de3c54de7e4bd25b2679b0a5f279c4a2e3",
    "bytes": 34254
   },
+  "audio/europaeischer-dachs_en_fact2.m4a": {
+   "sha256": "0aa4b04707964ba64a7e81eb1fee5aad3e52cb3baef28563386dd067abc078d4",
+   "bytes": 45469
+  },
+  "audio/ouessant-schaf_de_fact4.m4a": {
+   "sha256": "526e77048e34c23c0bdf87d2717dac9e610263c42e997f5146dea404b644eef3",
+   "bytes": 41843
+  },
+  "audio/frettchen_en_fact3.m4a": {
+   "sha256": "275ace17ada46decb32381a745a93902ed8c577b9b410845c409845a0911216a",
+   "bytes": 45793
+  },
+  "audio/ouessant-schaf_de_fact5.m4a": {
+   "sha256": "786e69d6b473cdba7de2149b87e922cc5335f73db2064603c252c72729502148",
+   "bytes": 34921
+  },
+  "audio/frettchen_en_fact2.m4a": {
+   "sha256": "91e95e6424b7d5f9ab009059a608f9661ad8aab083cf5d0114c9c193d95bf971",
+   "bytes": 30877
+  },
   "audio/dybowskiwild_es.m4a": {
    "sha256": "15c4143838670c9dec28873daf66039eba8339009a08dd723b01a1037eee4043",
    "bytes": 234795
+  },
+  "audio/europaeischer-dachs_en_fact3.m4a": {
+   "sha256": "520a066e377dc749666ed6c3b3b4bfd64295bda88b94f822f600676e00b9ed1b",
+   "bytes": 39069
+  },
+  "audio/sperbereule_es.m4a": {
+   "sha256": "51b0bf25a620ed1fa7fb68d4048b8bb03c7b50944ff87d0ad7d5fec7eb1e7446",
+   "bytes": 267000
   },
   "audio/schwarzstorch_en_fact1.m4a": {
    "sha256": "5cb406100df2b247ec5a644e6b4c01ff3f911f11f4163adf7c35321e197a5b3b",
@@ -1155,6 +1851,14 @@
   "audio/waldrapp_es_fact4.m4a": {
    "sha256": "bd646ff16ce4874c5140932cfd3beee6e0aeb7350deb046e262bb7c5ea9e4c0b",
    "bytes": 26024
+  },
+  "audio/moenchsgeier_es_fact2.m4a": {
+   "sha256": "c0325c4fa0b726679c4cbd5a65b3d5c5b6e3048493f5b9ab7ad51faeeb1e374a",
+   "bytes": 29924
+  },
+  "audio/schopfkarakara_de_fact2.m4a": {
+   "sha256": "21d7f8c3caa2467db9ebe0080c675ec384321d49e67ba0a9ccceed2097f4dd75",
+   "bytes": 40008
   },
   "audio/weissstorch_en.m4a": {
    "sha256": "baa1bc667230b5ac15f7e938d8eaa21dce6acb747dfbe39becee7c8072ae44f0",
@@ -1168,6 +1872,10 @@
    "sha256": "a7946a783dc1a3b7a0b2ea573b7c71cd734df9c3d1ef8fe501610dde8b53e2aa",
    "bytes": 18969
   },
+  "audio/damwild_es_fact2.m4a": {
+   "sha256": "498368afbde28849b48ad540e38c1669d8cc1314787f121436c213656baa563d",
+   "bytes": 34499
+  },
   "audio/rotwild_en_fact2.m4a": {
    "sha256": "78db1ed042c0ab184a6a880e7f8fc92abaa42c81218001422f93ea77d1d3656a",
    "bytes": 34457
@@ -1180,6 +1888,10 @@
    "sha256": "fb8ee3a94aad37feb11212e509a7aa8624ef67c9de71a42676a821bd954a0724",
    "bytes": 277834
   },
+  "audio/truthahngeier_de_fact3.m4a": {
+   "sha256": "6be3277bb8795c971496052f027e4d2048408c5ededab502f0e559ac0968fe21",
+   "bytes": 39566
+  },
   "audio/rotfuchs_es_fact2.m4a": {
    "sha256": "1fd231dac9b2d9d8e779817339907bb90d731ec61c743db6d579bea0ba6d0b50",
    "bytes": 48093
@@ -1187,6 +1899,26 @@
   "audio/weissstorch_de_fact4.m4a": {
    "sha256": "5616cf860f02dad0990da89430f23635fed8b0592fe009af2ac305674c0a425a",
    "bytes": 23709
+  },
+  "audio/honigbiene_en_fact5.m4a": {
+   "sha256": "8c342fb5e8e18094b299353e6a9c8304468139bf946a8ba1c503653134b946c0",
+   "bytes": 29600
+  },
+  "audio/mandarinente_es.m4a": {
+   "sha256": "8d38fbc9bbf4d961cea1271265e3da3d19cb0626b56747b432cc9d678931a5b7",
+   "bytes": 254908
+  },
+  "audio/uhu_de_fact2.m4a": {
+   "sha256": "99679e6b4262dc01080c3413a3942b4aba00a66bb9cf91f2c117daae2051dbdf",
+   "bytes": 40219
+  },
+  "audio/spiegelkarpfen_de_fact1.m4a": {
+   "sha256": "d084a0e6eee72c958a2c8413e1aef3e4b217142d483fd4befd7c382b957a8598",
+   "bytes": 34773
+  },
+  "audio/koikarpfen_en_fact3.m4a": {
+   "sha256": "540f3f6a92b5c3a5262bce01ebfd977622af35f4a85b11c1006b482f1da81fd8",
+   "bytes": 43622
   },
   "audio/wildschwein_de_fact2.m4a": {
    "sha256": "8fdd6e4e17b762df35880fdadefc83e9a53bb00c43a6eafcac73736f604297c2",
@@ -1208,9 +1940,17 @@
    "sha256": "e90f45d3981778daa4ee6b2082bb217b9a6bee3b151e2451619f34922118eef4",
    "bytes": 32042
   },
+  "audio/graugans_es.m4a": {
+   "sha256": "c1761468f40aa0940d547835259301e10ff576f0cc8b8d3f1794952410f4e9c7",
+   "bytes": 284735
+  },
   "audio/schnee-eule_es_fact3.m4a": {
    "sha256": "a9241bfd318297db893aff40d225e376f2410ef5d6dacf375938d579c1e7c7a5",
    "bytes": 38979
+  },
+  "audio/andenkondor_en_fact4.m4a": {
+   "sha256": "ecb5f8661dda5ca56f49a53e6283c1baab6ab39e9704843af0ade9af11e37356",
+   "bytes": 42597
   },
   "audio/moenchsgeier_de.m4a": {
    "sha256": "c6728eaf98c5b3c8b2620a6533291ce504b019f88c309c84671e93ff9052e137",
@@ -1220,9 +1960,25 @@
    "sha256": "8edc936d8481bd9caf9a6ce398330a25d1dbfc69332328772c23d4fd2357018e",
    "bytes": 238202
   },
+  "audio/wuestenbussard_de_fact2.m4a": {
+   "sha256": "e15e5502b7ec94301bb3b9acd752f226632ba014da3793dcb1ce214ec4595850",
+   "bytes": 44798
+  },
+  "audio/spiegelkarpfen_de_fact5.m4a": {
+   "sha256": "ce54d01321f108ff2abe3d2787b7b22c0d3acd35e60e951772d5b57349529648",
+   "bytes": 30038
+  },
+  "audio/honigbiene_en_fact1.m4a": {
+   "sha256": "f38230a2ef733ec02e17839243e6310c2b33a3310351b3f99083e80b4ee607b4",
+   "bytes": 37047
+  },
   "audio/braunbaer_en_fact3.m4a": {
    "sha256": "b0ed9cbe900e5970cb511899eaee442a364744c035b13ea43efbe83699ded4a7",
    "bytes": 49439
+  },
+  "audio/graugans_de_fact4.m4a": {
+   "sha256": "994da8d49cc36fa74aaa5a514d4a3744e293342f5f22622b2ab8f165f597d543",
+   "bytes": 59184
   },
   "audio/weisskopfseeadler_en_fact5.m4a": {
    "sha256": "ffbfe77023a325197ccf8e4b8943a361e8f6b810c11aa51b67d97de80aa36169",
@@ -1231,6 +1987,14 @@
   "audio/polarwolf_es_fact5.m4a": {
    "sha256": "1bd79777307cbd53135f8be0f0973db496cb10a6ac8a215a633f000a8e7679c5",
    "bytes": 39758
+  },
+  "audio/sperbereule_en_fact2.m4a": {
+   "sha256": "4f61c7c504c7a892835a16431e49050cc41e93481613a1976f6d84ee1c857d2f",
+   "bytes": 48287
+  },
+  "audio/ouessant-schaf_de_fact1.m4a": {
+   "sha256": "f47ed9d241c0e21d5e5dfabb5e9aa46a78db97cc91ee8b275502066bc9cb104f",
+   "bytes": 39647
   },
   "audio/europaeischer-wolf_de_fact2.m4a": {
    "sha256": "da39a43ab233c6202a40e75bb70dc31d7cbd596aca89cd43d0a008346d8f3ce9",
@@ -1256,6 +2020,14 @@
    "sha256": "85bc4320b56628160257bb09ec23889c9e2ff204670735d2f8c8f06e08bba7b8",
    "bytes": 31698
   },
+  "audio/sperbereule_de.m4a": {
+   "sha256": "7c3ccfc63f510bdda34353db487c4d7ec4f45912b3449118a1a803a967ac17ef",
+   "bytes": 254774
+  },
+  "audio/sperbereule_en_fact3.m4a": {
+   "sha256": "6d43eae7f0b1c0a65ee779831dd78ccec813ac2671bb70cabe4112714ab75209",
+   "bytes": 29372
+  },
   "audio/polarwolf_es_fact4.m4a": {
    "sha256": "44a475166e408feaa9ac933409bbd6239fbe453b18f5889b7f1c611fc43c5354",
    "bytes": 40251
@@ -1268,6 +2040,10 @@
    "sha256": "4eba1f4a1a152311e943bb264fb0b1c98ce3c78fff52e617fc4282a4992e1c5b",
    "bytes": 260307
   },
+  "audio/graugans_de_fact5.m4a": {
+   "sha256": "a9f75dbba5c653f2ac3155216524be679aa720a89d3c5880537f182794b71a44",
+   "bytes": 53323
+  },
   "audio/braunbaer_en_fact2.m4a": {
    "sha256": "34761079c190e66c8f9a97252ff520ba3b06b50b9f36b41636d40db5144f77a0",
    "bytes": 27401
@@ -1276,21 +2052,57 @@
    "sha256": "883c5a8e5908bdfc15ba3fe0c0fa6c4c28c3172a02f2a0072cbc54e7560a41e9",
    "bytes": 37602
   },
+  "audio/mandarinente_de.m4a": {
+   "sha256": "c66184af4a16c4e560bb0c96c45dd3700c19311150fb511c48a3884cd04aa8c8",
+   "bytes": 247986
+  },
+  "audio/spiegelkarpfen_de_fact4.m4a": {
+   "sha256": "49eda120c35bdf2e4e15ebe4447e8641b3c947bdea631a90fcc97d524f1806e7",
+   "bytes": 52945
+  },
+  "audio/wuestenbussard_de_fact3.m4a": {
+   "sha256": "9001ddd2e5f4738139685857b4abcf0fb862349651de75613064c4a06749a41f",
+   "bytes": 22853
+  },
   "audio/schnee-eule_es_fact2.m4a": {
    "sha256": "ee2446d27144c7537ef3abc1e812faa5a7c9f84e0b0ff39737cf99da0310f7d8",
    "bytes": 55022
+  },
+  "audio/andenkondor_en_fact5.m4a": {
+   "sha256": "0c9f0e66a390b1a6a806a40b59a16e2079d57406e036dc6f0d5935887a824fc7",
+   "bytes": 18713
+  },
+  "audio/schopfkarakara_en.m4a": {
+   "sha256": "fa56a1fc672c829d500a8bd1e37583350b55d88988ac0b4226758deafed71edd",
+   "bytes": 241841
   },
   "audio/europaeischer-fischotter_de_fact2.m4a": {
    "sha256": "5cc76c3eb3b2f8fb70688119bd3ddfaae5d90bf8eac3086fc1606d3f2d58f749",
    "bytes": 44216
   },
+  "audio/ouessant-schaf_es.m4a": {
+   "sha256": "5ee89ad06ef3a4ce32aa91ab8c241a9da2de260d29a55c4b7460ac2ecda92fd2",
+   "bytes": 296464
+  },
   "audio/europaeische-sumpfschildkroete_de_fact4.m4a": {
    "sha256": "e0e942e86ebcb48211269aee68da12033afa48abed1a7ab15c4b4c7abe716171",
    "bytes": 32901
   },
+  "audio/koikarpfen_en_fact4.m4a": {
+   "sha256": "7eb8c2b30c0370a14d0fc31da543ab056a972d58186f402bf1675762f38383bc",
+   "bytes": 45410
+  },
   "audio/wildschwein_de_fact5.m4a": {
    "sha256": "c2c62ba36e49300c33a0c59dfb836ea9cd7d58f4f26f2d1c520214a7e902e623",
    "bytes": 30243
+  },
+  "audio/wuestenbussard_de_fact1.m4a": {
+   "sha256": "8bb3cbee83793ea52b5225996e67621369b3c3744166eb75127b244845854eb3",
+   "bytes": 26951
+  },
+  "audio/uhu_de_fact5.m4a": {
+   "sha256": "9396b6eb192cc3af60e70f2d3db534397f53b34868dfa2c5952e949e17d6dee8",
+   "bytes": 29629
   },
   "audio/schwarzstorch_es.m4a": {
    "sha256": "01d9f2e9ea2dd100569a6d66b034bb138444384438ac5927b726ed0baef93e6c",
@@ -1300,9 +2112,17 @@
    "sha256": "c0b5fd36e29dd58672728171e25d7da6d34ee34aa6c42c38a6cc2f2fbfb3ad86",
    "bytes": 25413
   },
+  "audio/honigbiene_en_fact2.m4a": {
+   "sha256": "d11436b09e2952223242af575b3144a0d19c884126d535e9f1a04914943167c0",
+   "bytes": 81446
+  },
   "audio/zwergesel_es.m4a": {
    "sha256": "ef1324b20248de6ca0eff935634eaab1b4a89e1494a2add465c03802c28f9fb7",
    "bytes": 275646
+  },
+  "audio/truthahngeier_de_fact4.m4a": {
+   "sha256": "148b6a32f1853ee9e1ae07b22c73785a6ad3ce39d4814393abd59f902160da59",
+   "bytes": 32542
   },
   "audio/rotfuchs_es_fact5.m4a": {
    "sha256": "6ebaf58267ed4dd862e7b0d0ffbc79954079bd47c116d302e3a56499afdca969",
@@ -1312,21 +2132,73 @@
    "sha256": "006f182f54a238b017065923446bd445ca63735d745788b06b9e235ab5a6a6c4",
    "bytes": 41708
   },
+  "audio/schopfkarakara_de_fact5.m4a": {
+   "sha256": "ec50d6c3be4bfb4748b8de9dcb6350425854f15eddf9680d29015696a8ddd502",
+   "bytes": 57207
+  },
   "audio/gaensegeier_es_fact5.m4a": {
    "sha256": "74dc70d97dffeb73c10f675bbd3b783a766cffd72ef91f16ef398f25280de62d",
    "bytes": 27279
+  },
+  "audio/damwild_es_fact5.m4a": {
+   "sha256": "d184ddf5c13175462a537b9eb3ed3f664ce29b093c9a44796c76e149dcfab4a5",
+   "bytes": 37346
+  },
+  "audio/sperbereule_en_fact1.m4a": {
+   "sha256": "6c3898422f1e589b4fe6d5d1014f54c29f74d0d45d6fb137005ae518b001bb3f",
+   "bytes": 21331
+  },
+  "audio/ouessant-schaf_de_fact2.m4a": {
+   "sha256": "35257d5ec416963244e3d908e73f38218dae6c33b0bf05e3d333a79340949983",
+   "bytes": 47914
   },
   "audio/europaeischer-wolf_de_fact1.m4a": {
    "sha256": "38554ebf0c603401270207197429ad6af2e2cdfd3ae64ba15559baff20689786",
    "bytes": 32865
   },
+  "audio/frettchen_en_fact5.m4a": {
+   "sha256": "1d9a2d0f3595358820fa3d54129edafc2d95fc97d2e66aad97d3b055e066a99e",
+   "bytes": 42825
+  },
+  "audio/europaeischer-dachs_en_fact4.m4a": {
+   "sha256": "a6b2527312cde5fe5650ed9964b759aa6cd822572b1d3d86c0472de8f36918d1",
+   "bytes": 38542
+  },
   "audio/waldrapp_es_fact3.m4a": {
    "sha256": "ffb4827259472d4a2d17f102b2dbf2fb5d43c60c6355e8e4ea52e9f3c63747d1",
    "bytes": 22393
   },
+  "audio/moenchsgeier_es_fact5.m4a": {
+   "sha256": "2211091e1bac5828549761224fd5dde36046b523c76822aaa2f338193a4f0667",
+   "bytes": 38240
+  },
+  "audio/moenchsgeier_es_fact4.m4a": {
+   "sha256": "e1e5a2dad0f4d50120c20684ee0b8555ed6065fd0c530008f5bd67687234a502",
+   "bytes": 49344
+  },
   "audio/waldrapp_es_fact2.m4a": {
    "sha256": "ff9838b3be0e2afa0c8899e95f246e3cf0e7bd52d51526dca507d07c110349e7",
    "bytes": 33671
+  },
+  "audio/europaeischer-dachs_en_fact5.m4a": {
+   "sha256": "2f31e939e0ab8750219983fc1a6aead9a9565d912e201d907be125a2d9bbefab",
+   "bytes": 54444
+  },
+  "audio/ouessant-schaf_de_fact3.m4a": {
+   "sha256": "fb1438b85b1328deafa8fdcfe8c0f9281f71366fec4b7d8ee176e9e95b98ddff",
+   "bytes": 40854
+  },
+  "audio/frettchen_en_fact4.m4a": {
+   "sha256": "a1a55247ae54d790d5a860ee373dd5c5a1b66d574695570d45166d19f1bfb37b",
+   "bytes": 53874
+  },
+  "audio/damwild_es_fact4.m4a": {
+   "sha256": "d0d6734e1a1a6a4b18a73a14b4a701c8de8add2c3be9c3f1e7297d057756926a",
+   "bytes": 22392
+  },
+  "audio/schopfkarakara_de_fact4.m4a": {
+   "sha256": "1fb3fd1c79494d22c172c02f6ebbf911423ec5ad6a0c0ca8b1e76bb5a191b3d0",
+   "bytes": 47388
   },
   "audio/gaensegeier_es_fact4.m4a": {
    "sha256": "60b757ceb3ed0c835656f910e463f1a7dc57d243acf97e213bf9b0d499dc8de7",
@@ -1336,6 +2208,10 @@
    "sha256": "68f61b2f21d37536e664266ca3f8b302e6d513eb7b22c48ad765e4ce69e049a5",
    "bytes": 29741
   },
+  "audio/truthahngeier_de_fact5.m4a": {
+   "sha256": "5ff57287b15196e6b549ea6e605d196ad4c22dc81fdad7cc40f85a29e4e362c4",
+   "bytes": 34143
+  },
   "audio/rotfuchs_es_fact4.m4a": {
    "sha256": "8880d0c2a4ac175d92e96141b49d335e367ee98da20476ff3a06661d932fa021",
    "bytes": 54145
@@ -1343,6 +2219,10 @@
   "audio/braunbaer_en_fact1.m4a": {
    "sha256": "ada7c64eb5ee2e458759949aa3bba59595176f7f3cb22b496f6eccf39577b3ef",
    "bytes": 39539
+  },
+  "audio/honigbiene_en_fact3.m4a": {
+   "sha256": "6b3be50e3e1df5414d8668c7f49cfc744a93af52f304b7d4170dea88e0067113",
+   "bytes": 43079
   },
   "audio/weissstorch_de_fact2.m4a": {
    "sha256": "451b5474c2c4399260cf68c2102577864c8a6b5837bddf2d835190e4bd5960e6",
@@ -1352,9 +2232,17 @@
    "sha256": "762a8e7e2c0612ffc7e78792f094239b1880978f3dbf3635f5051b42fc66992b",
    "bytes": 246030
   },
+  "audio/uhu_de_fact4.m4a": {
+   "sha256": "cfcf7b9b1ecd6f10e67c83d18430a53a78b08aaef210cd83f61fedfc4268d4d5",
+   "bytes": 47002
+  },
   "audio/wildschwein_de_fact4.m4a": {
    "sha256": "6193578603a70475d6646d72cfa53d6d3b7e287179355de78cce4f53b4b1a1e9",
    "bytes": 42743
+  },
+  "audio/koikarpfen_en_fact5.m4a": {
+   "sha256": "2faa8c2418accfb82dc0b5a2d1168cf07159a78583cd0318180abdc325450a76",
+   "bytes": 31699
   },
   "audio/schnee-eule_es_fact1.m4a": {
    "sha256": "b7da6cceb869d01fcf41a6b3c9de77681bcb2cee404fc497f3cdf26359d3ac18",
@@ -1380,6 +2268,14 @@
    "sha256": "bb80b09f56784d209ff8f6c063619f31d2e7ec5f6eb00fec40337ccba669c7ba",
    "bytes": 282820
   },
+  "audio/wuestenbussard_es_fact2.m4a": {
+   "sha256": "36f1b10c02d85ea4de809f30178f4448634ae476b9c32bd3ba8ac523df761879",
+   "bytes": 36967
+  },
+  "audio/spiegelkarpfen_es_fact5.m4a": {
+   "sha256": "e4ead55dad9c0cabd3dfe02dddac3c39dc8cb7c8fc23697c18956e79936bdc7d",
+   "bytes": 36577
+  },
   "audio/dybowskiwild_en_fact2.m4a": {
    "sha256": "99f0b3e2abd9c8200a33df6816ad458fb6e5b082064b406aeb1ef99cedf93f8d",
    "bytes": 23595
@@ -1400,6 +2296,10 @@
    "sha256": "db070d9914bf9ddcd25c7eb21b632f7a85565b088e2b272c5746437b867217c0",
    "bytes": 37497
   },
+  "audio/ouessant-schaf_es_fact1.m4a": {
+   "sha256": "8a2a21811e75da8a561d34db4cd61a84635e3b5ef0f0e8649ff711f2caeb4318",
+   "bytes": 37563
+  },
   "audio/zwergziege_en_fact1.m4a": {
    "sha256": "da09a5f00d2f98d5bcb626b2c1e9ab227498dae49811e6021d3968f192af2498",
    "bytes": 44525
@@ -1407,6 +2307,14 @@
   "audio/polarwolf_de_fact5.m4a": {
    "sha256": "3cf33f3d96066a810ded0bae593ab7a3a27b2f9d15d5aba80660322bbafb69a6",
    "bytes": 34525
+  },
+  "audio/truthahngeier_es.m4a": {
+   "sha256": "798a67d5eb8aa80a8d2d5251c1f03cc511f4ca2656744ffaf2b164972f56ec5c",
+   "bytes": 239758
+  },
+  "audio/honigbiene_es.m4a": {
+   "sha256": "063eb632b060c0a8644e49265a2dcda1e29aee84a07a2032ede35a20b857b6c4",
+   "bytes": 255303
   },
   "audio/alpaka_en_fact4.m4a": {
    "sha256": "c5436d0f967fa33dd138a2468aacea2f77813a96ddfd434b17135b011dd99615",
@@ -1419,6 +2327,18 @@
   "audio/zwergesel_en_fact4.m4a": {
    "sha256": "987a893d18eb90152dc90acb66ef9f8475c8461da0244ca505beca556fbd3a8e",
    "bytes": 37102
+  },
+  "audio/mandarinente_en_fact1.m4a": {
+   "sha256": "296a1d9f4895bfa0a90b7154e8b89014a49cc5e705d3c6b8a3ed1a5e84010121",
+   "bytes": 45799
+  },
+  "audio/graugans_es_fact4.m4a": {
+   "sha256": "ecf056b331285f8d699b759489316dd57b6c3966ebd6d76954eef1a88389e4d7",
+   "bytes": 62795
+  },
+  "audio/graugans_es_fact5.m4a": {
+   "sha256": "783fc9f2fbaece334d737bad019f34bed04c188afe86bb22305b05d93e529737",
+   "bytes": 44894
   },
   "audio/zwergesel_en_fact5.m4a": {
    "sha256": "9e1d52d05eebed3c5f96dea53ba89fc2827cbf5776d6c2283ade88da12324112",
@@ -1464,6 +2384,14 @@
    "sha256": "88d72c9763912d656b323d8a19e9807e16569a9a6329a7ce317c7d25f05397b3",
    "bytes": 46847
   },
+  "audio/spiegelkarpfen_es_fact4.m4a": {
+   "sha256": "eaed62d1dd775cf512efaa83f22dab1bb4d908aeaaea4376ae6f8318c218d3cb",
+   "bytes": 46726
+  },
+  "audio/wuestenbussard_es_fact3.m4a": {
+   "sha256": "7eee4a384327dbc330ebf06e5d10dffe93f7bfb8d16dba3d08ec1fadbde1c65d",
+   "bytes": 17903
+  },
   "audio/weissstorch_es_fact1.m4a": {
    "sha256": "935c6b7a4046d35967b99318e7d7796dd9725831a01779550401414df05e7987",
    "bytes": 42285
@@ -1480,6 +2408,14 @@
    "sha256": "e019225cc4adce4937c87c562ee6ef730266c8c72c1e1fbe963f211ba819c0ed",
    "bytes": 252619
   },
+  "audio/uhu_es_fact5.m4a": {
+   "sha256": "dd6429e8a524ed9ed60a3739740c4047527075ae20400060d7d716cb52ed9055",
+   "bytes": 36778
+  },
+  "audio/wuestenbussard_es_fact1.m4a": {
+   "sha256": "80790083cd0870a89087a4c6a8189084b507ca043e0754eeb10e7fa689eea90a",
+   "bytes": 30681
+  },
   "audio/dybowskiwild_en_fact1.m4a": {
    "sha256": "a2138e7ce1f5742d1473d9958f54fc441f1a88d42f9340bc39d68b0b4a0b2ed3",
    "bytes": 28040
@@ -1487,6 +2423,10 @@
   "audio/wildschwein_es_fact5.m4a": {
    "sha256": "88c54d7fec6faf3a1e55668a6a903980c6c8e14d097f36b5b1bab50eb7d75618",
    "bytes": 30445
+  },
+  "audio/mufflon_en_fact5.m4a": {
+   "sha256": "c572f3c47273c077e4130421a548795b2ba2059ad6328701c8b18fa9c0667ddb",
+   "bytes": 33435
   },
   "audio/europaeische-sumpfschildkroete_es_fact4.m4a": {
    "sha256": "f89026bb4a8031b0f8e3df6201a6efedb6340f41c58c758d0091712a1942d289",
@@ -1496,6 +2436,10 @@
    "sha256": "6ad90bdc5b957052f3908fa0012f97f99a5037e26eeef8348c59fe7a3a9c9dee",
    "bytes": 34039
   },
+  "audio/ouessant-schaf_es_fact2.m4a": {
+   "sha256": "7501bcb472db703cd1ace4e76480d950f0cf52895aa6a296e995873a550c8528",
+   "bytes": 47272
+  },
   "audio/zwergziege_en_fact2.m4a": {
    "sha256": "20bf3c826dde440d293d9a56c4e5a4f211176a3a447de6c2a8559fa6e580f512",
    "bytes": 48330
@@ -1504,9 +2448,21 @@
    "sha256": "e33e8fe251b098861970af5a02d0599924096d10203e164bc3533548d7980807",
    "bytes": 19824
   },
+  "audio/moenchsgeier_de_fact5.m4a": {
+   "sha256": "67b55afedcd661a224d859adba5c1e0e5f0ca749aefa74ed01acd87e39eb62bf",
+   "bytes": 31145
+  },
+  "audio/schopfkarakara_es_fact5.m4a": {
+   "sha256": "c128e6684dc5d3f1d25ddcd57525d4ac531ad4741438d75d1db757aa31f2004c",
+   "bytes": 54169
+  },
   "audio/gaensegeier_de_fact5.m4a": {
    "sha256": "88068ef533d47251bf4e2b22c69c08d44932f17a559bb0fe317ecc6c08949e29",
    "bytes": 26513
+  },
+  "audio/damwild_de_fact5.m4a": {
+   "sha256": "56fc2c9db40ec071d3741977a87d608f47f442cf65113e7b0c36644ab7c120d1",
+   "bytes": 40306
   },
   "audio/wildschwein_es.m4a": {
    "sha256": "497960f3d3628f6597480fa51e91eae4607c2de27c114c7f5863f8839cb154e3",
@@ -1516,6 +2472,10 @@
    "sha256": "9fc7efc9564726af1bbc7cbc5a95b0e54c601fed40e724f0fa14300da3c643d5",
    "bytes": 23806
   },
+  "audio/truthahngeier_es_fact4.m4a": {
+   "sha256": "4e5a099b272d8f7ec53d0f17b140673d710cefa5806125a620e1ee295aa58b23",
+   "bytes": 29386
+  },
   "audio/rotfuchs_de_fact5.m4a": {
    "sha256": "d87ae2ac4a7c9fb58ef6e56b7ba0354b5e9b0159b9227d587c92e8b72b7566ca",
    "bytes": 43589
@@ -1523,6 +2483,18 @@
   "audio/waldrapp_en.m4a": {
    "sha256": "007b8414ffa5fa43220d71e13f9e3f6197a3aa782e8bf2db95336f1e9f1d1150",
    "bytes": 233137
+  },
+  "audio/mandarinente_en_fact2.m4a": {
+   "sha256": "eee6a434f6573e6fd9914fb0f1ce51c5e721ccaa841ba86ca2ba63cb97066c7d",
+   "bytes": 29569
+  },
+  "audio/mandarinente_en_fact3.m4a": {
+   "sha256": "09a4c16e939fb8fd1e9a42789901eabddd50d79c5f9bed7ff6347c6e02bffb69",
+   "bytes": 31909
+  },
+  "audio/truthahngeier_es_fact5.m4a": {
+   "sha256": "2e349dfd130b214db9ffa93b252c2c91ac6b6affa49aeca1f8b3a8dcde5d49c6",
+   "bytes": 31453
   },
   "audio/rotfuchs_de_fact4.m4a": {
    "sha256": "ca03b4591a0763e9490bcbc3ae36b27862861dbaa1052ea187e0475551fc992a",
@@ -1536,6 +2508,18 @@
    "sha256": "105a47511bf2032ccab96708142b2ad157c38abee0f713e121dab79072109225",
    "bytes": 249735
   },
+  "audio/damwild_de_fact4.m4a": {
+   "sha256": "7f26c57137701cbe59f2ac2d503879dbe5a1c2a68b0c9ba6e9f5fa5c26c069a1",
+   "bytes": 23316
+  },
+  "audio/uhu_de.m4a": {
+   "sha256": "5c539718204d646e177400aa05e948606e98e74656bb975d9b6e39818e759e17",
+   "bytes": 246403
+  },
+  "audio/schopfkarakara_es_fact4.m4a": {
+   "sha256": "9614b85eaef0873b54490c17c52f9befa5dd0043f5a0895408bb71bd3ca0bc8d",
+   "bytes": 49286
+  },
   "audio/gaensegeier_de_fact4.m4a": {
    "sha256": "ed843b946890814479332420b5d3cc1214b7dcad10ca0ca09027cc1833835b2e",
    "bytes": 25666
@@ -1543,6 +2527,10 @@
   "audio/gaensegeier_en.m4a": {
    "sha256": "5e20e918c237c9ef48d7830f1699e98c3f09df8fa5d8a83c1953b735dda0f3c9",
    "bytes": 233202
+  },
+  "audio/moenchsgeier_de_fact4.m4a": {
+   "sha256": "9f6a3e16c6962d2280754f22b87920c61e1e3f5685138eab73651a089430f749",
+   "bytes": 43999
   },
   "audio/waldrapp_de_fact2.m4a": {
    "sha256": "aee19adda5aa6375100fcd8ef9ef836963e86402fcfcb1bcc0b191e76ec752e2",
@@ -1552,9 +2540,21 @@
    "sha256": "dbb18ae0d9e520f0b809db7d3efeea3779e132f9d88e3d15aa97135a6f587c7b",
    "bytes": 39861
   },
+  "audio/ouessant-schaf_es_fact3.m4a": {
+   "sha256": "5f6ca8080ceabd35d745640a62265af4297da36400f11e98c219495f5c146035",
+   "bytes": 45558
+  },
   "audio/europaeische-sumpfschildkroete_es_fact5.m4a": {
    "sha256": "a92b0f40ea0ae946ccc7c64a9262f73c05bfa7e1f55c647cb62ee59ba3741285",
    "bytes": 43945
+  },
+  "audio/mufflon_en_fact4.m4a": {
+   "sha256": "09ad822051302a9dd56bf8eec35c10298d5934db5d7b01b92658f1fcf4ab0123",
+   "bytes": 35716
+  },
+  "audio/wuestenbussard_de.m4a": {
+   "sha256": "4a80c8eb17b36e6878155eeb4825877fc870cd7703372ad6a4caccdd4c1d9603",
+   "bytes": 260570
   },
   "audio/europaeischer-fischotter_es_fact1.m4a": {
    "sha256": "bf1fa9733ed9174682e37a16fe2cae5599724e74357fab4c806adae0fd9c693e",
@@ -1576,6 +2576,18 @@
    "sha256": "329a746053bfd619d54d7a82e41a20aea4ee31d8c1e5040838ce298f3e0c93f7",
    "bytes": 177426
   },
+  "audio/uhu_es_fact4.m4a": {
+   "sha256": "22f426b72f556b819ef5f6487a01d4db8acdf54ce26d73523c596ff9dc1f774d",
+   "bytes": 62344
+  },
+  "audio/damwild_de.m4a": {
+   "sha256": "b96086b6eed40d290b34cce74abac986fbf74c869407af3bcdd7f4c2cebde2ca",
+   "bytes": 189877
+  },
+  "audio/europaeischer-dachs_es.m4a": {
+   "sha256": "b05021ae528f3fd3b856cb8f0c09cfce97ecfd2045d71698784e2cfb92ef2872",
+   "bytes": 249358
+  },
   "audio/luchs_en_fact3.m4a": {
    "sha256": "593c8f0cbe369def863742123b7bb77ad075e501759282ea4f582e3562a91d0b",
    "bytes": 27789
@@ -1587,6 +2599,14 @@
   "audio/luchs_es.m4a": {
    "sha256": "35da24f5a6e5aebef16d3c2d1e675c48b6979ed6b01140bc383b6a1b27098465",
    "bytes": 279567
+  },
+  "audio/spiegelkarpfen_es_fact3.m4a": {
+   "sha256": "4fd10a209f68c861a2f75a1f25eb29bb1a91b3090dc9be8177beaed0ff131bbb",
+   "bytes": 45442
+  },
+  "audio/wuestenbussard_es_fact4.m4a": {
+   "sha256": "e7b2a9cdeb0704dee6c3c2c80e5debb0bf7a3da5b507371b7575daf7559de287",
+   "bytes": 39922
   },
   "audio/schnee-eule_de_fact5.m4a": {
    "sha256": "3933702a7b11965e48575556edd5e4bace4b69ed341e8f0de0cabd503bcb815a",
@@ -1620,6 +2640,14 @@
    "sha256": "0f83b77ca05fd3a26de1a2e80fe5da177750aaaec7385041f9e856d766f5b0df",
    "bytes": 36158
   },
+  "audio/graugans_es_fact2.m4a": {
+   "sha256": "15d916e95889ea603088df74e702d2764f2611a29e6c212ca5e396d2cc0eaffd",
+   "bytes": 36191
+  },
+  "audio/truthahngeier_es_fact1.m4a": {
+   "sha256": "2e83da5ae58787178a287591ee22403c8ee84c76cea997f0ccb993741e065dc8",
+   "bytes": 37352
+  },
   "audio/wildschwein_de.m4a": {
    "sha256": "42b0ba8469b3431dc32a29b093d381d01d9de0cfff92350f6e02109bdc34ea30",
    "bytes": 248834
@@ -1639,6 +2667,10 @@
   "audio/rotfuchs_de_fact1.m4a": {
    "sha256": "c9f0c71966022d6ee5841dc971eca0a8ef471936cbfc7eea57cb7baf1e17b46d",
    "bytes": 55610
+  },
+  "audio/graugans_es_fact3.m4a": {
+   "sha256": "04a1641487fbcab7917c4c44eddcb91291a93ec744cfb350ba5b3acf5654268f",
+   "bytes": 42145
   },
   "audio/alpaka_en_fact3.m4a": {
    "sha256": "a5df8d28df618d6067a77c2169f085b9ad5d26501e950f61f9b4008d64f914be",
@@ -1660,6 +2692,22 @@
    "sha256": "0e1abf6a1493901608078013c610fc2ea7e65bd1be13a8fdfd393ee7e1f25e65",
    "bytes": 57506
   },
+  "audio/schopfkarakara_es_fact1.m4a": {
+   "sha256": "7666aef5b3c350fd55e6329ffd8e8d8c1dbb52971db0adeaebf9f06490f95d80",
+   "bytes": 55313
+  },
+  "audio/damwild_de_fact1.m4a": {
+   "sha256": "f9e4d19a1330ebb3c1faf71a3c382aff7d38650936ed09c43d227549c829f0b5",
+   "bytes": 34300
+  },
+  "audio/uhu_es.m4a": {
+   "sha256": "ee92b690ad967e6d259a97d6f9c182399821eff734ae951e565e4a5b2929afc7",
+   "bytes": 280664
+  },
+  "audio/mufflon_en.m4a": {
+   "sha256": "e256bed7925c299ce805ef658a3dbd5abe699a1ba1c3dc2b5dc3f9f21e1d91bd",
+   "bytes": 254406
+  },
   "audio/braunbaer_en.m4a": {
    "sha256": "4fea4cd1deace10e5533a02d27f057cbe89932517aec66cc9af6ef19cd871757",
    "bytes": 230873
@@ -1668,6 +2716,14 @@
    "sha256": "c781e343fa714750a06e4da93707d031aed6b8405e00ea79de2ce78a6ee6a99c",
    "bytes": 48868
   },
+  "audio/moenchsgeier_de_fact1.m4a": {
+   "sha256": "e287bf043d627616780a627a4cede5d5e9b38896ef3c062d5e250b5b0c8b769f",
+   "bytes": 21642
+  },
+  "audio/wuestenbussard_es.m4a": {
+   "sha256": "a8bcb1b7d23fdb0ab217fa291ce7077c9cfe62cffc24367ffaef0a668a4a5596",
+   "bytes": 234456
+  },
   "audio/europaeischer-fischotter_es_fact4.m4a": {
    "sha256": "05dc1b9fc127405189834874a956d558858c9573944c37f44f6f46d6d64d76fe",
    "bytes": 29616
@@ -1675,6 +2731,10 @@
   "audio/wildkatze_en.m4a": {
    "sha256": "afb7bf3506bf8fd8168185692181f38bf23bdabd5e1fe46078c6f538696a2945",
    "bytes": 251287
+  },
+  "audio/mufflon_en_fact1.m4a": {
+   "sha256": "14cb8945fdd19f31ee5b0f25698de299b6c1b3b1edd5be3c0b8c5d6c1d5b36da",
+   "bytes": 37632
   },
   "audio/dybowskiwild_en_fact5.m4a": {
    "sha256": "1f21d843351c8b9d9e5c5cb17cc0e52d0b4c0b200bec68e4f4df85316a4f7d41",
@@ -1692,9 +2752,25 @@
    "sha256": "aea14fe6c06933469f3b3f7b78e31f58653ddd252d72aae2ca9a1c048b16899e",
    "bytes": 248539
   },
+  "audio/wuestenbussard_es_fact5.m4a": {
+   "sha256": "38dbbcd54b9ef181871af3aebce5730b0f8908896f43824295e693856a47f111",
+   "bytes": 27401
+  },
   "audio/uhu_es_fact1.m4a": {
    "sha256": "e04c7f4d02aba78d7582a2d4bdb5dcc50857e5ca4b550ff899f11903ea8b6429",
    "bytes": 40125
+  },
+  "audio/spiegelkarpfen_es_fact2.m4a": {
+   "sha256": "0d360c15a50f90d31d26888c4fb476340406d909f19a15c57c91bb0fbae1bfd6",
+   "bytes": 38817
+  },
+  "audio/damwild_es.m4a": {
+   "sha256": "ffc3393a20f1d1ca466cc0213fb120cf19fa350cf56bd11b8edda7c4fecbdbae",
+   "bytes": 210799
+  },
+  "audio/europaeischer-dachs_de.m4a": {
+   "sha256": "febd9a0d805471f4187f71b15d976fff5390a5769e5d984dda7c4d1eedf96b97",
+   "bytes": 250821
   },
   "audio/alpaka_es.m4a": {
    "sha256": "182bf5b2fd08d179ab62eac15d341924c0a1bd6f1d9110197a06baf674f822ab",
@@ -1720,6 +2796,10 @@
    "sha256": "1c8fb043a9ecdfa828676ba41592ab6e4826079bbfe87cd440ff3f3b502e4d69",
    "bytes": 41951
   },
+  "audio/mufflon_en_fact3.m4a": {
+   "sha256": "705ad830efff59760812848dcfee0bced25fdc26cbdc12ebfca65b182b2b4bdc",
+   "bytes": 53464
+  },
   "audio/europaeische-sumpfschildkroete_es_fact2.m4a": {
    "sha256": "ec9f56f664318266a29da12f2069dae2106383e17f5bfcb8e754f47c89059e21",
    "bytes": 24945
@@ -1728,6 +2808,14 @@
    "sha256": "97c79548d39ed5fbdb4788f54031018084fe96a29a30ec46ae8bfb46ea74be9e",
    "bytes": 251376
   },
+  "audio/moenchsgeier_de_fact3.m4a": {
+   "sha256": "797533952c4aaf8f3b79d0938e982851f3b02df77a491f0c56941f4a4fa0619e",
+   "bytes": 27450
+  },
+  "audio/andenkondor_en.m4a": {
+   "sha256": "483e01e962057efd81448ee7ae7cc866bb5efde6d96be61e926161c9303fc9d2",
+   "bytes": 257866
+  },
   "audio/zwergziege_en_fact4.m4a": {
    "sha256": "28e3c0eb66b24dc08f7c033cb083b7bff3775f6bacf22ab219e28e2f832ac290",
    "bytes": 34406
@@ -1735,6 +2823,30 @@
   "audio/waldrapp_de_fact5.m4a": {
    "sha256": "a83ace254f88194061202a5e9d73c50a3d531ebd236122c5541434d8b7d53bab",
    "bytes": 36579
+  },
+  "audio/ouessant-schaf_es_fact4.m4a": {
+   "sha256": "688705f2bc627b38af8d0c683088930759eba627cd081b7ad164b97f4fac468a",
+   "bytes": 40490
+  },
+  "audio/spiegelkarpfen_en.m4a": {
+   "sha256": "19075b1647284484b1191046c87257e479fc55e942f1da16eaf3b7dde4614b9f",
+   "bytes": 233344
+  },
+  "audio/damwild_de_fact3.m4a": {
+   "sha256": "881f7c4496d39d8e6861c51c0dcf0c921af3d6c3b973f07b04d189936bfa3a17",
+   "bytes": 51413
+  },
+  "audio/schopfkarakara_es_fact3.m4a": {
+   "sha256": "28281eb40c5969ff329737aafac587ab3c5a3a997879488d7b6834b97f277187",
+   "bytes": 44480
+  },
+  "audio/honigbiene_de.m4a": {
+   "sha256": "16ddfb03bba50fffb0af50d9e93ac9a491793045392a7ebfbed7e6f4c4c8c5bb",
+   "bytes": 271277
+  },
+  "audio/truthahngeier_de.m4a": {
+   "sha256": "12d048cb50ba5ec18f3d67e901e2a5fac66947059900820772803a3d16411fca",
+   "bytes": 241931
   },
   "audio/gaensegeier_de_fact3.m4a": {
    "sha256": "d574d4adcfce9ee1a3b0463972d78ccccee1a359e3792a67d8e548aa9ce1af9c",
@@ -1747,6 +2859,18 @@
   "audio/alpaka_en_fact1.m4a": {
    "sha256": "eff471c4a3ed02d0c11ab71388a5a4e795f8b0a6496919541cc1540ca9c923c7",
    "bytes": 52570
+  },
+  "audio/mandarinente_en_fact4.m4a": {
+   "sha256": "902a939820ca524329eca83e19435f6f5250b48f8f40545c2db1f0f48d7af4c6",
+   "bytes": 25162
+  },
+  "audio/graugans_es_fact1.m4a": {
+   "sha256": "a7b07aaa62a57d72691cbb54f43883848e91264ccd44f49fd0205a395d8dbf3b",
+   "bytes": 47718
+  },
+  "audio/truthahngeier_es_fact2.m4a": {
+   "sha256": "0355db5630b3a7eba39c9db63bd3c550729aa43bd0d67d050b4b40f95e31e1c5",
+   "bytes": 34560
   },
   "audio/rotfuchs_de_fact3.m4a": {
    "sha256": "e5b69b87721bd326e50c69821e38a49fa44c91bbcfad68ab745da8cacf4d8f80",
@@ -1764,9 +2888,21 @@
    "sha256": "0b9498a0a0e4a57c95f796e4e4548452a8a3abfb01bcfbd3dc06774349d4ccea",
    "bytes": 16498
   },
+  "audio/truthahngeier_es_fact3.m4a": {
+   "sha256": "6079877ed1dc23b1ce71e2b5ad2b666a0284c70e0b51b8f5897b80572018485d",
+   "bytes": 37543
+  },
   "audio/rotfuchs_de_fact2.m4a": {
    "sha256": "9e2875485c74a526d10e583f6e877fcd672aefc0419741c02cfbe51d9117e978",
    "bytes": 41056
+  },
+  "audio/mandarinente_en_fact5.m4a": {
+   "sha256": "bfee5da755fceb0d9ea745b51906b3bb53e64a1276c242b54625d049709c17c5",
+   "bytes": 33836
+  },
+  "audio/schopfkarakara_es_fact2.m4a": {
+   "sha256": "37c1882179e8d904ec2294dd3df499d22e53d8178c94f3805bcf5031d3e0b9ce",
+   "bytes": 35960
   },
   "audio/gaensegeier_de_fact2.m4a": {
    "sha256": "766f246e0e8cb01f68e56f5775408b519ff495c00999db247612e09be9bf2801",
@@ -1776,6 +2912,14 @@
    "sha256": "aa361131c8fd8e925df8c0ddd57a1e3c1318d2f09bd1b289b3f589632b385dc5",
    "bytes": 49267
   },
+  "audio/damwild_de_fact2.m4a": {
+   "sha256": "7a3532a77eef8325be6267660457e6a0fd56b453a9a9486c3d67d8c1de692cf1",
+   "bytes": 37315
+  },
+  "audio/ouessant-schaf_es_fact5.m4a": {
+   "sha256": "1962f0dc667e7c5a78c2efec6d074284ad38ffc922d02a0025064a850cae8dd1",
+   "bytes": 46770
+  },
   "audio/waldrapp_de_fact4.m4a": {
    "sha256": "1b01a01015468291fca793d77732e75b10bac3b2f430e5dd650e0280a8356559",
    "bytes": 23166
@@ -1783,6 +2927,10 @@
   "audio/zwergziege_en_fact5.m4a": {
    "sha256": "3106bf03240c53fb3347160cef36b963e019bf18035e6618df07439c616324ed",
    "bytes": 21258
+  },
+  "audio/moenchsgeier_de_fact2.m4a": {
+   "sha256": "5184a858308c462a9df2c1d54167f7d6b104fe281b9f1d22bcc316c450c0b982",
+   "bytes": 32484
   },
   "audio/europaeischer-fischotter_de.m4a": {
    "sha256": "a09253e6fb437913120163eb9d02126c4fe71de14a1a5d87c299d7b013eb6e5b",
@@ -1792,9 +2940,21 @@
    "sha256": "1b57a19477fd841d782da438c84e75e07cadc7a13ed56555a2d89388f79c606e",
    "bytes": 23627
   },
+  "audio/mufflon_en_fact2.m4a": {
+   "sha256": "d0380e8981501fe36c607612bbed75227d149cad53d1eeb92c13e67669069c25",
+   "bytes": 30105
+  },
   "audio/wildschwein_es_fact2.m4a": {
    "sha256": "e5efe59ee3ed7ee0e35fbb38252acabdddc63e47f25aeca88a1c25a16d628cf0",
    "bytes": 49461
+  },
+  "audio/uhu_es_fact2.m4a": {
+   "sha256": "193466fe660d34136b145e54519de6f384bb8e66a34b2f05cf0c50fc253ba974",
+   "bytes": 39267
+  },
+  "audio/spiegelkarpfen_es_fact1.m4a": {
+   "sha256": "486a318406e1b81b19cf0fb9f2abcac237cc1d46ecdb30eb80817574b966c2ba",
+   "bytes": 40330
   },
   "audio/luchs_en_fact5.m4a": {
    "sha256": "bd6ae965551681a6e23087d98f63420482497da4c2fcdc7e3d17626375046c0d",
@@ -1807,15 +2967,15 @@
  },
  "counts": {
   "enclosures": 28,
-  "species": 42,
+  "species": 43,
   "speciesReferenced": 30,
   "paths": 82,
   "features": 59,
   "viewpoints": 73,
-  "images": 42,
+  "images": 43,
   "animalLocations": 0,
   "catalogueEntries": 58,
-  "audio": 398
+  "audio": 687
  },
  "attribution": [
   "Map data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
@@ -1825,7 +2985,7 @@
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review.",
   "This bundle covers Wildparadies Tripsdrill only. The neighbouring Erlebnispark amusement park is not part of the zoo boundary."
  ],
- "updatedAt": "2026-11-09T07:44:35Z",
+ "updatedAt": "2026-12-28T21:04:32Z",
  "website": "https://tripsdrill.de/de/wildparadies/",
  "ticketShop": "https://tripsdrill.de/de/informationen/tickets-gutscheine/tickets"
 }
