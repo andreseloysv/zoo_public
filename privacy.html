@@ -22,18 +22,16 @@
 <main id="main">
 
 <h1>Datenschutzerklärung</h1>
-<p class="meta">Your Zoo für iOS und Android, Version 1.2 · Stand: 3. November 2026</p>
+<p class="meta">Your Zoo für iOS und Android · Stand: 28. Dezember 2026</p>
 
 <h2 id="kurz">Kurz gesagt</h2>
 <ul>
   <li>Es gibt kein Konto, keine Anmeldung und keine Nutzerkennung.</li>
   <li>Keine Analyse, keine Absturzberichte, keine Werbung, kein Tracking. Die App meldet nichts über dich an irgendjemanden.</li>
-  <li>Dein Standort und die Kompassrichtung werden nur im Gerät verarbeitet und nie übertragen.</li>
+  <li>Standort und Kompassrichtung werden ausschließlich auf dem Gerät verarbeitet und nie übertragen. Welche Aufnahmen die App vorab lädt, hängt allerdings von den Gehegen in deiner Nähe ab; siehe <a href="#netz">Was das Gerät verlässt</a>.</li>
   <li>Kamera und Fotos werden ausschließlich dafür benutzt, deine eigene Zoo-Karte einzulesen. Die Karte bleibt
   verschlüsselt auf dem Gerät und wird gelöscht, sobald du sie löschst.</li>
-  <li>Netzanfragen stellt die App nur für Inhalts-Updates des Zoo-Pakets. Unter iOS lädt zusätzlich die
-  Apple-Grundkarte im Karten-Screen Kartendaten von Apple; unter Android zeichnet die App die Karte aus den eigenen
-  Zoo-Daten und lädt nichts nach. Mehr dazu unter <a href="#netz">Was das Gerät verlässt</a>.</li>
+  <li>Online geht die App nur, um die Zoos, die du auswählst, ihre Updates und die aufgenommenen Geschichten von einer öffentlichen Datei-Ablage zu laden. Unter iOS lädt zusätzlich die Apple-Grundkarte im Karten-Screen Kartendaten von Apple; unter Android zeichnet die App die Karte selbst aus den Daten des Zoos und lädt nichts nach. Siehe <a href="#netz">Was das Gerät verlässt</a>.</li>
   <li>Der Entwickler betreibt keinen Server, auf dem Daten über dich liegen könnten.</li>
 </ul>
 
@@ -54,7 +52,7 @@ dann nur noch, was du selbst auf der Karte oder in der Liste antippst.</p>
   <li>Bewegungsrichtung und Geschwindigkeit aus der Ortung,</li>
   <li>der Zeitstempel.</li>
 </ul>
-<p>Diese Werte werden <strong>nur im Arbeitsspeicher</strong> gegen die mitgelieferte Gehege-Geometrie
+<p>Diese Werte werden <strong>nur im Arbeitsspeicher</strong> gegen die Gehege-Geometrie des Zoos auf dem Gerät
 gerechnet. Sie werden nicht gespeichert, nicht protokolliert und nicht übertragen — mit der einzigen Ausnahme
 der freiwilligen Aufzeichnungen weiter unten. Die App kennt keine Adresse zu deiner Position und fragt keinen
 Geocoding-Dienst.</p>
@@ -119,34 +117,44 @@ gewählte Sprache, die Wiedergabegeschwindigkeit, die Standortquelle, welche Geh
 hast, welcher der fünf Fakten je Art zuletzt dran war, ob der Offline-Modus erzwungen ist, die Adresse des
 Update-Servers und der Zeitpunkt der letzten Update-Prüfung. Nichts davon identifiziert dich, und nichts davon
 wird versendet. Unter Android sind diese Einstellungen von der Cloud-Sicherung ausgeschlossen.</p>
+<p>Auch die geladenen Zoos und die bereits geladenen Aufnahmen liegen auf dem Gerät (die Aufnahmen im Zwischenspeicher der App, den das System bei Platzmangel leeren kann). Das sind Inhaltsdateien, keine Daten über dich, und sie werden nirgendwohin gesendet.</p>
 
 <h2 id="netz">Was das Gerät verlässt</h2>
-<p>Die App enthält genau einen eigenen Netzwerk-Client und nutzt unter iOS darüber hinaus die Karten-Komponente
+<p>Die App lädt Dateien von einer einzigen öffentlichen Datei-Ablage. Unter iOS nutzt sie zusätzlich die Karte
 von Apple. Das sind alle Fälle:</p>
 
-<h3>1. Inhalts-Updates für das Zoo-Paket</h3>
-<p>Höchstens einmal pro Stunde — und immer, wenn du in den Einstellungen „Nach Updates suchen“ antippst — fragt
-die App eine Datei-Ablage ab, standardmäßig
-<code>raw.githubusercontent.com/andreseloysv/zoo</code>. Geladen werden der Zoo-Index, die Manifest-Datei und,
-nur wenn eine neuere Version vorliegt, die geänderten Inhalts­dateien.</p>
+<h3>1. Zoos, Updates und Aufnahmen aus der Datei-Ablage</h3>
+<p>Die Dateien der App kommen aus einer einfachen Datei-Ablage, standardmäßig
+<code>raw.githubusercontent.com/andreseloysv/zoo_public</code>:</p>
+<ul>
+  <li><strong>Updates:</strong> Höchstens einmal pro Stunde — und immer, wenn du in den Einstellungen „Nach Updates
+  suchen“ antippst — lädt die App den Zoo-Index und das Manifest deines Zoos und, nur wenn eine neuere Version
+  vorliegt, die geänderten Dateien.</li>
+  <li><strong>Weitere Zoos:</strong> Wählst du einen Zoo, der noch nicht auf deinem Handy ist, lädt die App seine
+  Dateien einmal.</li>
+  <li><strong>Aufgenommene Geschichten:</strong> Wenn eine Geschichte startet, und vorab für die Gehege im Umkreis
+  von etwa 150 Metern, lädt die App deren Aufnahmen und behält sie für das nächste Mal auf dem Gerät. Die Namen
+  dieser Dateien verraten, zu welchen Tieren dein Gerät Geschichten geladen hat.</li>
+</ul>
 <p><strong>Gesendet wird dabei nichts außer der Anfrage selbst:</strong> die Adresse der gewünschten Datei und
-eine Kennzeichnung der App-Version (<code>User-Agent: Your Zoo/&lt;Version&gt;</code> unter iOS, <code>Wildnis/&lt;Version&gt;</code> unter Android). Es werden keine
-Kennungen, keine Cookies (die Verbindung nutzt eine flüchtige Sitzung ohne Cookie- und Cache-Speicher), kein
-Standort und keine Kartendaten mitgeschickt. Technisch unvermeidbar ist, dass der Betreiber der Ablage — bei der
-Voreinstellung GitHub, Inc. (USA) — die IP-Adresse deines Geräts sieht und nach seinen eigenen Regeln
+eine Kennzeichnung der App (<code>User-Agent: Wildnis/&lt;Version&gt;</code>; unter iOS lädt die App Aufnahmen über die
+Standardverbindung des Systems, deren Kennzeichnung zusätzlich die Build-Nummer der App und die Versionen der
+iOS-Netzwerkkomponenten nennt). Es werden keine Kennungen, kein Standort und keine Kartendaten mitgeschickt, und die
+Ablage setzt keine Cookies. Technisch unvermeidbar ist, dass der Betreiber der Ablage — bei der Voreinstellung
+GitHub, Inc. (USA) — die IP-Adresse deines Geräts und die angefragten Dateien sieht und nach seinen eigenen Regeln
 protokollieren kann. Jede geladene Datei wird über ihre SHA-256-Prüfsumme geprüft, bevor sie eingesetzt wird.</p>
-<p>Mit dem Schalter „Offline-Modus erzwingen“ in den Einstellungen unterbleibt diese Anfrage vollständig. Die
-App funktioniert dann unverändert weiter, weil das Zoo-Paket in der App enthalten ist.</p>
+<p>Der Schalter „Offline-Modus erzwingen“ in den Einstellungen stoppt die Update-Abfragen und das Laden weiterer
+Zoos; Aufnahmen lädt die App auch dann. Der Flugmodus stoppt jede Anfrage. Die Zoos, die schon auf deinem Handy
+sind, funktionieren in jedem Fall weiter.</p>
 
 <h3>2. Die Grundkarte im Karten-Screen</h3>
 <p><strong>Unter Android</strong> gibt es keine Grundkarte von einem Dienst: Die App zeichnet Wege, Gehege und Symbole
-selbst aus den im App-Paket enthaltenen Zoo-Daten. Der Flugmodus ändert an der Karte nichts.</p>
+selbst aus den Daten des Zoos auf deinem Handy. Der Flugmodus ändert an der Karte nichts.</p>
 <p><strong>Unter iOS</strong> werden die Gehege, Wege und Symbole von Your Zoo werden über die Karte von Apple (MapKit) gezeichnet. Ist der
 Karten-Screen geöffnet, lädt MapKit die Kartendaten für den angezeigten Ausschnitt von Apple. Damit verlässt die
 Information, dass ein Gerät gerade diesen Ausschnitt betrachtet, das Telefon. Diese Anfragen stellt das
 Betriebssystem, nicht die App; nach Apples Angaben werden sie nicht mit deiner Apple-Account-ID verknüpft.
-Der Schalter „Offline-Modus erzwingen“ betrifft nur die Inhalts-Updates und verhindert diese Kartenanfragen
-nicht. Wenn du sie vermeiden willst, schalte das Gerät in den Flugmodus — Ortung, Audioguide und Zoo-Karte
+Der Schalter „Offline-Modus erzwingen“ verhindert auch diese Kartenanfragen nicht. Wenn du sie vermeiden willst, schalte das Gerät in den Flugmodus — Ortung, Audioguide und Jahreskarte
 funktionieren weiter, nur die graue Grundkarte unter den Gehegen bleibt leer bzw. zeigt nur bereits geladene
 Bereiche.</p>
 
@@ -158,11 +166,14 @@ Teil von Android und arbeitet nach Googles eigenen Datenschutzbestimmungen. Die 
 <p>In „Quellen &amp; Lizenzen“ und beim Zoo-Link öffnet ein Fingertipp die jeweilige Seite im Browser (unter iOS Safari). Ab diesem
 Moment gilt die Datenschutzerklärung der besuchten Seite.</p>
 
-<h3>Nicht im Netz: die Sprachausgabe</h3>
-<p>Die Geschichten werden von der Sprachsynthese deines Handys vorgelesen (unter iOS die von iOS, unter Android die
-Sprachausgabe des Systems). Die App sendet keinen Text an einen eigenen Sprachdienst. Zusätzliche, besser klingende
-Stimmen lädst du bei Bedarf über die Systemeinstellungen herunter, nicht über diese App. Welche Sprachausgabe
-verwendet wird und ob sie offline arbeitet, hängt von den Einstellungen deines Handys ab.</p>
+<h3>Die Stimme: Aufnahmen und die Sprachausgabe deines Handys</h3>
+<p>Die meisten Geschichten sind Aufnahmen: Audiodateien, die vorab per Sprachsynthese erzeugt wurden und wie die
+übrigen Daten des Zoos aus der oben beschriebenen Datei-Ablage kommen. Hat eine Geschichte noch keine Aufnahme oder
+lässt sich die Aufnahme nicht laden, liest die Sprachausgabe deines Handys sie vor (unter iOS die von iOS, unter
+Android die Sprachausgabe des Systems). Die App sendet keinen Text an einen Sprachdienst. Zusätzliche, besser
+klingende Stimmen für dein Handy lädst du bei Bedarf über die Systemeinstellungen herunter, nicht über diese App;
+welche Sprachausgabe verwendet wird und ob sie offline funktioniert, hängt von den Einstellungen deines Handys
+ab.</p>
 
 <h2 id="nicht">Was die App nicht tut</h2>
 <ul>
@@ -195,7 +206,7 @@ entsprechend an, dass keine Daten erhoben und keine weitergegeben werden.</p>
   <tr><td>Android: Standort, genau/ungefähr (während der Nutzung der App)</td><td>Erkennen, vor welchem Gehege du stehst</td><td>Nein</td></tr>
   <tr><td>Android: Vordergrunddienst (Standort) und Benachrichtigungen</td><td>Den Guide bei ausgeschaltetem Bildschirm am Laufen halten; zeigt den Hinweis „Dein Zoo führt dich“ mit Stopp-Taste</td><td>Nein</td></tr>
   <tr><td>Android: Vordergrunddienst (Medienwiedergabe)</td><td>Wiedergabe der Geschichten bei ausgeschaltetem Bildschirm, Steuerung auf dem Sperrbildschirm</td><td>Nein</td></tr>
-  <tr><td>Android: Internet</td><td>Inhalts-Updates für das Zoo-Paket</td><td>Ja, siehe oben</td></tr>
+  <tr><td>Android: Internet</td><td>Zoos, ihre Updates und die aufgenommenen Geschichten laden</td><td>Ja, siehe oben</td></tr>
   <tr><td>Android: Kamera / Fotos</td><td>Nicht angefordert (Kamera-App und Fotoauswahl des Systems werden genutzt)</td><td>—</td></tr>
 </table>
 <p class="small">Jede erteilte Berechtigung kannst du in den Systemeinstellungen (iOS-Einstellungen; Android-Einstellungen &gt; Apps &gt; Your Zoo &gt; Berechtigungen) jederzeit widerrufen. Ohne
@@ -220,16 +231,11 @@ darauf; es liegen ihm keine personenbezogenen Daten vor. Für die verbleibenden 
   <li><strong>Zoo-Karte:</strong> lokale Verarbeitung auf deine ausdrückliche Veranlassung hin, um dir die
   digitale Karte bereitzustellen (Art. 6 Abs. 1 lit. b DSGVO). Die Daten auf einer Mitgliedskarte können
   Name und Anrede enthalten; sie bleiben auf deinem Gerät.</li>
-  <li><strong>Inhalts-Updates:</strong> berechtigtes Interesse an aktuellen und korrekten Zoo-Inhalten
-  (Art. 6 Abs. 1 lit. f DSGVO). Die dabei unvermeidbare Übermittlung der IP-Adresse an den Betreiber der
-  Datei-Ablage kannst du mit „Offline-Modus erzwingen“ abschalten.</li>
+  <li><strong>Zoos, Updates und Aufnahmen:</strong> berechtigtes Interesse daran, dir den gewählten Zoo mit aktuellen und korrekten Inhalten und seinen aufgenommenen Geschichten bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO). Die unvermeidbare Übermittlung deiner IP-Adresse an den Betreiber der Datei-Ablage geschieht nur, wenn die App eine Datei lädt; der Flugmodus verhindert sie.</li>
   <li><strong>Aufzeichnungen:</strong> ausschließlich auf deine Einwilligung hin (Art. 6 Abs. 1 lit. a DSGVO),
   die du durch Ausschalten der Aufzeichnung und Löschen der Dateien widerrufen kannst.</li>
 </ul>
-<p><strong>Drittlandübermittlung:</strong> Bei der Update-Prüfung wird die Anfrage an GitHub, Inc. (USA)
-gerichtet, bei der Grundkarte (nur iOS) an Apple Inc. (USA); dabei wird jeweils die IP-Adresse deines Geräts übertragen.
-Beide Unternehmen sind unter dem EU-US Data Privacy Framework zertifiziert. Inhaltliche Daten aus der App werden
-nicht übermittelt.</p>
+<p><strong>Drittlandübermittlung:</strong> Zoo-Daten, Updates und Aufnahmen kommen von GitHub, Inc. (USA), die Grundkarte (nur iOS) von Apple Inc. (USA); dabei wird jeweils die IP-Adresse deines Geräts übertragen. Beide Unternehmen sind unter dem EU-US Data Privacy Framework zertifiziert. Inhaltsdaten aus der App werden nicht übertragen.</p>
 
 <h2 id="rechte">Deine Rechte</h2>
 <p>Nach der DSGVO hast du das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17),
@@ -272,13 +278,12 @@ nachvollziehen.</p>
 
 <h2 id="kontakt">Kontakt</h2>
 <p>Fragen zum Datenschutz, Widerrufe und Auskunftsersuchen: <a href="mailto:andreslaley@msn.com">andreslaley@msn.com</a></p>
-<p class="small">Your Zoo steht in keiner Verbindung zum Zoo Frankfurt. Für die Mitgliedskarte selbst und für alles,
-was am Drehkreuz passiert, gilt die Datenschutzerklärung des Zoos.</p>
+<p class="small">Your Zoo steht in keiner Verbindung zu den Zoos in der App. Für die Jahreskarte selbst und für alles, was am Drehkreuz passiert, gilt die Datenschutzerklärung des jeweiligen Zoos.</p>
 
 </main>
 <footer class="site">
-  <p>Your Zoo 1.2 · Offline-Audioguide für den Zoo Frankfurt · Keine Konten, keine Analyse, keine Werbung.</p>
-  <p class="small">Your Zoo ist ein unabhängiges Projekt und steht in keiner Verbindung zum Zoo Frankfurt.</p>
+  <p>Your Zoo · Audioguide für 65 Zoos · Keine Konten, keine Analyse, keine Werbung.</p>
+  <p class="small">Your Zoo ist ein unabhängiges Projekt und steht in keiner Verbindung zu den Zoos in der App.</p>
 </footer>
 </body>
 </html>

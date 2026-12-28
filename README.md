@@ -8,7 +8,7 @@ Public companion to the private app repository. Two jobs:
    - Attribution (OpenStreetMap, image credits, fonts): `attribution.html` (+ `.en`, `.es`)
    - Landing: `index.html` (+ `.en`, `.es`)
 2. **Content bundles** the app downloads as updates (`<zoo>/manifest.json` + files and `zoos.json`), in two channels:
-   - `ZooBundles-v2/`: all 20 zoos, with recorded narration (`<zoo>/audio/`, streamed on demand). Read by app build 10
+   - `ZooBundles-v2/`: all 65 zoos, with recorded narration (`<zoo>/audio/`, streamed on demand). Read by app build 10
      on: `https://raw.githubusercontent.com/andreseloysv/zoo_public/main/ZooBundles-v2`.
    - `ZooBundles/`: Zoo Frankfurt only. Read by the App Store build 9 (version 1.2). Leave it as it is: that build's
      engine does not score disabled enclosures as silent competitors, so it must not receive the other zoos, whose

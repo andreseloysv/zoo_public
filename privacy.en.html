@@ -22,18 +22,16 @@
 <main id="main">
 
 <h1>Privacy policy</h1>
-<p class="meta">Your Zoo for iOS and Android, version 1.2 · Effective 3 November 2026</p>
+<p class="meta">Your Zoo for iOS and Android · Effective 28 December 2026</p>
 
 <h2 id="kurz">In short</h2>
 <ul>
   <li>There is no account, no sign-in and no user identifier.</li>
   <li>No analytics, no crash reporting, no advertising, no tracking. The app reports nothing about you to anyone.</li>
-  <li>Your location and compass heading are processed on the device only and are never transmitted.</li>
+  <li>Your location and compass heading are processed on the device only and are never transmitted. Which recordings the app fetches in advance does depend on the enclosures near you; see <a href="#netz">What leaves the device</a>.</li>
   <li>Camera and photo access exist for one purpose: reading your own membership card. The card stays
   encrypted on the device and is deleted the moment you delete it.</li>
-  <li>The app makes network requests only to fetch content updates for the zoo bundle. On iOS the Apple base map
-  on the map screen additionally loads map data from Apple; on Android the map is drawn by the app from the
-  zoo's own data and loads nothing. See <a href="#netz">What leaves the device</a>.</li>
+  <li>The app goes online only to download the zoos you pick, their updates and the recorded stories, from a public file store. On iOS the Apple base map on the map screen additionally loads map data from Apple; on Android the map is drawn by the app from the zoo's own data and loads nothing. See <a href="#netz">What leaves the device</a>.</li>
   <li>The developer runs no server on which data about you could sit.</li>
 </ul>
 
@@ -53,7 +51,7 @@ enclosures you tap yourself on the map or in the list.</p>
   <li>course and speed from the location fix,</li>
   <li>the timestamp.</li>
 </ul>
-<p>These values are scored against the enclosure geometry shipped inside the app <strong>in memory only</strong>.
+<p>These values are scored against the zoo's enclosure geometry on the device <strong>in memory only</strong>.
 They are not stored, not logged and not transmitted — the one exception being the voluntary recordings described
 below. The app never looks up an address for your position and contacts no geocoding service.</p>
 <p>On iOS, while audio is playing the app keeps location updates running with the screen off, so the story continues
@@ -114,32 +112,41 @@ language, the playback speed, the location source, which enclosures you marked a
 facts per species came last, whether offline mode is forced, the address of the update server and the time of
 the last update check. None of this identifies you, and none of it is sent anywhere. On Android these settings are
 excluded from cloud backup.</p>
+<p>The zoos you downloaded and the recordings already fetched are stored on the device as well (the recordings in the app's cache, which the system may clear when space runs low). They are content files, not data about you, and are not sent anywhere.</p>
 
 <h2 id="netz">What leaves the device</h2>
-<p>The app contains exactly one network client of its own. On iOS it additionally uses Apple's map component. These
+<p>The app fetches files from one public file store. On iOS it additionally uses Apple's map component. These
 are all the cases:</p>
 
-<h3>1. Content updates for the zoo bundle</h3>
-<p>At most once an hour — and whenever you tap “Check for updates” in Settings — the app queries a plain file
-store, by default <code>raw.githubusercontent.com/andreseloysv/zoo</code>. It fetches the zoo index, the
-manifest file and, only if a newer version exists, the changed content files.</p>
+<h3>1. Zoos, updates and recordings from the file store</h3>
+<p>The app's files come from a plain file store, by default <code>raw.githubusercontent.com/andreseloysv/zoo_public</code>:</p>
+<ul>
+  <li><strong>Updates:</strong> at most once an hour, and whenever you tap “Check for updates” in Settings, the app
+  fetches the zoo index and the manifest of your zoo and, only if a newer version exists, the changed files.</li>
+  <li><strong>Other zoos:</strong> when you pick a zoo that is not on your phone yet, the app downloads its files
+  once.</li>
+  <li><strong>Recorded stories:</strong> when a story starts, and in advance for the enclosures within about 150
+  metres of you, the app fetches their recordings and keeps them on the device for next time. The names of these
+  files say which animals' stories your device fetched.</li>
+</ul>
 <p><strong>Nothing is sent but the request itself:</strong> the address of the wanted file and a marker of the
-app version (<code>User-Agent: Your Zoo/&lt;version&gt;</code> on iOS, <code>Wildnis/&lt;version&gt;</code> on Android). No identifiers, no cookies (the
-connection uses an ephemeral session with no cookie or cache storage), no location and no card data are
-included. Technically unavoidable: the operator of the file store — GitHub, Inc. (USA) with the default setting
-— sees your device's IP address and may log it under its own rules. Every downloaded file is verified against
+app (<code>User-Agent: Wildnis/&lt;version&gt;</code>; on iOS, recordings are fetched through the system's standard
+connection, whose marker also names the app's build number and the versions of the iOS network components). No
+identifiers, no location and no card data are included, and the file store sets no cookies. Technically
+unavoidable: the operator of the file store — GitHub, Inc. (USA) with the default setting — sees your device's IP
+address and the files it requests, and may log them under its own rules. Every downloaded file is verified against
 its SHA-256 checksum before it is used.</p>
-<p>The “Force offline mode” switch in Settings stops this request entirely. The app keeps working exactly as
-before, because the zoo bundle ships inside the app.</p>
+<p>The “Force offline mode” switch in Settings stops the update checks and the download of other zoos; recordings
+are still fetched while it is on. Airplane mode stops every request. The zoos already on your phone keep working
+either way.</p>
 
 <h3>2. The base map on the map screen</h3>
 <p><strong>On Android</strong> there is no base map from a service: the app draws paths, enclosures and symbols itself
-from the zoo data shipped inside the app, so airplane mode changes nothing on the map.</p>
+from the data of the zoo on your phone, so airplane mode changes nothing on the map.</p>
 <p><strong>On iOS</strong> Your Zoo draws its enclosures, paths and symbols on top of Apple's map (MapKit). While the map screen is open,
 MapKit loads map data for the visible region from Apple. That means the information that a device is currently
 looking at this region does leave the phone. These requests are made by the operating system, not by the app;
-according to Apple they are not tied to your Apple Account. The “Force offline mode” switch covers only the
-content updates and does not stop these map requests. If you want to avoid them, put the device in airplane
+according to Apple they are not tied to your Apple Account. The “Force offline mode” switch does not stop these map requests either. If you want to avoid them, put the device in airplane
 mode — location, audio guide and the digital card keep working, only the grey base map under the enclosures
 stays empty or shows just the regions already cached.</p>
 
@@ -151,11 +158,13 @@ Android and runs under Google's own privacy terms. The app does not send the pos
 <p>In “Credits &amp; licences” and on the zoo link, a tap opens the page in your browser (Safari on iOS). From that moment the privacy
 policy of the site you visit applies.</p>
 
-<h3>Not on the network: the speech</h3>
-<p>The stories are read out by the speech synthesiser of your phone (on iOS the iOS one, on Android the system
-text-to-speech engine). The app sends no text to a speech service of its own. Additional, better-sounding voices are
-downloaded through the system settings if you want them, not through this app. Which engine is used, and whether it
-works offline, depends on your phone's settings.</p>
+<h3>The voice: recordings and your phone's speech</h3>
+<p>Most stories are recordings: audio files made in advance by speech synthesis and fetched from the file store
+described above, like the rest of the zoo's data. Where a story has no recording yet, or the recording cannot be
+fetched, your phone's speech synthesiser reads it out (on iOS the iOS one, on Android the system text-to-speech
+engine). The app sends no text to any speech service. Additional, better-sounding voices for your phone are
+downloaded through the system settings if you want them, not through this app; which engine is used, and whether
+it works offline, depends on your phone's settings.</p>
 
 <h2 id="nicht">What the app does not do</h2>
 <ul>
@@ -188,7 +197,7 @@ data is collected and none is shared.</p>
   <tr><td>Android: Precise/approximate location (while using the app)</td><td>Working out which enclosure you are facing</td><td>No</td></tr>
   <tr><td>Android: Foreground service (location) and Notifications</td><td>Keeping the guide running with the screen off; shows the “Your Zoo is guiding you” notice with Stop</td><td>No</td></tr>
   <tr><td>Android: Foreground service (media playback)</td><td>Story playback with the screen off, lock-screen controls</td><td>No</td></tr>
-  <tr><td>Android: Internet</td><td>Content updates for the zoo bundle</td><td>Yes, see above</td></tr>
+  <tr><td>Android: Internet</td><td>Downloading zoos, their updates and the recorded stories</td><td>Yes, see above</td></tr>
   <tr><td>Android: Camera / photos</td><td>Not requested (system camera app and system picker are used)</td><td>—</td></tr>
 </table>
 <p class="small">Every permission you grant can be withdrawn at any time in the system settings (iOS Settings; Android Settings &gt; Apps &gt; Your Zoo &gt; Permissions). Without location you
@@ -210,15 +219,11 @@ no personal data. For the remaining points:</p>
   <li><strong>Membership card:</strong> processed locally at your explicit request in order to provide you with
   the digital card (Art. 6(1)(b) GDPR). The data on a membership card can include a name and a salutation; it
   stays on your device.</li>
-  <li><strong>Content updates:</strong> legitimate interest in current and correct zoo content (Art. 6(1)(f)
-  GDPR). The unavoidable transmission of your IP address to the operator of the file store can be switched off
-  with “Force offline mode”.</li>
+  <li><strong>Zoos, updates and recordings:</strong> legitimate interest in providing the zoo you chose with current and correct content and its recorded stories (Art. 6(1)(f) GDPR). The unavoidable transmission of your IP address to the operator of the file store happens only when the app fetches a file; airplane mode prevents it.</li>
   <li><strong>Recordings:</strong> your consent alone (Art. 6(1)(a) GDPR), which you withdraw by switching the
   recording off and deleting the files.</li>
 </ul>
-<p><strong>Transfers outside the EU:</strong> update checks are addressed to GitHub, Inc. (USA) and, on iOS, base map
-requests to Apple Inc. (USA); each transmits your device's IP address. Both companies are certified under the
-EU-US Data Privacy Framework. No content data from the app is transmitted.</p>
+<p><strong>Transfers outside the EU:</strong> zoo data, updates and recordings are fetched from GitHub, Inc. (USA) and, on iOS, base map requests go to Apple Inc. (USA); each transmits your device's IP address. Both companies are certified under the EU-US Data Privacy Framework. No content data from the app is transmitted.</p>
 
 <h2 id="rechte">Your rights</h2>
 <p>Under the GDPR you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17),
@@ -258,13 +263,12 @@ changes with it. Earlier versions can be traced through the history of the publi
 
 <h2 id="kontakt">Contact</h2>
 <p>Privacy questions, withdrawals and access requests: <a href="mailto:andreslaley@msn.com">andreslaley@msn.com</a></p>
-<p class="small">Your Zoo is not affiliated with Frankfurt Zoo. For the membership card itself and for everything
-that happens at the turnstile, the zoo's own privacy policy applies.</p>
+<p class="small">Your Zoo is not affiliated with any of the zoos it covers. For the annual pass itself and for everything that happens at the turnstile, the zoo's own privacy policy applies.</p>
 
 </main>
 <footer class="site">
-  <p>Your Zoo 1.2 · Offline audio guide for Frankfurt Zoo · No accounts, no analytics, no advertising.</p>
-  <p class="small">Your Zoo is an independent project and is not affiliated with Frankfurt Zoo.</p>
+  <p>Your Zoo · Audio guide for 65 zoos · No accounts, no analytics, no advertising.</p>
+  <p class="small">Your Zoo is an independent project and is not affiliated with any of the zoos it covers.</p>
 </footer>
 </body>
 </html>

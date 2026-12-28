@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support &amp; FAQ — Your Zoo</title>
-<meta name="description" content="How the audio guide decides, why it sometimes stays quiet, how to import your membership card, change the language and report a wrong animal.">
+<meta name="description" content="How the audio guide decides, why it sometimes stays quiet, how to add your annual pass, change the language and report a wrong animal.">
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="index, follow">
 <link rel="stylesheet" href="style.css">
@@ -48,7 +48,7 @@ waits until the next enclosure is just as unambiguous; a brief wobble never swit
     trusted, the app deliberately stays silent.</li>
     <li><strong>You are still walking.</strong> Nothing triggers as you pass by; stop for a moment.</li>
   </ul>
-  You can always tap it yourself: select the enclosure on the map, or open the list in Tier-Story.
+  You can always tap it yourself: select the enclosure on the map, or open the list in Animal Story.
 </dd>
 
 <dt>How do I get the best results?</dt>
@@ -69,37 +69,41 @@ waits until the next enclosure is just as unambiguous; a brief wobble never swit
 </dd>
 
 <dt>Does it work without a signal?</dt>
-<dd>Yes. Every text, image, path and the speech itself are inside the app. GPS comes from satellites and needs no
-mobile network. One exception, on iOS only: the grey base map under the enclosures comes from Apple and needs a connection
-the first time it is shown. Offline, the enclosures, paths and your own position stay visible; the base map
-underneath may be blank.</dd>
+<dd>Yes, once the zoo is on your phone. Frankfurt Zoo comes with the app; every other zoo you download once, when
+you pick it, and from then on its texts, photos, paths and enclosures work without a signal. Recorded stories are
+fetched while you have a signal, also in advance for the enclosures near you, and kept for next time; a story that
+cannot be fetched is read by your phone's own voice. GPS comes from satellites and needs no mobile network. One
+exception, on iOS only: the grey base map under the enclosures comes from Apple and needs a connection the first
+time it is shown. Offline, the enclosures, paths and your own position stay visible; the base map underneath may
+be blank.</dd>
 
 <dt>What is the “super fact”?</dt>
 <dd>Each species has five facts. The app remembers which one you heard last and picks a new one next time — so
 even on your tenth visit you hear something new.</dd>
 
 <dt>Can I listen faster, or read along?</dt>
-<dd>Yes. In the Tier-Story player you can set the speed to 0.9×, 1.0× or 1.2×. The full text can be shown and
+<dd>Yes. In the Animal Story player you can set the speed to 0.9×, 1.0× or 1.2×. The full text can be shown and
 follows along as it is spoken.</dd>
 
-<dt>Why does the voice sound artificial?</dt>
-<dd>The stories are read out by the device; recorded narration is not in this version yet. On iOS, in Settings under
-<em>Accessibility → Spoken Content → Voices</em> you can download a higher-quality voice for German, English or
-Spanish — the app then uses it automatically.</dd>
+<dt>Who reads the stories?</dt>
+<dd>Most stories are recorded, in German, English and Spanish, with voices made in advance by speech synthesis;
+more recordings follow step by step. A story without a recording, or one the app cannot fetch because there is no
+signal, is read out by your phone's own speech. On iOS you can download a higher-quality voice in Settings under
+<em>Accessibility → Spoken Content → Voices</em>; the app then uses it automatically.</dd>
 
 <dt>Does playback continue with the screen off?</dt>
 <dd>Yes, while a tour is running. iOS shows its blue location indicator while it does; Android shows a notification with a Stop button. After 90 seconds of
 standing still the app switches to economical positioning and wakes up as soon as you walk on.</dd>
 </dl>
 
-<h2 id="pass">Your Zoo — the card</h2>
+<h2 id="pass">Your Zoo — the annual pass</h2>
 <dl class="faq">
 
-<dt>How do I import my membership card?</dt>
-<dd>Open <strong>Your Zoo</strong> → <em>Photograph &amp; load zoo card</em>. Photograph the front, or choose
+<dt>How do I add my annual pass?</dt>
+<dd>Open <strong>Your Zoo</strong> → <em>Photograph your annual pass</em>. Photograph the front, or tap
 <em>Choose from Photos</em>. The app reads the QR code, card type, name, card number and validity and shows you
 everything for checking; correct whatever is wrong and save. After that, a tap on the card is all it takes.
-Everything stays on the device — nothing is uploaded.</dd>
+Everything stays on the device — nothing is uploaded. This works for the Frankfurt Zoo annual pass; passes from the other zoos are not supported yet.</dd>
 
 <dt>The card is not recognised properly.</dt>
 <dd>Lay it flat on an even surface, in bright indirect light, without flash (it reflects off the plastic) and
@@ -113,7 +117,7 @@ the code to show it full-screen at maximum brightness. Bring the physical card a
 zoo's reader dislikes screens.</dd>
 
 <dt>I want the card gone.</dt>
-<dd>Menu at the top right → <em>Delete card</em>. The data and the portrait are removed from the device
+<dd>Menu at the top right → <em>Delete annual pass</em>. The data and the portrait are removed from the device
 immediately. Deleting the app removes them too.</dd>
 
 <dt>Does the app tell me when my card expires?</dt>
@@ -129,15 +133,17 @@ the one in the QR code, the review screen explains the difference and uses the Q
 switches the interface, the texts <em>and</em> the speaking voice immediately. No restart needed.</dd>
 
 <dt>How much space does the app need, and how do I free some?</dt>
-<dd>The Frankfurt zoo bundle is about 33 MB and ships inside the app — it cannot be removed without deleting the
-app. If you have downloaded an updated bundle, that copy can be removed under <em>Settings → Data package →
-Remove</em>; the built-in version stays and keeps working. Recordings are deleted individually under
+<dd>Frankfurt Zoo's data (about 47 MB) ships inside the app and cannot be removed without deleting the app. Every
+other zoo takes 1 to 122 MB once downloaded; in Settings, under <em>Other zoos</em>, <em>Remove</em> deletes it
+again, and you can download it again at any time. Recorded stories you have heard are kept in the app's cache,
+which your phone may clear when space runs low. Ground-truth recordings are deleted individually under
 <em>Ground-truth recording</em>.</dd>
 
 <dt>How does new content reach the app?</dt>
-<dd>At most once an hour the app asks whether a newer version of the zoo bundle exists, and downloads only if
-something changed. You can do it manually with <em>Check for updates</em>. <em>Force offline mode</em> stops
-every such request.</dd>
+<dd>At most once an hour the app asks whether a newer version of your zoo's data exists, and downloads only what
+changed. You can do it manually with <em>Check for updates</em>. <em>Force offline mode</em> stops these checks and
+the download of other zoos; recorded stories are still fetched while it is on. Airplane mode stops every
+request.</dd>
 
 <dt>Can I use the app without granting location access?</dt>
 <dd>Yes. You only lose the automatic recognition. You then tap what you want to hear, on the map or in the
@@ -158,11 +164,11 @@ list.</dd>
 <dt>How does the card photo work on Android?</dt>
 <dd><em>Take a photo</em> opens your phone's camera app and <em>Choose</em> opens the system photo picker. Your Zoo asks for no camera or photo permission and never sees the rest of your gallery. The card is stored encrypted on the device and is not included in Android's cloud backup.</dd>
 
-<dt>Why does the voice sound artificial on Android?</dt>
-<dd>The stories are read by your phone's text-to-speech engine. To install a better voice, open Android Settings → System → Languages → Text-to-speech output (the path varies by manufacturer).</dd>
+<dt>Which voice reads the stories on Android?</dt>
+<dd>The same recorded voices as on iOS. Stories without a recording, or ones that cannot be fetched without a signal, are read by your phone's text-to-speech engine. To install a better voice, open Android Settings → System → Languages → Text-to-speech output (the path varies by manufacturer).</dd>
 
 <dt>Does the map work without a signal?</dt>
-<dd>Yes, completely. On Android the app draws paths, enclosures and symbols itself from the data shipped inside the app; there is no base map to load.</dd>
+<dd>Yes, completely. On Android the app draws paths, enclosures and symbols itself from the data of the zoo on your phone; there is no base map to load.</dd>
 
 </dl>
 
@@ -185,13 +191,12 @@ enough.</p>
 
 <h2 id="kontakt">Contact</h2>
 <p><a href="mailto:andreslaley@msn.com">andreslaley@msn.com</a> — we answer in German, English and Spanish.</p>
-<p class="small">Your Zoo is an independent project. Questions about ticket prices, opening hours, membership
-cards or the animals themselves are answered by Frankfurt Zoo, not by this app.</p>
+<p class="small">Your Zoo is an independent project. Questions about ticket prices, opening hours, annual passes or the animals themselves are answered by each zoo, not by this app.</p>
 
 </main>
 <footer class="site">
-  <p>Your Zoo 1.2 · Offline audio guide for Frankfurt Zoo · No accounts, no analytics, no advertising.</p>
-  <p class="small">Your Zoo is an independent project and is not affiliated with Frankfurt Zoo.</p>
+  <p>Your Zoo · Audio guide for 65 zoos · No accounts, no analytics, no advertising.</p>
+  <p class="small">Your Zoo is an independent project and is not affiliated with any of the zoos it covers.</p>
 </footer>
 </body>
 </html>
