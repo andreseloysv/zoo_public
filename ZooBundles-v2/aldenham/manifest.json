@@ -1,0 +1,377 @@
+{
+ "id": "aldenham",
+ "version": 1,
+ "name": {
+  "de": "Aldenham Country Park Farm",
+  "en": "Aldenham Country Park Farm",
+  "es": "Aldenham Country Park Farm"
+ },
+ "city": "Elstree",
+ "center": {
+  "latitude": 51.646718,
+  "longitude": -0.3182775
+ },
+ "bounds": {
+  "minLatitude": 51.6453658,
+  "minLongitude": -0.3200762,
+  "maxLatitude": 51.6480702,
+  "maxLongitude": -0.3164788
+ },
+ "defaultLanguage": "en",
+ "languages": [
+  "de",
+  "en",
+  "es"
+ ],
+ "files": {
+  "features.geojson": {
+   "sha256": "8b17baa057e05c36c874e01629540c9a96720f84e0f7581ccaacf02a01dcc02c",
+   "bytes": 13045
+  },
+  "species.json": {
+   "sha256": "779ab884d7b53f46999b8b9ac6d6ca0b912d12ae2bea974c77e58c0eadf4d0d1",
+   "bytes": 25271
+  },
+  "paths.geojson": {
+   "sha256": "43edb77c622a4728b889209fce0f30ca4e936b94bd0b3613009f0c39be2bd075",
+   "bytes": 5424
+  },
+  "catalogue.json": {
+   "sha256": "62fb59236dc7c502fcbd8f6c1a6e78563398f3615a813af44925c29efb0b4d41",
+   "bytes": 772
+  },
+  "animal-locations.json": {
+   "sha256": "d801aa1fb7ddcc330a5e3173372ea6af4a3d08ec58074478e85aa5603e926658",
+   "bytes": 14
+  },
+  "enclosures.geojson": {
+   "sha256": "5377fbfd4c9d87ade1ee453f46865431dd1d230616167b9005443470aa9555be",
+   "bytes": 594
+  },
+  "images/taxon-pavo-cristatus.jpg": {
+   "sha256": "a815cc12660e6f1e2639314f136c9db41490752cd53f03e47909329e359e1a83",
+   "bytes": 275035
+  },
+  "images/taxon-cavia-porcellus-dom--hausmeerschweinchen.jpg": {
+   "sha256": "e9edcb5828638da956001b00791c8b2bd1d2a48eda97fd07f09c1bdd15efd087",
+   "bytes": 287366
+  },
+  "images/taxon-equus-asinus.jpg": {
+   "sha256": "bccfb1c0ef09e7905035a5d74ea0d904b5d9f104132cdf01a1a9f9abc9ef7a40",
+   "bytes": 99271
+  },
+  "images/taxon-vicugna-pacos.jpg": {
+   "sha256": "64ff9a1470d6d4841ef2df067c120fb449e757899bb4825752f98caa7b69039e",
+   "bytes": 346688
+  },
+  "audio/donkey_de_fact4.m4a": {
+   "sha256": "56c61e27ea540cb988f334fe269d5fea08aba4fa0e9609e9e392fd5356b025ce",
+   "bytes": 41278
+  },
+  "audio/alpaca_en.m4a": {
+   "sha256": "7b2186e71d2dfcb317e673ea2fdce94345df7aa1b5970025b88615d33770cad7",
+   "bytes": 226654
+  },
+  "audio/indian-peafowl_en_fact5.m4a": {
+   "sha256": "ce2f3a6b89fd44549128b0ad0a8ab4f21a9f6fe8dbe99c37ec453935eb13163f",
+   "bytes": 21082
+  },
+  "audio/indian-peafowl_en_fact4.m4a": {
+   "sha256": "3eac82499af659d443ac0028d27d75eb8f3db87079efd92d24ecc9f5187116c0",
+   "bytes": 35256
+  },
+  "audio/donkey_de_fact5.m4a": {
+   "sha256": "14595c4d523096f519a6ef8ffc9ac8ff949d9a0f7cff5a30cf36da50c6a314d7",
+   "bytes": 47238
+  },
+  "audio/indian-peafowl_en.m4a": {
+   "sha256": "12fe91a5d8ba67ae9135aa62dd25887ec3d1ac0c0f9b41e2bde4869efac3995a",
+   "bytes": 243848
+  },
+  "audio/guinea-pig_de_fact5.m4a": {
+   "sha256": "ce35c26473502227682fd7582e08abecfc6a1918ebe4d32972bfd5c93347bd8d",
+   "bytes": 34873
+  },
+  "audio/guinea-pig_de_fact4.m4a": {
+   "sha256": "0eb7965b78fb4519b9c618d592ae4a77a4ffec07b1e6d48524420e77e9d6e145",
+   "bytes": 31337
+  },
+  "audio/donkey_de_fact2.m4a": {
+   "sha256": "2e77c852d80853019c2fbfcf5ff0c5d73d9dfe0cbe9f5811e3356c60d1d43f97",
+   "bytes": 44949
+  },
+  "audio/indian-peafowl_en_fact3.m4a": {
+   "sha256": "b34885d2a57b6ba62c0d9d9cf62ee908088e377e1fb4b1e8c2d65e38abe1858a",
+   "bytes": 30854
+  },
+  "audio/indian-peafowl_en_fact2.m4a": {
+   "sha256": "4c1b26063e25e3242da013c75a946597b2bde77e19895674464f95ad534c39b0",
+   "bytes": 26095
+  },
+  "audio/guinea-pig_de_fact1.m4a": {
+   "sha256": "50f7cacd9cc2f1ee3183f79abfc6dad9bc7fb4f72dcbefe571224fcc2fed8267",
+   "bytes": 20787
+  },
+  "audio/donkey_de_fact3.m4a": {
+   "sha256": "8a8eeb5d07525ff5cf3aaac89e67b18ba6cd236a44e7e936a532b87c0d9917c5",
+   "bytes": 27563
+  },
+  "audio/donkey_de_fact1.m4a": {
+   "sha256": "acbf76c2724c6fdfbb29cb314fafe080e506e29a9dcf5d774a6c679bb65c2d5d",
+   "bytes": 45612
+  },
+  "audio/guinea-pig_de_fact3.m4a": {
+   "sha256": "ac0deb3969d041fa7ad4d0ac650033883ca773baf1a8fd2e25ec8a400da48173",
+   "bytes": 32900
+  },
+  "audio/indian-peafowl_en_fact1.m4a": {
+   "sha256": "bb010337246a38704ab072bbfc7be6a8e91c75b2d686c337dc8226c020929e1f",
+   "bytes": 40026
+  },
+  "audio/guinea-pig_de_fact2.m4a": {
+   "sha256": "defac9f6af52261a52ac1e3a9fc2f628102b5ff9289d510559d27b20ea0ef18b",
+   "bytes": 23132
+  },
+  "audio/donkey_es_fact2.m4a": {
+   "sha256": "62099224a72d0dcb0f7122c21c273cbb682b3d78d715099731286363598af3de",
+   "bytes": 44958
+  },
+  "audio/alpaca_en_fact2.m4a": {
+   "sha256": "0f83b77ca05fd3a26de1a2e80fe5da177750aaaec7385041f9e856d766f5b0df",
+   "bytes": 36158
+  },
+  "audio/guinea-pig_es_fact1.m4a": {
+   "sha256": "60d078d24acd1db299a43e524775530c17c5affc7dea272df9a19770b6bdd5a3",
+   "bytes": 27424
+  },
+  "audio/alpaca_en_fact3.m4a": {
+   "sha256": "a5df8d28df618d6067a77c2169f085b9ad5d26501e950f61f9b4008d64f914be",
+   "bytes": 24667
+  },
+  "audio/donkey_es_fact3.m4a": {
+   "sha256": "19d389272760eb5908c3d218c77f8e81c58930685045e19c23627b4e2583b1b2",
+   "bytes": 27262
+  },
+  "audio/alpaca_en_fact1.m4a": {
+   "sha256": "eff471c4a3ed02d0c11ab71388a5a4e795f8b0a6496919541cc1540ca9c923c7",
+   "bytes": 52570
+  },
+  "audio/donkey_es_fact1.m4a": {
+   "sha256": "08f3841276f54763837c7ad6486b686bce019a0fc072c8eb2ba52f81d82eea6b",
+   "bytes": 44705
+  },
+  "audio/guinea-pig_es_fact3.m4a": {
+   "sha256": "a2f51296bfcca55ae02330df2b71880961d52ee20f17f178d7192b618b213fc1",
+   "bytes": 36454
+  },
+  "audio/donkey_en.m4a": {
+   "sha256": "a657e1e77dba02bcb481a33a04f89cefad9fa06c2600ff498399c7f0bfee3a66",
+   "bytes": 274598
+  },
+  "audio/guinea-pig_en.m4a": {
+   "sha256": "1eec951abaae235527a7da907f43cf747e7df8755cb3b2005fea3b728d3453bc",
+   "bytes": 264853
+  },
+  "audio/guinea-pig_es_fact2.m4a": {
+   "sha256": "150ce27825aacf657f2a3d0771ef9dbf850db9ca16b89b1bb8eb3f062d52b762",
+   "bytes": 28203
+  },
+  "audio/alpaca_en_fact4.m4a": {
+   "sha256": "c5436d0f967fa33dd138a2468aacea2f77813a96ddfd434b17135b011dd99615",
+   "bytes": 27435
+  },
+  "audio/donkey_es_fact4.m4a": {
+   "sha256": "620b46a27b51bd64177e1e172d68db6eb40c0b3ac9a3e6647510a3d74cfbf19b",
+   "bytes": 35960
+  },
+  "audio/donkey_es_fact5.m4a": {
+   "sha256": "d56604d7ee8a386bc121b7fc05967eb3f6aaa31d1ffa5f6aa34740b8a7b22d63",
+   "bytes": 44507
+  },
+  "audio/alpaca_en_fact5.m4a": {
+   "sha256": "f5acb86630aa172146d53953ae0c5376258dace66d1e5c085d3793bd17f32614",
+   "bytes": 39049
+  },
+  "audio/guinea-pig_es_fact5.m4a": {
+   "sha256": "9b590d38060108dd33b95657ac871d7efe92b0877a7210aae48dc43d3f48f6b2",
+   "bytes": 49079
+  },
+  "audio/guinea-pig_es_fact4.m4a": {
+   "sha256": "b9652682f95a6e5019c685faca37339c41d6cb5f1ebc001f35c81c0fa927e7e7",
+   "bytes": 39864
+  },
+  "audio/guinea-pig_en_fact4.m4a": {
+   "sha256": "6f318dd4aed58c62d23a17ec73d8ca83c06bcb11ede624c3bc7f504fe14bd3cf",
+   "bytes": 30329
+  },
+  "audio/donkey_es.m4a": {
+   "sha256": "dfe3086ee5c209e877eb436f81b6051373e797dbd1da2f5b9dc92f15b355e968",
+   "bytes": 249819
+  },
+  "audio/guinea-pig_es.m4a": {
+   "sha256": "711ffdbe3f5ff9744e14538a1e617038eb47f55abb6760d6fb8e607b8c4603fd",
+   "bytes": 308465
+  },
+  "audio/guinea-pig_en_fact5.m4a": {
+   "sha256": "5b7af87f1b19254df0532ee3e89fd136bb869da6c4611f32657780c0164f9c29",
+   "bytes": 37455
+  },
+  "audio/donkey_en_fact5.m4a": {
+   "sha256": "e56c245ebaaaca73c82395c302ef3c3b3eccba80c5ae6985f25343a052784d46",
+   "bytes": 53423
+  },
+  "audio/alpaca_es_fact5.m4a": {
+   "sha256": "49423733fdc57e86a949db5b6b339de2649efc43cf3f4997b2cf9684abb277fd",
+   "bytes": 43275
+  },
+  "audio/indian-peafowl_de_fact4.m4a": {
+   "sha256": "cccf09d06c4c4d1aefe7e93e250e3c0bff3480fa1c01157c6bedf10c954930f0",
+   "bytes": 31564
+  },
+  "audio/indian-peafowl_de_fact5.m4a": {
+   "sha256": "8630f74805ebed6515dfeda70b2d2006593e587837fb41c9cc427172acbb8c24",
+   "bytes": 24507
+  },
+  "audio/alpaca_es_fact4.m4a": {
+   "sha256": "2fb9426c26bda8449c2bdabff53f9a1abe152687d17d8e04db0ef1e6258aeb92",
+   "bytes": 29399
+  },
+  "audio/donkey_en_fact4.m4a": {
+   "sha256": "7fb4910deed092f0bbfa76f68b153975f2c3ee0a2c80afed7c89c051d81e4323",
+   "bytes": 34900
+  },
+  "audio/guinea-pig_en_fact2.m4a": {
+   "sha256": "3667d7f8e1b4362843f983b5cc3f474968b74456c1fba7ced7fe35b14358092a",
+   "bytes": 23408
+  },
+  "audio/indian-peafowl_de_fact1.m4a": {
+   "sha256": "0a0d87eceed1e7ee3e4c9d609ddca29b909d461cb4bcfff466742293f4a588f7",
+   "bytes": 30838
+  },
+  "audio/guinea-pig_en_fact3.m4a": {
+   "sha256": "017d2547c5ed48470f19df8dbced683a2ab653797a502fe8c7d083ce29e07586",
+   "bytes": 35757
+  },
+  "audio/alpaca_es_fact1.m4a": {
+   "sha256": "8f04859a7f5f1dbf6e47b11df0b44184d62a02d5badd583dafc3443f7e14e4a8",
+   "bytes": 59898
+  },
+  "audio/donkey_en_fact1.m4a": {
+   "sha256": "5d7393cd919652229dcf9655c0a34d15fd31d5dd61d7c71073ad44815278aba3",
+   "bytes": 47672
+  },
+  "audio/alpaca_es_fact3.m4a": {
+   "sha256": "1c1533e2436b8b526084c177edeedebdc74483380cc2417cfa3b3c4c02c754f4",
+   "bytes": 27993
+  },
+  "audio/donkey_en_fact3.m4a": {
+   "sha256": "bdf8ee3dd6933ce7f6e5706be86c358355c82f514e65b844b350742a254589fa",
+   "bytes": 31619
+  },
+  "audio/guinea-pig_en_fact1.m4a": {
+   "sha256": "c772e09af2ed98be71d4a0dfe20c7ed8482eee3067bdfbe86687e308b4957c8c",
+   "bytes": 23720
+  },
+  "audio/indian-peafowl_de_fact2.m4a": {
+   "sha256": "7289b7f17eaf0b6ba391ea762aa983fa7eeb467738b67b8badd66480b0db286f",
+   "bytes": 19941
+  },
+  "audio/indian-peafowl_de_fact3.m4a": {
+   "sha256": "314da2b96d79e8e084cd48fa54cb89e4908356a8ce4f5edfe237562cab808aa0",
+   "bytes": 25027
+  },
+  "audio/donkey_de.m4a": {
+   "sha256": "ee9a6aef24d388110be45f3598c2d2b6bd3e62c412c86b22dd461bbb21e12e1f",
+   "bytes": 273004
+  },
+  "audio/guinea-pig_de.m4a": {
+   "sha256": "95c74ed3a8657f38508642ec2329a43e03068c67622b4ddb9fe74adf6517a27d",
+   "bytes": 261429
+  },
+  "audio/donkey_en_fact2.m4a": {
+   "sha256": "d2477028afbd6b66b88ecfbc62010ccb76f81307455083a2556164029da10170",
+   "bytes": 48532
+  },
+  "audio/alpaca_es_fact2.m4a": {
+   "sha256": "b5c2e6bd8a1f41cfa30f72d8c9c00c893330b1277d1af6c0bda06e29cb055077",
+   "bytes": 32724
+  },
+  "audio/indian-peafowl_es.m4a": {
+   "sha256": "3c810c03ba3cae1bfbe288db9c479a3c826d8ab7414050c9000ad8200a7f0522",
+   "bytes": 238440
+  },
+  "audio/indian-peafowl_es_fact1.m4a": {
+   "sha256": "b4a5222ab99804ad23350e35a7e4c9ca53fa3aeee0638c185941d90051728f60",
+   "bytes": 41081
+  },
+  "audio/alpaca_de_fact1.m4a": {
+   "sha256": "8c8bfb96649a2c2d0f2dab6e62f6c2b5a06eb6cb82efeb284aef5fbd1d7662b8",
+   "bytes": 52018
+  },
+  "audio/alpaca_de_fact3.m4a": {
+   "sha256": "f33e244fd4372cd68c52d06d59c130f2c332138cb19f7d56f9d3d22d0f5b4e72",
+   "bytes": 29451
+  },
+  "audio/indian-peafowl_es_fact2.m4a": {
+   "sha256": "d51d4cb8c8f1c7097b558a10919a56d94d8b40195de20e1c91433a9d554713ab",
+   "bytes": 21240
+  },
+  "audio/alpaca_es.m4a": {
+   "sha256": "182bf5b2fd08d179ab62eac15d341924c0a1bd6f1d9110197a06baf674f822ab",
+   "bytes": 238277
+  },
+  "audio/indian-peafowl_es_fact3.m4a": {
+   "sha256": "fa14203c784fcce49b54dccaf5f498fcd11b359ecc5deeff40391b5c60a35448",
+   "bytes": 25554
+  },
+  "audio/alpaca_de_fact2.m4a": {
+   "sha256": "dd4a5b314a7d3bb9a6672995028daaeb4d3fc8da7fb573f754120b6f8f7d97c2",
+   "bytes": 31957
+  },
+  "audio/alpaca_de.m4a": {
+   "sha256": "db11626d10b864c8992397089649482dfa16e4ed55398eeba09f485652a3a1b0",
+   "bytes": 241434
+  },
+  "audio/alpaca_de_fact5.m4a": {
+   "sha256": "7b0ccd1f795a19a7f1f3e7522dceb0dd0926e2cab56e6bab0fc0e8ea4ae0cf3c",
+   "bytes": 41702
+  },
+  "audio/indian-peafowl_de.m4a": {
+   "sha256": "cbddd2a6aad3186db65cdebac5830cfa9ca8d8ebeb6aa02e496c5ec56ba9f570",
+   "bytes": 245925
+  },
+  "audio/indian-peafowl_es_fact4.m4a": {
+   "sha256": "3b613b70aac801c436d9d987c4d82e4fdf66ec13d0e73cff6fd6c590661096ef",
+   "bytes": 34502
+  },
+  "audio/indian-peafowl_es_fact5.m4a": {
+   "sha256": "27e8001bb156c698660e44bebe519edb81b2fbd4afcb2ba721d5ad85209e99b8",
+   "bytes": 26848
+  },
+  "audio/alpaca_de_fact4.m4a": {
+   "sha256": "6a2eee4e24326d4b8ec7116b9e4ee395b54d4131de1b4c1280ea31a55a74f618",
+   "bytes": 37672
+  }
+ },
+ "counts": {
+  "enclosures": 1,
+  "species": 4,
+  "speciesReferenced": 1,
+  "paths": 20,
+  "features": 42,
+  "viewpoints": 2,
+  "images": 4,
+  "catalogueEntries": 4,
+  "audio": 72
+ },
+ "attribution": [
+  "Map data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+  "Independent Your Zoo guide; not an official app or partnership.",
+  "Zoo presence from the zoo's own published animal pages, map or reports, checked 2026-12-28; presence only, not a live stock guarantee.",
+  "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
+  "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
+ ],
+ "updatedAt": "2026-12-28T16:35:09Z",
+ "website": "https://aldenhamcountrypark.co.uk/",
+ "ticketShop": "https://aldenhamcountrypark.checkfront.com/reserve/"
+}

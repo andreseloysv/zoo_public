@@ -1,0 +1,833 @@
+{
+ "id": "pets-corner-aberdeen",
+ "version": 1,
+ "name": {
+  "de": "Hazlehead Pets' Corner",
+  "en": "Hazlehead Pets' Corner",
+  "es": "Hazlehead Pets' Corner"
+ },
+ "city": "Aberdeen",
+ "center": {
+  "latitude": 57.1398006,
+  "longitude": -2.17603585
+ },
+ "bounds": {
+  "minLatitude": 57.139497,
+  "minLongitude": -2.1774601,
+  "maxLatitude": 57.1401042,
+  "maxLongitude": -2.1746116
+ },
+ "defaultLanguage": "en",
+ "languages": [
+  "de",
+  "en",
+  "es"
+ ],
+ "files": {
+  "features.geojson": {
+   "sha256": "e3af8a13bf0da7d6ffb8024ae370f27597cabb38d27bc18d52ee1d0aa6e5fe99",
+   "bytes": 1918
+  },
+  "species.json": {
+   "sha256": "a72507c8eae4271f8a45b1a7eab74a42899a1f12349dc5d6fc7103548b6f7931",
+   "bytes": 61379
+  },
+  "paths.geojson": {
+   "sha256": "a99aa76cf566c758db1d539aa9aac07f363adfc46fb2f03677fecbeda6da395f",
+   "bytes": 1228
+  },
+  "catalogue.json": {
+   "sha256": "afff4d44593ae66eb8e2370efafa4de82efe1f6eee5476f9129661f7499de157",
+   "bytes": 2463
+  },
+  "animal-locations.json": {
+   "sha256": "d801aa1fb7ddcc330a5e3173372ea6af4a3d08ec58074478e85aa5603e926658",
+   "bytes": 14
+  },
+  "enclosures.geojson": {
+   "sha256": "de91e3dc60011fc69e19ddc1230c54b91c3d6c892e4e23ddfe35f06ed35eecfc",
+   "bytes": 2245
+  },
+  "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
+   "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
+   "bytes": 204146
+  },
+  "images/taxon-cavia-porcellus-dom--hausmeerschweinchen.jpg": {
+   "sha256": "e9edcb5828638da956001b00791c8b2bd1d2a48eda97fd07f09c1bdd15efd087",
+   "bytes": 287366
+  },
+  "images/taxon-suricata-suricatta.jpg": {
+   "sha256": "b6e64cb707851bba3dd09651c92b7b16ee4e643c5768f9a219d1c05273f86af5",
+   "bytes": 681530
+  },
+  "images/taxon-python-bivittatus.jpg": {
+   "sha256": "61cac291766450ff20f87df14209c20f5d1229737d1e85b5705bfe810ac2ae2b",
+   "bytes": 197925
+  },
+  "images/taxon-equus-caballus-caballus--shetlandpony.jpg": {
+   "sha256": "a9b4690570bd788191771abe0e06c690072964ec0d645a6a3b8afe3a64308f8b",
+   "bytes": 82595
+  },
+  "images/taxon-dromaius-novaehollandiae.jpg": {
+   "sha256": "4ee3e21a751558aa089e9af2ec89054cd75973f7b3ce5053574fe196a63fe109",
+   "bytes": 311478
+  },
+  "images/taxon-equus-asinus-f-asinus--zwergesel.jpg": {
+   "sha256": "f3793e4b40e22536e9a2b503e9fae49f67ec57fe74b5f0c608cdb0ea9bd6113a",
+   "bytes": 194466
+  },
+  "images/taxon-vicugna-pacos.jpg": {
+   "sha256": "64ff9a1470d6d4841ef2df067c120fb449e757899bb4825752f98caa7b69039e",
+   "bytes": 346688
+  },
+  "images/taxon-melopsittacus-undulatus.jpg": {
+   "sha256": "b5c274a4bee7139b4101459741c06c19ae6be9e7f471933aca1f47d8c367ae15",
+   "bytes": 405184
+  },
+  "images/taxon-mustela-putorius-furo.jpg": {
+   "sha256": "0e30fdb98bb559ac9e065b55286b1e04d7f5ed249d4f29e2d4963649e36e30a9",
+   "bytes": 73917
+  },
+  "audio/ferret_en_fact3.m4a": {
+   "sha256": "275ace17ada46decb32381a745a93902ed8c577b9b410845c409845a0911216a",
+   "bytes": 45793
+  },
+  "audio/alpaca_en.m4a": {
+   "sha256": "7b2186e71d2dfcb317e673ea2fdce94345df7aa1b5970025b88615d33770cad7",
+   "bytes": 226654
+  },
+  "audio/ferret_en_fact2.m4a": {
+   "sha256": "91e95e6424b7d5f9ab009059a608f9661ad8aab083cf5d0114c9c193d95bf971",
+   "bytes": 30877
+  },
+  "audio/shetland-pony_de_fact1.m4a": {
+   "sha256": "b585efd7c7187272f7ce281d678793d56c2d4bb3c1c5989a647ebbfda20d3862",
+   "bytes": 21759
+  },
+  "audio/budgerigar_de_fact1.m4a": {
+   "sha256": "7ff1eb5fd977272950487b080774b367c2a6b8f0c35108c6813e3c547c55e0f7",
+   "bytes": 27423
+  },
+  "audio/budgerigar_de_fact3.m4a": {
+   "sha256": "682bcf35397fa2b6df23b9b85b9ed2f20f3037c3d9b28120cb857546c6a315e7",
+   "bytes": 31861
+  },
+  "audio/miniature-donkey_de_fact4.m4a": {
+   "sha256": "5ba2634aad5f30d60a068968849aa99cadd5d098b63e4b80b45f34b43f4719ad",
+   "bytes": 43973
+  },
+  "audio/pygmy-goat_es_fact4.m4a": {
+   "sha256": "a2799232f7df0232d76bcf2c5bb0f2e59c9d0b79df52de3fdbf18d1ad5d1c26f",
+   "bytes": 29516
+  },
+  "audio/shetland-pony_de_fact3.m4a": {
+   "sha256": "28c46d5115675a2e6a15adb5f5716b87374d08dcc8c98f8550d14b6d03058fe6",
+   "bytes": 39445
+  },
+  "audio/burmese-python_en_fact5.m4a": {
+   "sha256": "35e0ad5b7c88d833b60d0a59a4ae9c6b3de3a8b3cc2e91c118f164388ac30b16",
+   "bytes": 47681
+  },
+  "audio/guinea-pig_de_fact5.m4a": {
+   "sha256": "ce35c26473502227682fd7582e08abecfc6a1918ebe4d32972bfd5c93347bd8d",
+   "bytes": 34873
+  },
+  "audio/meerkat_es.m4a": {
+   "sha256": "69d8a82801969e4942d45532543f4eb3f03ca2fa5947827af75c53bb4da290b8",
+   "bytes": 222507
+  },
+  "audio/guinea-pig_de_fact4.m4a": {
+   "sha256": "0eb7965b78fb4519b9c618d592ae4a77a4ffec07b1e6d48524420e77e9d6e145",
+   "bytes": 31337
+  },
+  "audio/ferret_en_fact1.m4a": {
+   "sha256": "f7049b0257b618fbe3cd0005bc14825794be40264e67e313c09a669d9c15fa8e",
+   "bytes": 36683
+  },
+  "audio/burmese-python_en_fact4.m4a": {
+   "sha256": "f4b1d2acbe58acdd274b9f3889144b41075ee66b34d2b0dc00c3a9d523b40f73",
+   "bytes": 36769
+  },
+  "audio/shetland-pony_de_fact2.m4a": {
+   "sha256": "27638fa6712a12bdb277799df5532b06bf6ac778801651de8db6a2c05269b78c",
+   "bytes": 39306
+  },
+  "audio/pygmy-goat_es_fact5.m4a": {
+   "sha256": "e619b4f21862ca2070eb8f75ce57001581a85c3ba303e24aefd2160c4a4f92e2",
+   "bytes": 40730
+  },
+  "audio/miniature-donkey_de_fact5.m4a": {
+   "sha256": "5dd8da1f38076295b3739fdcc41b7eaa0cd9a3f8be4b8e31a538afddcc0d8e6a",
+   "bytes": 55288
+  },
+  "audio/budgerigar_de_fact2.m4a": {
+   "sha256": "a7a9e5977d61217550f4a22b3d6b4331afd3ae426e1504a33a84f59b83e45926",
+   "bytes": 37224
+  },
+  "audio/miniature-donkey_de_fact1.m4a": {
+   "sha256": "8eb011ab99843ef87fd48042319f7218b1f6fcae03d72ab68e74379dbc6fdd8f",
+   "bytes": 42943
+  },
+  "audio/pygmy-goat_es_fact1.m4a": {
+   "sha256": "b895adf21804f9015b08b2c7492296fd8c22e5d6ea7262b8fbf4230774fe1e5e",
+   "bytes": 40113
+  },
+  "audio/ferret_en_fact5.m4a": {
+   "sha256": "1d9a2d0f3595358820fa3d54129edafc2d95fc97d2e66aad97d3b055e066a99e",
+   "bytes": 42825
+  },
+  "audio/meerkat_de.m4a": {
+   "sha256": "808f430781b83073dad5dcd808c1f520e36f7d5d2cf057b3dc683bf4331cc650",
+   "bytes": 240240
+  },
+  "audio/guinea-pig_de_fact1.m4a": {
+   "sha256": "50f7cacd9cc2f1ee3183f79abfc6dad9bc7fb4f72dcbefe571224fcc2fed8267",
+   "bytes": 20787
+  },
+  "audio/ferret_en_fact4.m4a": {
+   "sha256": "a1a55247ae54d790d5a860ee373dd5c5a1b66d574695570d45166d19f1bfb37b",
+   "bytes": 53874
+  },
+  "audio/shetland-pony_en.m4a": {
+   "sha256": "af2995627df4648656d96bc117c0182cb290e971d1784ea83dc3714c6ae0d346",
+   "bytes": 274236
+  },
+  "audio/burmese-python_en_fact1.m4a": {
+   "sha256": "65cea988c599317982b92320e9c5a49138eadce7fd9ca4f60f8715a636af8b9a",
+   "bytes": 43839
+  },
+  "audio/miniature-donkey_de_fact2.m4a": {
+   "sha256": "3c9de299bc01d56e968a09f863e03c5704c8fd5b526829fa2777a740bb044689",
+   "bytes": 39538
+  },
+  "audio/pygmy-goat_es_fact2.m4a": {
+   "sha256": "0a064714f0d7308cfd02d6ab1981a9206811d6c16fd36636116e9fd61894fbaf",
+   "bytes": 43064
+  },
+  "audio/budgerigar_de_fact5.m4a": {
+   "sha256": "49bd484346d30f3b2c5a15cdf07ba6741a87459ebdd018b00639eb7432a82849",
+   "bytes": 38753
+  },
+  "audio/burmese-python_en_fact3.m4a": {
+   "sha256": "9f2e8954b821aaa84ff422145c8d49a7d7a8f3db85c9cdc9de57d344d67e1851",
+   "bytes": 30397
+  },
+  "audio/shetland-pony_de_fact5.m4a": {
+   "sha256": "c557dbed5bc38615891b05cb3fb9ec8dd3aa4ba6b7ed13c096ca4b79a487516d",
+   "bytes": 24720
+  },
+  "audio/guinea-pig_de_fact3.m4a": {
+   "sha256": "ac0deb3969d041fa7ad4d0ac650033883ca773baf1a8fd2e25ec8a400da48173",
+   "bytes": 32900
+  },
+  "audio/guinea-pig_de_fact2.m4a": {
+   "sha256": "defac9f6af52261a52ac1e3a9fc2f628102b5ff9289d510559d27b20ea0ef18b",
+   "bytes": 23132
+  },
+  "audio/miniature-donkey_en.m4a": {
+   "sha256": "6216e52dd95898c74bedb1007bf00096ef84229cf6b01c579acbebab404962f5",
+   "bytes": 260070
+  },
+  "audio/shetland-pony_de_fact4.m4a": {
+   "sha256": "74dd723a006399c1a073c708e166e1c14216e2e99bf72e99d1c9a71fcabbdacb",
+   "bytes": 21122
+  },
+  "audio/burmese-python_en_fact2.m4a": {
+   "sha256": "f76b4b092d1740345161d6eaf6079dcd6881e8ac597114f730f79a64010d80b4",
+   "bytes": 35160
+  },
+  "audio/emu_en.m4a": {
+   "sha256": "a468e4b04a7970b1256eb34aa8c307ae33987727a20c296a17383105463eb2ba",
+   "bytes": 201670
+  },
+  "audio/budgerigar_de_fact4.m4a": {
+   "sha256": "fcdf89bd21f4373f11970322944ac9e4b96754a26fcc5c38bca31f8424673ab2",
+   "bytes": 48403
+  },
+  "audio/pygmy-goat_es_fact3.m4a": {
+   "sha256": "3740d3caefe1acc425405c2ead6850eb68dc81d4e0a6b1ddd19d188f55412fec",
+   "bytes": 43652
+  },
+  "audio/miniature-donkey_de_fact3.m4a": {
+   "sha256": "4b43b4d3547b4f6bf7e9808136099b34e5c1cda6467e7a45e1ee1f9214519a1e",
+   "bytes": 51211
+  },
+  "audio/alpaca_en_fact2.m4a": {
+   "sha256": "0f83b77ca05fd3a26de1a2e80fe5da177750aaaec7385041f9e856d766f5b0df",
+   "bytes": 36158
+  },
+  "audio/pygmy-goat_de.m4a": {
+   "sha256": "e8cc8a602a6962c22f96e7e2379e48dea974c2116d68424b9bc81a711e2d1f27",
+   "bytes": 229294
+  },
+  "audio/pygmy-goat_de_fact1.m4a": {
+   "sha256": "9477500a9776dae175db49aa584f571b641ce6836a7d4e7d1a44291e2ed3ecdf",
+   "bytes": 35053
+  },
+  "audio/miniature-donkey_es_fact1.m4a": {
+   "sha256": "f5b83ffe445d6560911f9c2bade82e686ca1af487900020517a3d0a8d0ba30de",
+   "bytes": 51331
+  },
+  "audio/emu_en_fact3.m4a": {
+   "sha256": "84eb1db41b87e9588302b765198f06f10bba668593ccfcc820b75f53c294aebf",
+   "bytes": 19519
+  },
+  "audio/emu_en_fact2.m4a": {
+   "sha256": "2854ad2642f8bc38628643d68016d83571375d781dbc7e78b7ce3a55bb6b8931",
+   "bytes": 34033
+  },
+  "audio/guinea-pig_es_fact1.m4a": {
+   "sha256": "60d078d24acd1db299a43e524775530c17c5affc7dea272df9a19770b6bdd5a3",
+   "bytes": 27424
+  },
+  "audio/alpaca_en_fact3.m4a": {
+   "sha256": "a5df8d28df618d6067a77c2169f085b9ad5d26501e950f61f9b4008d64f914be",
+   "bytes": 24667
+  },
+  "audio/alpaca_en_fact1.m4a": {
+   "sha256": "eff471c4a3ed02d0c11ab71388a5a4e795f8b0a6496919541cc1540ca9c923c7",
+   "bytes": 52570
+  },
+  "audio/shetland-pony_es_fact5.m4a": {
+   "sha256": "d43ba132dd086f9b6f664ff4d0088823237bd2880f5fe3b9b34d7b12ae1d7155",
+   "bytes": 28114
+  },
+  "audio/meerkat_en_fact5.m4a": {
+   "sha256": "d16905eced28651b6b835c9c6ea3ae583095536a920cb23e6c42c71aef6b58cc",
+   "bytes": 36803
+  },
+  "audio/burmese-python_de.m4a": {
+   "sha256": "1ece8df2adc0a1d76382fa4823c08cabd73c283ccc981ac0ad39179118a89523",
+   "bytes": 252697
+  },
+  "audio/pygmy-goat_de_fact2.m4a": {
+   "sha256": "774ffe348b80dd8ab6c2373c0804710e7fbdbb432dedef40a7dba6b12cab51b8",
+   "bytes": 37331
+  },
+  "audio/miniature-donkey_es_fact2.m4a": {
+   "sha256": "4dcb5c664eb9e371fcd4dffdf1c972853c7f7f3c9731bb0992f1b0a42fec1903",
+   "bytes": 34918
+  },
+  "audio/budgerigar_es_fact5.m4a": {
+   "sha256": "4b1a786f082be431c44393bf001a923ad75c04ed3fda33ae87d987b309b47eaf",
+   "bytes": 42580
+  },
+  "audio/guinea-pig_es_fact3.m4a": {
+   "sha256": "a2f51296bfcca55ae02330df2b71880961d52ee20f17f178d7192b618b213fc1",
+   "bytes": 36454
+  },
+  "audio/guinea-pig_en.m4a": {
+   "sha256": "1eec951abaae235527a7da907f43cf747e7df8755cb3b2005fea3b728d3453bc",
+   "bytes": 264853
+  },
+  "audio/emu_en_fact1.m4a": {
+   "sha256": "8142119383a3d616c7bd6cc0aff4ae69de2372d568144fd05f0792b4c5f1ff51",
+   "bytes": 23676
+  },
+  "audio/guinea-pig_es_fact2.m4a": {
+   "sha256": "150ce27825aacf657f2a3d0771ef9dbf850db9ca16b89b1bb8eb3f062d52b762",
+   "bytes": 28203
+  },
+  "audio/ferret_es.m4a": {
+   "sha256": "03be89464ff4e86c00c041102d91d4233b710c83afa5a2097d2159e354b9cfc5",
+   "bytes": 207274
+  },
+  "audio/budgerigar_es_fact4.m4a": {
+   "sha256": "a28e6cf3e6fa5e77eb9caeda83f331f4cda08f17200f89a791a3e56684e9bd1f",
+   "bytes": 47783
+  },
+  "audio/miniature-donkey_es_fact3.m4a": {
+   "sha256": "e6447670d5e6ea264be9f0e4e31b9b9be9d4d02afd06aeef9099dcb27c6c4e26",
+   "bytes": 51397
+  },
+  "audio/pygmy-goat_de_fact3.m4a": {
+   "sha256": "b6d3a5cbbe31f98f3e0055440f1b163e4ad85176e60a48d89c955dd8ccd4c182",
+   "bytes": 38611
+  },
+  "audio/meerkat_en_fact4.m4a": {
+   "sha256": "b65e35f1145a5fa35881700e482c8a481f282c569773626d6a6d225f496208bd",
+   "bytes": 19045
+  },
+  "audio/shetland-pony_es_fact4.m4a": {
+   "sha256": "fc0ad855db09dfc1dc3f13672372d8dbea4470bb9147af51da6447b6d0be9afd",
+   "bytes": 21978
+  },
+  "audio/alpaca_en_fact4.m4a": {
+   "sha256": "c5436d0f967fa33dd138a2468aacea2f77813a96ddfd434b17135b011dd99615",
+   "bytes": 27435
+  },
+  "audio/burmese-python_es.m4a": {
+   "sha256": "1bbcf0339086c9f4d0c90ca7a39b63a4e6326bf200ea4f801ed5c4d5d1543058",
+   "bytes": 251384
+  },
+  "audio/emu_en_fact5.m4a": {
+   "sha256": "9bb56eedda5b572a1be4e80fc59d6ec77572d143e74d60725f21e3d2531a2a85",
+   "bytes": 19969
+  },
+  "audio/emu_en_fact4.m4a": {
+   "sha256": "94c82bae4f9c1231d121ecc2c5168fd1144dfccaff1b186969d9fa0434f4f3fa",
+   "bytes": 22960
+  },
+  "audio/ferret_de.m4a": {
+   "sha256": "538c387de01b73716d97952a316c956b57a0b656746a20c709d1c7057b2d63d2",
+   "bytes": 202619
+  },
+  "audio/budgerigar_es_fact1.m4a": {
+   "sha256": "fcdef1f980813782b60b829f5bde168780ad8af1ad5daff797d0cc7904560f2f",
+   "bytes": 38532
+  },
+  "audio/meerkat_en_fact1.m4a": {
+   "sha256": "7fba32b7c9d25f173ea20466bec6909c72648daecd8f153f5a506e541b17fd3c",
+   "bytes": 40355
+  },
+  "audio/alpaca_en_fact5.m4a": {
+   "sha256": "f5acb86630aa172146d53953ae0c5376258dace66d1e5c085d3793bd17f32614",
+   "bytes": 39049
+  },
+  "audio/shetland-pony_es_fact1.m4a": {
+   "sha256": "24188ed93b2e1d79dcd674c819c9c92251b374f2791aae24178613306aa116e5",
+   "bytes": 23307
+  },
+  "audio/shetland-pony_es_fact3.m4a": {
+   "sha256": "aba17d3821754b08a30e77f86d4bb6234469726ef17bfbcd42532955665c213a",
+   "bytes": 43680
+  },
+  "audio/pygmy-goat_es.m4a": {
+   "sha256": "546e292d72e25cb8118630528ccb42602b49d4cff78921a06992dd72ba92274d",
+   "bytes": 262486
+  },
+  "audio/meerkat_en_fact3.m4a": {
+   "sha256": "745ea9c4261f42c87e8740242fd71d54a6ccef19a73e8a2fb3f0064400ef5cac",
+   "bytes": 35106
+  },
+  "audio/budgerigar_es_fact3.m4a": {
+   "sha256": "3825b500aa3aefa517cd243c8df546e8028fd9c7632f7573690faf72e5927e57",
+   "bytes": 31156
+  },
+  "audio/pygmy-goat_de_fact4.m4a": {
+   "sha256": "683e50240069adc60c4fe5169bc983c2e1d3e422f07051110d7fa5cadc32e843",
+   "bytes": 33095
+  },
+  "audio/miniature-donkey_es_fact4.m4a": {
+   "sha256": "84ddd4c60f0abf77bf13ea0b7c9dca111d47f5939ccc3f84c92ff2043b3dfe00",
+   "bytes": 36233
+  },
+  "audio/guinea-pig_es_fact5.m4a": {
+   "sha256": "9b590d38060108dd33b95657ac871d7efe92b0877a7210aae48dc43d3f48f6b2",
+   "bytes": 49079
+  },
+  "audio/guinea-pig_es_fact4.m4a": {
+   "sha256": "b9652682f95a6e5019c685faca37339c41d6cb5f1ebc001f35c81c0fa927e7e7",
+   "bytes": 39864
+  },
+  "audio/miniature-donkey_es_fact5.m4a": {
+   "sha256": "8569e89fd614dd5cca5c436d1889e0ef7feecc4ad67db9617dcbcac8eaa1b63e",
+   "bytes": 47812
+  },
+  "audio/pygmy-goat_de_fact5.m4a": {
+   "sha256": "8ff18db4ddfaedda315c85404f9864f7bf32536d9c25e3ab5b79c2b32a654943",
+   "bytes": 36878
+  },
+  "audio/budgerigar_es_fact2.m4a": {
+   "sha256": "7da5e50d61165cabb5887a5a4554c142449367260b0fa66fa1519170c628978b",
+   "bytes": 34955
+  },
+  "audio/budgerigar_en.m4a": {
+   "sha256": "e61450eaf5d504764187fd16dfb616c5929c4b67337a8661d6b0ce6d6f8838ab",
+   "bytes": 240726
+  },
+  "audio/meerkat_en_fact2.m4a": {
+   "sha256": "b17cc530591e20b2726dd5a09cb1e367f7e59cd2f432fb2d3054e09ce7dbd9ca",
+   "bytes": 45456
+  },
+  "audio/shetland-pony_es_fact2.m4a": {
+   "sha256": "bb3a690fc774b7ab7674a95fcd323e7610b34cb5b507de9758a4684865080e39",
+   "bytes": 43249
+  },
+  "audio/miniature-donkey_en_fact5.m4a": {
+   "sha256": "9e1d52d05eebed3c5f96dea53ba89fc2827cbf5776d6c2283ade88da12324112",
+   "bytes": 51922
+  },
+  "audio/budgerigar_en_fact2.m4a": {
+   "sha256": "cadfff4ee640e5f1b60f0844a486eb2b901aabf82ddf2b2e8fbb8aee6aa6b0ce",
+   "bytes": 31193
+  },
+  "audio/meerkat_es_fact2.m4a": {
+   "sha256": "ffe602475dfbd9daa5b6f60275e6299b41397d41420e69ac9e29e47b528a8a97",
+   "bytes": 44390
+  },
+  "audio/burmese-python_de_fact4.m4a": {
+   "sha256": "c2c3e2e07885b56f0bdc819002a01883079e9a4b1265a0383060af7d40abf006",
+   "bytes": 35798
+  },
+  "audio/shetland-pony_en_fact2.m4a": {
+   "sha256": "b47611c7608f4cf61cf8c8aa5308648c18492646408d21d0b60146673ae0565d",
+   "bytes": 31233
+  },
+  "audio/ferret_de_fact1.m4a": {
+   "sha256": "b204da8c7f8ee32844062e99da437dc2d104571fbc709ca51eb9c4c1e83d1d19",
+   "bytes": 39232
+  },
+  "audio/guinea-pig_en_fact4.m4a": {
+   "sha256": "6f318dd4aed58c62d23a17ec73d8ca83c06bcb11ede624c3bc7f504fe14bd3cf",
+   "bytes": 30329
+  },
+  "audio/guinea-pig_es.m4a": {
+   "sha256": "711ffdbe3f5ff9744e14538a1e617038eb47f55abb6760d6fb8e607b8c4603fd",
+   "bytes": 308465
+  },
+  "audio/guinea-pig_en_fact5.m4a": {
+   "sha256": "5b7af87f1b19254df0532ee3e89fd136bb869da6c4611f32657780c0164f9c29",
+   "bytes": 37455
+  },
+  "audio/ferret_en.m4a": {
+   "sha256": "329a746053bfd619d54d7a82e41a20aea4ee31d8c1e5040838ce298f3e0c93f7",
+   "bytes": 177426
+  },
+  "audio/shetland-pony_en_fact3.m4a": {
+   "sha256": "9915e0f30fe1502747f1af514ccfc060fa97c51d4cb042ea412e7824c9c92249",
+   "bytes": 39539
+  },
+  "audio/burmese-python_de_fact5.m4a": {
+   "sha256": "0a5f3a09b3ba1055ed9668c7232a1b8de174795a3c4e53ad7bd4bc996df5cd54",
+   "bytes": 38492
+  },
+  "audio/meerkat_es_fact3.m4a": {
+   "sha256": "a286174f70627a352f983f13c39ca75c7aa2c477ce28337f0bb28be581a8cec3",
+   "bytes": 37084
+  },
+  "audio/budgerigar_en_fact3.m4a": {
+   "sha256": "433fc47d938b8150e831c2dfdfb93197fd099c78c2f4b0b7e6b16c9480730e0c",
+   "bytes": 28118
+  },
+  "audio/miniature-donkey_en_fact4.m4a": {
+   "sha256": "987a893d18eb90152dc90acb66ef9f8475c8461da0244ca505beca556fbd3a8e",
+   "bytes": 37102
+  },
+  "audio/budgerigar_en_fact1.m4a": {
+   "sha256": "371fb331630d42f3484253784c43234ca35ea7797383adfcc5c23180ee55dd4b",
+   "bytes": 25294
+  },
+  "audio/meerkat_es_fact1.m4a": {
+   "sha256": "468625ead533c6c4403b76db7b1da14ed38ceba5adcd9eb29d7c497cc31a2148",
+   "bytes": 42770
+  },
+  "audio/alpaca_es_fact5.m4a": {
+   "sha256": "49423733fdc57e86a949db5b6b339de2649efc43cf3f4997b2cf9684abb277fd",
+   "bytes": 43275
+  },
+  "audio/shetland-pony_en_fact1.m4a": {
+   "sha256": "9869298659fce2fd5f131a027b526f8cad1f8b8b30f9e0649a29b4b4710e111e",
+   "bytes": 23230
+  },
+  "audio/emu_es_fact4.m4a": {
+   "sha256": "c64beab4e91abfab8f1ea726366763dbeaf81f76f46c182c26f6210dbc6bb01e",
+   "bytes": 29066
+  },
+  "audio/ferret_de_fact2.m4a": {
+   "sha256": "7eb4d98a4b248bc1f90e2d096b159ed997a46a57c32124f0fc0afc53bd0f55b6",
+   "bytes": 34306
+  },
+  "audio/ferret_de_fact3.m4a": {
+   "sha256": "3813c1e07cd2f13fdd610d95b8cc9f9cba92e8d2b7ac0f8d61de69e9269b3194",
+   "bytes": 46730
+  },
+  "audio/emu_es_fact5.m4a": {
+   "sha256": "555c3f491e7566470b63db9a68314077e8ac8929e43e94ef29f7f1202648c63a",
+   "bytes": 27988
+  },
+  "audio/alpaca_es_fact4.m4a": {
+   "sha256": "2fb9426c26bda8449c2bdabff53f9a1abe152687d17d8e04db0ef1e6258aeb92",
+   "bytes": 29399
+  },
+  "audio/budgerigar_de.m4a": {
+   "sha256": "3b92ad15460ec170126675138ce4ad43076530a077dcc4ed1a8921b94e4f9818",
+   "bytes": 262492
+  },
+  "audio/budgerigar_en_fact4.m4a": {
+   "sha256": "b613069a6e35738b0d66b3a61479672ced8fa0f5a2c597adabce485b0b94a7fc",
+   "bytes": 43713
+  },
+  "audio/miniature-donkey_en_fact3.m4a": {
+   "sha256": "b6a707d41ea7526f259e9a839840563b3dd48e869c6b6b6cf3d2b6af3f5f606c",
+   "bytes": 55419
+  },
+  "audio/pygmy-goat_en.m4a": {
+   "sha256": "817cdbdf9326b95a7bef2e75fc1eeac21a007ab394a50343f130d571c26b5836",
+   "bytes": 211206
+  },
+  "audio/meerkat_es_fact4.m4a": {
+   "sha256": "821a93ab8d30694de5d8377e92f177057584817dcfc7884dd08dbb659882a05b",
+   "bytes": 19271
+  },
+  "audio/shetland-pony_en_fact4.m4a": {
+   "sha256": "15fce26a662e3c0c6f25aad18eed3a64d7914c8bbe72feb687d0231ebcbfa928",
+   "bytes": 18308
+  },
+  "audio/burmese-python_de_fact2.m4a": {
+   "sha256": "2fee36cc9f4083cf7daaa9b3dd1546771f1c714c8e19a3138c256e7768ed8c87",
+   "bytes": 34380
+  },
+  "audio/emu_es_fact1.m4a": {
+   "sha256": "5e000f9d1f12ad6f43f7c2487679265fcc22b090ed60f45015c2d52a370236df",
+   "bytes": 27706
+  },
+  "audio/guinea-pig_en_fact2.m4a": {
+   "sha256": "3667d7f8e1b4362843f983b5cc3f474968b74456c1fba7ced7fe35b14358092a",
+   "bytes": 23408
+  },
+  "audio/guinea-pig_en_fact3.m4a": {
+   "sha256": "017d2547c5ed48470f19df8dbced683a2ab653797a502fe8c7d083ce29e07586",
+   "bytes": 35757
+  },
+  "audio/burmese-python_de_fact3.m4a": {
+   "sha256": "57e5503eede6446f3548e531f70405ab4bacae5b10fc0420c12b36193028cdeb",
+   "bytes": 29139
+  },
+  "audio/alpaca_es_fact1.m4a": {
+   "sha256": "8f04859a7f5f1dbf6e47b11df0b44184d62a02d5badd583dafc3443f7e14e4a8",
+   "bytes": 59898
+  },
+  "audio/shetland-pony_en_fact5.m4a": {
+   "sha256": "c4bc9529f8608a3c0d41b9ee0c29b57506d4dd0b16420591048a2556cb4c7108",
+   "bytes": 24048
+  },
+  "audio/meerkat_es_fact5.m4a": {
+   "sha256": "acb4d4aa005e2680dbd45d7f4d7aef1012fe38615b6cd28550e7014750b90dc4",
+   "bytes": 37419
+  },
+  "audio/budgerigar_es.m4a": {
+   "sha256": "bd6773df65fb224222492a967a871b79d9a511847fb37cf494d70c46e36d0889",
+   "bytes": 269663
+  },
+  "audio/miniature-donkey_en_fact2.m4a": {
+   "sha256": "831a47b4692d079cec8ee1fe60dc5f8092233e3c394d8a01179f8a02d433fdce",
+   "bytes": 34059
+  },
+  "audio/budgerigar_en_fact5.m4a": {
+   "sha256": "fb2873fcf8e9b89ad742b20bd6d2b6875537a48fa0d377f64d40dee691d0f091",
+   "bytes": 31224
+  },
+  "audio/burmese-python_en.m4a": {
+   "sha256": "f6c144318ae1682d3a67a4577b9a31c2dc1201fefbb45c39e2bc92a83e653fc1",
+   "bytes": 229880
+  },
+  "audio/alpaca_es_fact3.m4a": {
+   "sha256": "1c1533e2436b8b526084c177edeedebdc74483380cc2417cfa3b3c4c02c754f4",
+   "bytes": 27993
+  },
+  "audio/burmese-python_de_fact1.m4a": {
+   "sha256": "190c13b2800fe16f91be2d92470b74e880276567c74704378f7b09e82bba15a7",
+   "bytes": 44452
+  },
+  "audio/ferret_de_fact4.m4a": {
+   "sha256": "920401c77b35adfbef58347dd76a7758220b4b7ce64ab12382ca367bf209959c",
+   "bytes": 59488
+  },
+  "audio/emu_es_fact2.m4a": {
+   "sha256": "5ad2f8848f36a60fd9437b4c890694de8a50266d5643f7cc2e9d2718b69d97ee",
+   "bytes": 35459
+  },
+  "audio/guinea-pig_en_fact1.m4a": {
+   "sha256": "c772e09af2ed98be71d4a0dfe20c7ed8482eee3067bdfbe86687e308b4957c8c",
+   "bytes": 23720
+  },
+  "audio/guinea-pig_de.m4a": {
+   "sha256": "95c74ed3a8657f38508642ec2329a43e03068c67622b4ddb9fe74adf6517a27d",
+   "bytes": 261429
+  },
+  "audio/emu_es_fact3.m4a": {
+   "sha256": "c6c38bd3572b4d4fa1bac1381e583fbc2617337245b6112c1ec72cc98d6a1aa3",
+   "bytes": 24473
+  },
+  "audio/ferret_de_fact5.m4a": {
+   "sha256": "09ca01bb98bec14a55401468315d2c86c413033658b8f93910af4b3d9b1a9fef",
+   "bytes": 46799
+  },
+  "audio/alpaca_es_fact2.m4a": {
+   "sha256": "b5c2e6bd8a1f41cfa30f72d8c9c00c893330b1277d1af6c0bda06e29cb055077",
+   "bytes": 32724
+  },
+  "audio/miniature-donkey_en_fact1.m4a": {
+   "sha256": "256bda8961cb3b9651b6760fdfa644d74f13ae59bf41a168aed8b70c199f64f9",
+   "bytes": 44787
+  },
+  "audio/burmese-python_es_fact2.m4a": {
+   "sha256": "432f4a9dce7c593f0c2aaa13a7345ead4ab226662e0dcd8cac5cbb0a0ec737e7",
+   "bytes": 36427
+  },
+  "audio/meerkat_de_fact4.m4a": {
+   "sha256": "dcd99f2f2b231710a43214292057ec1a59acc20cf9098145756928e53856f035",
+   "bytes": 18524
+  },
+  "audio/pygmy-goat_en_fact3.m4a": {
+   "sha256": "7e1dca292afe1586761a80c4d2bd18c5df4105d9c00a157213dd03e2298aa631",
+   "bytes": 33841
+  },
+  "audio/emu_de_fact1.m4a": {
+   "sha256": "503b6e304d1ba99d1fc1d60c83a071bcec1ef01b2bbb089c6540cdd7f3bebbd8",
+   "bytes": 25388
+  },
+  "audio/meerkat_en.m4a": {
+   "sha256": "a63aa7974e65cfaeea2d83478328d6293d9f1a10256d20a8031818d1dab91c0c",
+   "bytes": 238060
+  },
+  "audio/pygmy-goat_en_fact2.m4a": {
+   "sha256": "848150a61a2f54116b26bd2f5eb5614d20ae610c9a8eb9f54ca85c8e4e09d4b8",
+   "bytes": 31657
+  },
+  "audio/shetland-pony_de.m4a": {
+   "sha256": "7cee18617f46c41972de07abbbff60f1d3377d77329adb0d1496f5c847a38da5",
+   "bytes": 242624
+  },
+  "audio/meerkat_de_fact5.m4a": {
+   "sha256": "3aca2c13b4d5e7e964276b85a167f17dfcb58713bf447a7e0c1e572d44231c8c",
+   "bytes": 35236
+  },
+  "audio/alpaca_de_fact1.m4a": {
+   "sha256": "8c8bfb96649a2c2d0f2dab6e62f6c2b5a06eb6cb82efeb284aef5fbd1d7662b8",
+   "bytes": 52018
+  },
+  "audio/burmese-python_es_fact3.m4a": {
+   "sha256": "01b764e9a1031cb418c4f783e0a10852725ae6850e86ce3ddbd4a0b47cf44fe0",
+   "bytes": 29749
+  },
+  "audio/burmese-python_es_fact1.m4a": {
+   "sha256": "2231536d950ac19531c88849a3c773cab1d27ae6a1aab93cf01dda9eaa124ea9",
+   "bytes": 59496
+  },
+  "audio/alpaca_de_fact3.m4a": {
+   "sha256": "f33e244fd4372cd68c52d06d59c130f2c332138cb19f7d56f9d3d22d0f5b4e72",
+   "bytes": 29451
+  },
+  "audio/ferret_es_fact4.m4a": {
+   "sha256": "d0a1e4cf1c2e65005516bae42232158d38ae839bd06c5fb09d3f5c2ccdd325ae",
+   "bytes": 53171
+  },
+  "audio/emu_de_fact2.m4a": {
+   "sha256": "27057168c56f396c7c6a557eb213d82849a7a396876095a23d4cbc4cfa1de781",
+   "bytes": 34049
+  },
+  "audio/alpaca_es.m4a": {
+   "sha256": "182bf5b2fd08d179ab62eac15d341924c0a1bd6f1d9110197a06baf674f822ab",
+   "bytes": 238277
+  },
+  "audio/emu_de_fact3.m4a": {
+   "sha256": "582ebfea7195d06b7c0b82821c0f6e438f4d33b3e7b5438e2c57dd67abfed1b5",
+   "bytes": 22490
+  },
+  "audio/ferret_es_fact5.m4a": {
+   "sha256": "3eb51a58c776ada42951ff3412a09147336e8cca53f093e4c3ddba193c31b033",
+   "bytes": 47995
+  },
+  "audio/miniature-donkey_de.m4a": {
+   "sha256": "8a35230278fb49f49a7c81fbc1e4d27dab389ad0ea818ece6ccc8962cdc80edd",
+   "bytes": 251366
+  },
+  "audio/pygmy-goat_en_fact1.m4a": {
+   "sha256": "4b33ff27e0b6ec105a294721d9b126dd90f93db8931722288bea7dfe63a224eb",
+   "bytes": 27842
+  },
+  "audio/emu_de.m4a": {
+   "sha256": "733b8c98ea4396d2ee47c93a8eedaf9f4b50548d20e8721823d9334018650b31",
+   "bytes": 204687
+  },
+  "audio/alpaca_de_fact2.m4a": {
+   "sha256": "dd4a5b314a7d3bb9a6672995028daaeb4d3fc8da7fb573f754120b6f8f7d97c2",
+   "bytes": 31957
+  },
+  "audio/burmese-python_es_fact4.m4a": {
+   "sha256": "5bfe93c69aa4f8aa8ce4727c65e6a01828bca4cf7125e17c6c1ce3220c08386a",
+   "bytes": 40681
+  },
+  "audio/meerkat_de_fact2.m4a": {
+   "sha256": "57e79451bfc2a1b0278f7b1cdf91486ce72583c5d0c3b476517d609ff8b15fee",
+   "bytes": 49692
+  },
+  "audio/pygmy-goat_en_fact5.m4a": {
+   "sha256": "5189ccf724bb1534f052ace560af7bdf6da347c5c3860a0fef43d9a84b886379",
+   "bytes": 36306
+  },
+  "audio/alpaca_de.m4a": {
+   "sha256": "db11626d10b864c8992397089649482dfa16e4ed55398eeba09f485652a3a1b0",
+   "bytes": 241434
+  },
+  "audio/ferret_es_fact1.m4a": {
+   "sha256": "3887da0d40693f58a89b07d313f74365ad332e8a5eb4a6864614b25b4830a887",
+   "bytes": 42548
+  },
+  "audio/miniature-donkey_es.m4a": {
+   "sha256": "ef1324b20248de6ca0eff935634eaab1b4a89e1494a2add465c03802c28f9fb7",
+   "bytes": 275646
+  },
+  "audio/pygmy-goat_en_fact4.m4a": {
+   "sha256": "cbf5519262dc220b9f775ddb8de0f0b07626c64b5b18a33c34854ed32b7034f7",
+   "bytes": 25082
+  },
+  "audio/emu_es.m4a": {
+   "sha256": "5f19937e4596a60633fc4f2b556e53b831444bc34003bf359038b53f5a76992a",
+   "bytes": 239762
+  },
+  "audio/meerkat_de_fact3.m4a": {
+   "sha256": "dd1ff242d75acf557a0e844642e9ea32ff42215c96a8ec06e704048fb1ac7b6f",
+   "bytes": 36630
+  },
+  "audio/burmese-python_es_fact5.m4a": {
+   "sha256": "585f260e74121c5696460ecc2643235027a933304cf6b317664cf1ddbcb8ecb0",
+   "bytes": 42867
+  },
+  "audio/alpaca_de_fact5.m4a": {
+   "sha256": "7b0ccd1f795a19a7f1f3e7522dceb0dd0926e2cab56e6bab0fc0e8ea4ae0cf3c",
+   "bytes": 41702
+  },
+  "audio/meerkat_de_fact1.m4a": {
+   "sha256": "7cfc8081014392f267b04e78dec83bd3c1630da3fc30bfcea7aa046a5d4d77e0",
+   "bytes": 43068
+  },
+  "audio/emu_de_fact4.m4a": {
+   "sha256": "e3474e25b466554423b0db9760249bb35d2e9675290631ab2ab83285b166272a",
+   "bytes": 24753
+  },
+  "audio/ferret_es_fact2.m4a": {
+   "sha256": "da97d47fa241c0e02e8e38e225b830938d477c0dd795f6542c029f427ff741f6",
+   "bytes": 37285
+  },
+  "audio/ferret_es_fact3.m4a": {
+   "sha256": "076f61539fa4a90cc6aeb7ecbb9ee8de8f75ad54d56cae322472ace85c925919",
+   "bytes": 51049
+  },
+  "audio/emu_de_fact5.m4a": {
+   "sha256": "768778bc5a6d02b9f7400319fe70c3dda42fa3e078185e9be8da34e14935726a",
+   "bytes": 24704
+  },
+  "audio/shetland-pony_es.m4a": {
+   "sha256": "11b0b055c0a8bfd156fc1a523730b89e9db42d2f61a1b32200fa63582d77e610",
+   "bytes": 262302
+  },
+  "audio/alpaca_de_fact4.m4a": {
+   "sha256": "6a2eee4e24326d4b8ec7116b9e4ee395b54d4131de1b4c1280ea31a55a74f618",
+   "bytes": 37672
+  }
+ },
+ "counts": {
+  "enclosures": 4,
+  "species": 10,
+  "speciesReferenced": 4,
+  "paths": 4,
+  "features": 5,
+  "viewpoints": 7,
+  "images": 10,
+  "catalogueEntries": 11,
+  "audio": 180
+ },
+ "attribution": [
+  "Map data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+  "Independent Your Zoo guide; not an official app or partnership.",
+  "Zoo presence from the zoo's own published animal pages, map or reports, checked 2026-12-28; presence only, not a live stock guarantee.",
+  "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
+  "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
+ ],
+ "updatedAt": "2026-12-28T16:35:07Z",
+ "website": "https://www.aberdeencity.gov.uk/Council-Services/events-culture-and-outdoor-spaces/hazlehead-pets-corner",
+ "ticketShop": null
+}

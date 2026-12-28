@@ -1,0 +1,529 @@
+{
+ "id": "murton-farm",
+ "version": 1,
+ "name": {
+  "de": "Murton Farm",
+  "en": "Murton Farm",
+  "es": "Murton Farm"
+ },
+ "city": "Forfar",
+ "center": {
+  "latitude": 56.64942284999999,
+  "longitude": -2.8312344
+ },
+ "bounds": {
+  "minLatitude": 56.6481065,
+  "minLongitude": -2.8341118,
+  "maxLatitude": 56.6507392,
+  "maxLongitude": -2.828357
+ },
+ "defaultLanguage": "en",
+ "languages": [
+  "de",
+  "en",
+  "es"
+ ],
+ "files": {
+  "features.geojson": {
+   "sha256": "2001cd8d22dc346f1b66b957688338707d6a1853b502f848a45eda632009bb02",
+   "bytes": 11258
+  },
+  "species.json": {
+   "sha256": "c0285025a38c377dd6364e2b1599085a45425228b33f74c964392695234abf44",
+   "bytes": 38195
+  },
+  "paths.geojson": {
+   "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
+   "bytes": 42
+  },
+  "catalogue.json": {
+   "sha256": "a955bfa58569c4b10cbf43b89341fb00ee301d84634efb01064bf283db1eef3b",
+   "bytes": 1072
+  },
+  "animal-locations.json": {
+   "sha256": "d801aa1fb7ddcc330a5e3173372ea6af4a3d08ec58074478e85aa5603e926658",
+   "bytes": 14
+  },
+  "enclosures.geojson": {
+   "sha256": "8246f5c24d9c090792de7ad5f10b6f99b8a6b308f104deea3f8743e7a9b99985",
+   "bytes": 7599
+  },
+  "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
+   "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
+   "bytes": 204146
+  },
+  "images/taxon-cavia-porcellus-dom--hausmeerschweinchen.jpg": {
+   "sha256": "e9edcb5828638da956001b00791c8b2bd1d2a48eda97fd07f09c1bdd15efd087",
+   "bytes": 287366
+  },
+  "images/taxon-sus-scrofa-dom--kunekune.jpg": {
+   "sha256": "1c9f2c26199defbfec31895c751fc2cbb409ecd3e5e6906f496e4b0c00557c78",
+   "bytes": 278597
+  },
+  "images/taxon-equus-asinus.jpg": {
+   "sha256": "bccfb1c0ef09e7905035a5d74ea0d904b5d9f104132cdf01a1a9f9abc9ef7a40",
+   "bytes": 99271
+  },
+  "images/taxon-chrysolophus-pictus.jpg": {
+   "sha256": "0a2fb5d97b89c7857dfce58f9bd2d2aada75a71213ccb27dc07388693950846c",
+   "bytes": 514169
+  },
+  "images/taxon-mustela-putorius-furo.jpg": {
+   "sha256": "0e30fdb98bb559ac9e065b55286b1e04d7f5ed249d4f29e2d4963649e36e30a9",
+   "bytes": 73917
+  },
+  "audio/golden-pheasant_en_fact2.m4a": {
+   "sha256": "a6e10a88317e4b062874a8655e9607b16ef7cacf6900a3750509f93b6bc07ba4",
+   "bytes": 33038
+  },
+  "audio/donkey_de_fact4.m4a": {
+   "sha256": "56c61e27ea540cb988f334fe269d5fea08aba4fa0e9609e9e392fd5356b025ce",
+   "bytes": 41278
+  },
+  "audio/ferret_en_fact3.m4a": {
+   "sha256": "275ace17ada46decb32381a745a93902ed8c577b9b410845c409845a0911216a",
+   "bytes": 45793
+  },
+  "audio/kunekune-pig_de_fact1.m4a": {
+   "sha256": "abc4f2cde403805ec3ff222c40ba3663adebe5581f5ccb52b68f8d35784699c0",
+   "bytes": 27614
+  },
+  "audio/ferret_en_fact2.m4a": {
+   "sha256": "91e95e6424b7d5f9ab009059a608f9661ad8aab083cf5d0114c9c193d95bf971",
+   "bytes": 30877
+  },
+  "audio/donkey_de_fact5.m4a": {
+   "sha256": "14595c4d523096f519a6ef8ffc9ac8ff949d9a0f7cff5a30cf36da50c6a314d7",
+   "bytes": 47238
+  },
+  "audio/golden-pheasant_en_fact3.m4a": {
+   "sha256": "746e85d7523293f642429b837b1ad590efc8a03fcdd2fcb32b2a729185af6fe9",
+   "bytes": 37041
+  },
+  "audio/golden-pheasant_en_fact1.m4a": {
+   "sha256": "5c3a736edc45a6a01ec88e9c5da25b76a287ba3be4e0fe48c92027b31276329d",
+   "bytes": 28068
+  },
+  "audio/pygmy-goat_es_fact4.m4a": {
+   "sha256": "a2799232f7df0232d76bcf2c5bb0f2e59c9d0b79df52de3fdbf18d1ad5d1c26f",
+   "bytes": 29516
+  },
+  "audio/guinea-pig_de_fact5.m4a": {
+   "sha256": "ce35c26473502227682fd7582e08abecfc6a1918ebe4d32972bfd5c93347bd8d",
+   "bytes": 34873
+  },
+  "audio/kunekune-pig_de_fact2.m4a": {
+   "sha256": "1502ce62b2934f3e4595c31ae879a88e6d845ba84e442cb266fa4e81dcc027ec",
+   "bytes": 27806
+  },
+  "audio/kunekune-pig_de_fact3.m4a": {
+   "sha256": "58590f8eace007cfa8d26324536b64d488242a471c4ca5175e0bf8f5f8be3865",
+   "bytes": 34968
+  },
+  "audio/guinea-pig_de_fact4.m4a": {
+   "sha256": "0eb7965b78fb4519b9c618d592ae4a77a4ffec07b1e6d48524420e77e9d6e145",
+   "bytes": 31337
+  },
+  "audio/ferret_en_fact1.m4a": {
+   "sha256": "f7049b0257b618fbe3cd0005bc14825794be40264e67e313c09a669d9c15fa8e",
+   "bytes": 36683
+  },
+  "audio/pygmy-goat_es_fact5.m4a": {
+   "sha256": "e619b4f21862ca2070eb8f75ce57001581a85c3ba303e24aefd2160c4a4f92e2",
+   "bytes": 40730
+  },
+  "audio/pygmy-goat_es_fact1.m4a": {
+   "sha256": "b895adf21804f9015b08b2c7492296fd8c22e5d6ea7262b8fbf4230774fe1e5e",
+   "bytes": 40113
+  },
+  "audio/golden-pheasant_en_fact4.m4a": {
+   "sha256": "50d52d71d783cf881e35dd55f58f21ed7eac372b3dc5a2756bdc15a006e3467b",
+   "bytes": 29777
+  },
+  "audio/donkey_de_fact2.m4a": {
+   "sha256": "2e77c852d80853019c2fbfcf5ff0c5d73d9dfe0cbe9f5811e3356c60d1d43f97",
+   "bytes": 44949
+  },
+  "audio/ferret_en_fact5.m4a": {
+   "sha256": "1d9a2d0f3595358820fa3d54129edafc2d95fc97d2e66aad97d3b055e066a99e",
+   "bytes": 42825
+  },
+  "audio/guinea-pig_de_fact1.m4a": {
+   "sha256": "50f7cacd9cc2f1ee3183f79abfc6dad9bc7fb4f72dcbefe571224fcc2fed8267",
+   "bytes": 20787
+  },
+  "audio/ferret_en_fact4.m4a": {
+   "sha256": "a1a55247ae54d790d5a860ee373dd5c5a1b66d574695570d45166d19f1bfb37b",
+   "bytes": 53874
+  },
+  "audio/kunekune-pig_en.m4a": {
+   "sha256": "feecd6e8c3024da25f1fc18e683d639672a6983a33e23d67555bd0091dd0ecf8",
+   "bytes": 281067
+  },
+  "audio/donkey_de_fact3.m4a": {
+   "sha256": "8a8eeb5d07525ff5cf3aaac89e67b18ba6cd236a44e7e936a532b87c0d9917c5",
+   "bytes": 27563
+  },
+  "audio/golden-pheasant_en_fact5.m4a": {
+   "sha256": "36e384c4a84281209770aafb915cf3521460e77f4498613e86967dec273e9776",
+   "bytes": 23607
+  },
+  "audio/pygmy-goat_es_fact2.m4a": {
+   "sha256": "0a064714f0d7308cfd02d6ab1981a9206811d6c16fd36636116e9fd61894fbaf",
+   "bytes": 43064
+  },
+  "audio/donkey_de_fact1.m4a": {
+   "sha256": "acbf76c2724c6fdfbb29cb314fafe080e506e29a9dcf5d774a6c679bb65c2d5d",
+   "bytes": 45612
+  },
+  "audio/guinea-pig_de_fact3.m4a": {
+   "sha256": "ac0deb3969d041fa7ad4d0ac650033883ca773baf1a8fd2e25ec8a400da48173",
+   "bytes": 32900
+  },
+  "audio/kunekune-pig_de_fact4.m4a": {
+   "sha256": "1b40b45cbaa5244273b827504a44a5b8330312441e1104df129e1da3222355f6",
+   "bytes": 34947
+  },
+  "audio/kunekune-pig_de_fact5.m4a": {
+   "sha256": "79ba76f13fa228d6d3798a493ecaa25c6b5b5c4f20b834f3805360cd0d75100d",
+   "bytes": 32407
+  },
+  "audio/guinea-pig_de_fact2.m4a": {
+   "sha256": "defac9f6af52261a52ac1e3a9fc2f628102b5ff9289d510559d27b20ea0ef18b",
+   "bytes": 23132
+  },
+  "audio/pygmy-goat_es_fact3.m4a": {
+   "sha256": "3740d3caefe1acc425405c2ead6850eb68dc81d4e0a6b1ddd19d188f55412fec",
+   "bytes": 43652
+  },
+  "audio/donkey_es_fact2.m4a": {
+   "sha256": "62099224a72d0dcb0f7122c21c273cbb682b3d78d715099731286363598af3de",
+   "bytes": 44958
+  },
+  "audio/pygmy-goat_de.m4a": {
+   "sha256": "e8cc8a602a6962c22f96e7e2379e48dea974c2116d68424b9bc81a711e2d1f27",
+   "bytes": 229294
+  },
+  "audio/pygmy-goat_de_fact1.m4a": {
+   "sha256": "9477500a9776dae175db49aa584f571b641ce6836a7d4e7d1a44291e2ed3ecdf",
+   "bytes": 35053
+  },
+  "audio/guinea-pig_es_fact1.m4a": {
+   "sha256": "60d078d24acd1db299a43e524775530c17c5affc7dea272df9a19770b6bdd5a3",
+   "bytes": 27424
+  },
+  "audio/donkey_es_fact3.m4a": {
+   "sha256": "19d389272760eb5908c3d218c77f8e81c58930685045e19c23627b4e2583b1b2",
+   "bytes": 27262
+  },
+  "audio/donkey_es_fact1.m4a": {
+   "sha256": "08f3841276f54763837c7ad6486b686bce019a0fc072c8eb2ba52f81d82eea6b",
+   "bytes": 44705
+  },
+  "audio/pygmy-goat_de_fact2.m4a": {
+   "sha256": "774ffe348b80dd8ab6c2373c0804710e7fbdbb432dedef40a7dba6b12cab51b8",
+   "bytes": 37331
+  },
+  "audio/kunekune-pig_es_fact4.m4a": {
+   "sha256": "80cd70280306ff7e650a3ce5c2205e3d4d691940d3e39df09420702ae464f685",
+   "bytes": 22221
+  },
+  "audio/guinea-pig_es_fact3.m4a": {
+   "sha256": "a2f51296bfcca55ae02330df2b71880961d52ee20f17f178d7192b618b213fc1",
+   "bytes": 36454
+  },
+  "audio/donkey_en.m4a": {
+   "sha256": "a657e1e77dba02bcb481a33a04f89cefad9fa06c2600ff498399c7f0bfee3a66",
+   "bytes": 274598
+  },
+  "audio/guinea-pig_en.m4a": {
+   "sha256": "1eec951abaae235527a7da907f43cf747e7df8755cb3b2005fea3b728d3453bc",
+   "bytes": 264853
+  },
+  "audio/guinea-pig_es_fact2.m4a": {
+   "sha256": "150ce27825aacf657f2a3d0771ef9dbf850db9ca16b89b1bb8eb3f062d52b762",
+   "bytes": 28203
+  },
+  "audio/ferret_es.m4a": {
+   "sha256": "03be89464ff4e86c00c041102d91d4233b710c83afa5a2097d2159e354b9cfc5",
+   "bytes": 207274
+  },
+  "audio/kunekune-pig_es_fact5.m4a": {
+   "sha256": "fc7ec89dae0a9aba0ad3a0c819cf2424919ed18b9c754b3a123328fbf147498c",
+   "bytes": 26125
+  },
+  "audio/pygmy-goat_de_fact3.m4a": {
+   "sha256": "b6d3a5cbbe31f98f3e0055440f1b163e4ad85176e60a48d89c955dd8ccd4c182",
+   "bytes": 38611
+  },
+  "audio/golden-pheasant_en.m4a": {
+   "sha256": "5340ef72de4bd63bc257eb676ab86d3fe26683a10002d31554b3661d9b831e9e",
+   "bytes": 254523
+  },
+  "audio/donkey_es_fact4.m4a": {
+   "sha256": "620b46a27b51bd64177e1e172d68db6eb40c0b3ac9a3e6647510a3d74cfbf19b",
+   "bytes": 35960
+  },
+  "audio/kunekune-pig_es_fact1.m4a": {
+   "sha256": "abd64368cade1cbfa0902ae63f3cf4a5d2daf784337edbc390e888b3685df1c7",
+   "bytes": 26041
+  },
+  "audio/ferret_de.m4a": {
+   "sha256": "538c387de01b73716d97952a316c956b57a0b656746a20c709d1c7057b2d63d2",
+   "bytes": 202619
+  },
+  "audio/donkey_es_fact5.m4a": {
+   "sha256": "d56604d7ee8a386bc121b7fc05967eb3f6aaa31d1ffa5f6aa34740b8a7b22d63",
+   "bytes": 44507
+  },
+  "audio/pygmy-goat_es.m4a": {
+   "sha256": "546e292d72e25cb8118630528ccb42602b49d4cff78921a06992dd72ba92274d",
+   "bytes": 262486
+  },
+  "audio/pygmy-goat_de_fact4.m4a": {
+   "sha256": "683e50240069adc60c4fe5169bc983c2e1d3e422f07051110d7fa5cadc32e843",
+   "bytes": 33095
+  },
+  "audio/kunekune-pig_es_fact2.m4a": {
+   "sha256": "8f3959f7baf586222089e37265cee31363bc08049efccf598d955817948cbf60",
+   "bytes": 26058
+  },
+  "audio/guinea-pig_es_fact5.m4a": {
+   "sha256": "9b590d38060108dd33b95657ac871d7efe92b0877a7210aae48dc43d3f48f6b2",
+   "bytes": 49079
+  },
+  "audio/guinea-pig_es_fact4.m4a": {
+   "sha256": "b9652682f95a6e5019c685faca37339c41d6cb5f1ebc001f35c81c0fa927e7e7",
+   "bytes": 39864
+  },
+  "audio/kunekune-pig_es_fact3.m4a": {
+   "sha256": "d58ec613f49c4144bf5d978010d3d7846a6022018160af13fd68d028eca1f543",
+   "bytes": 26803
+  },
+  "audio/pygmy-goat_de_fact5.m4a": {
+   "sha256": "8ff18db4ddfaedda315c85404f9864f7bf32536d9c25e3ab5b79c2b32a654943",
+   "bytes": 36878
+  },
+  "audio/ferret_de_fact1.m4a": {
+   "sha256": "b204da8c7f8ee32844062e99da437dc2d104571fbc709ca51eb9c4c1e83d1d19",
+   "bytes": 39232
+  },
+  "audio/guinea-pig_en_fact4.m4a": {
+   "sha256": "6f318dd4aed58c62d23a17ec73d8ca83c06bcb11ede624c3bc7f504fe14bd3cf",
+   "bytes": 30329
+  },
+  "audio/kunekune-pig_en_fact3.m4a": {
+   "sha256": "c57b4e62d38e64cbd0c1eeb6cafff21b07f12e07ee12ca7617caa0644e731cfd",
+   "bytes": 35287
+  },
+  "audio/donkey_es.m4a": {
+   "sha256": "dfe3086ee5c209e877eb436f81b6051373e797dbd1da2f5b9dc92f15b355e968",
+   "bytes": 249819
+  },
+  "audio/guinea-pig_es.m4a": {
+   "sha256": "711ffdbe3f5ff9744e14538a1e617038eb47f55abb6760d6fb8e607b8c4603fd",
+   "bytes": 308465
+  },
+  "audio/kunekune-pig_en_fact2.m4a": {
+   "sha256": "70f1af79ed4039705a57253e29e704fa5a69e7678ae5d82762b36ecb7d9abe45",
+   "bytes": 26476
+  },
+  "audio/guinea-pig_en_fact5.m4a": {
+   "sha256": "5b7af87f1b19254df0532ee3e89fd136bb869da6c4611f32657780c0164f9c29",
+   "bytes": 37455
+  },
+  "audio/ferret_en.m4a": {
+   "sha256": "329a746053bfd619d54d7a82e41a20aea4ee31d8c1e5040838ce298f3e0c93f7",
+   "bytes": 177426
+  },
+  "audio/golden-pheasant_es.m4a": {
+   "sha256": "53ffbc086dafc844dd800d181540a73dd58e1afde54befdebb3ad75d218c4883",
+   "bytes": 254898
+  },
+  "audio/golden-pheasant_de_fact1.m4a": {
+   "sha256": "c1532936e7feaa2ff2c80631fb28c5dcb0552b2e95327dbe4b8ab4d9727dd074",
+   "bytes": 34375
+  },
+  "audio/golden-pheasant_de_fact3.m4a": {
+   "sha256": "9b583bef7bfb3ceec1a2abfede977a8b6b4bf1839cea39f19ada0476fc154e4a",
+   "bytes": 47253
+  },
+  "audio/donkey_en_fact5.m4a": {
+   "sha256": "e56c245ebaaaca73c82395c302ef3c3b3eccba80c5ae6985f25343a052784d46",
+   "bytes": 53423
+  },
+  "audio/ferret_de_fact2.m4a": {
+   "sha256": "7eb4d98a4b248bc1f90e2d096b159ed997a46a57c32124f0fc0afc53bd0f55b6",
+   "bytes": 34306
+  },
+  "audio/kunekune-pig_en_fact1.m4a": {
+   "sha256": "10676181f845ff1b10b3224f8a524a6326a7db954fcac8a9bdb925c330b6c697",
+   "bytes": 22204
+  },
+  "audio/ferret_de_fact3.m4a": {
+   "sha256": "3813c1e07cd2f13fdd610d95b8cc9f9cba92e8d2b7ac0f8d61de69e9269b3194",
+   "bytes": 46730
+  },
+  "audio/donkey_en_fact4.m4a": {
+   "sha256": "7fb4910deed092f0bbfa76f68b153975f2c3ee0a2c80afed7c89c051d81e4323",
+   "bytes": 34900
+  },
+  "audio/golden-pheasant_de_fact2.m4a": {
+   "sha256": "a8b8f905b0b8888e0f1113ea5362f54f0fb58395b7f0bb95ee63b5f5a3c80743",
+   "bytes": 27073
+  },
+  "audio/pygmy-goat_en.m4a": {
+   "sha256": "817cdbdf9326b95a7bef2e75fc1eeac21a007ab394a50343f130d571c26b5836",
+   "bytes": 211206
+  },
+  "audio/guinea-pig_en_fact2.m4a": {
+   "sha256": "3667d7f8e1b4362843f983b5cc3f474968b74456c1fba7ced7fe35b14358092a",
+   "bytes": 23408
+  },
+  "audio/kunekune-pig_en_fact5.m4a": {
+   "sha256": "25e278049454d2b13e5b2138ddeb2721b9d511e1f8b8100f0e8109c7699f915e",
+   "bytes": 31613
+  },
+  "audio/kunekune-pig_en_fact4.m4a": {
+   "sha256": "c723a668f35ab6a7ea1937b1c3a5b31abcea6f52ad75d03d27b177df455ba3c3",
+   "bytes": 29496
+  },
+  "audio/guinea-pig_en_fact3.m4a": {
+   "sha256": "017d2547c5ed48470f19df8dbced683a2ab653797a502fe8c7d083ce29e07586",
+   "bytes": 35757
+  },
+  "audio/donkey_en_fact1.m4a": {
+   "sha256": "5d7393cd919652229dcf9655c0a34d15fd31d5dd61d7c71073ad44815278aba3",
+   "bytes": 47672
+  },
+  "audio/golden-pheasant_de_fact5.m4a": {
+   "sha256": "43b0ee65a4047c1dbf514c8477ed767033cbb7d96266c6b70e42b1bffd2e128f",
+   "bytes": 31367
+  },
+  "audio/donkey_en_fact3.m4a": {
+   "sha256": "bdf8ee3dd6933ce7f6e5706be86c358355c82f514e65b844b350742a254589fa",
+   "bytes": 31619
+  },
+  "audio/ferret_de_fact4.m4a": {
+   "sha256": "920401c77b35adfbef58347dd76a7758220b4b7ce64ab12382ca367bf209959c",
+   "bytes": 59488
+  },
+  "audio/guinea-pig_en_fact1.m4a": {
+   "sha256": "c772e09af2ed98be71d4a0dfe20c7ed8482eee3067bdfbe86687e308b4957c8c",
+   "bytes": 23720
+  },
+  "audio/donkey_de.m4a": {
+   "sha256": "ee9a6aef24d388110be45f3598c2d2b6bd3e62c412c86b22dd461bbb21e12e1f",
+   "bytes": 273004
+  },
+  "audio/guinea-pig_de.m4a": {
+   "sha256": "95c74ed3a8657f38508642ec2329a43e03068c67622b4ddb9fe74adf6517a27d",
+   "bytes": 261429
+  },
+  "audio/ferret_de_fact5.m4a": {
+   "sha256": "09ca01bb98bec14a55401468315d2c86c413033658b8f93910af4b3d9b1a9fef",
+   "bytes": 46799
+  },
+  "audio/donkey_en_fact2.m4a": {
+   "sha256": "d2477028afbd6b66b88ecfbc62010ccb76f81307455083a2556164029da10170",
+   "bytes": 48532
+  },
+  "audio/golden-pheasant_de.m4a": {
+   "sha256": "230720f4fd3c29c72f9e4e69d1733e217a7bf949c2ae0c0fe9a1bea80d11f335",
+   "bytes": 249540
+  },
+  "audio/golden-pheasant_de_fact4.m4a": {
+   "sha256": "1b6df5f56fe0db799e3b4043f9308d8e783cd69ab41c5772c533ed720f16b9f8",
+   "bytes": 31982
+  },
+  "audio/pygmy-goat_en_fact3.m4a": {
+   "sha256": "7e1dca292afe1586761a80c4d2bd18c5df4105d9c00a157213dd03e2298aa631",
+   "bytes": 33841
+  },
+  "audio/kunekune-pig_de.m4a": {
+   "sha256": "3d151af23e7fe5f8781212d8bbaa912965c719ff80b82941a69cc53ca4473c3e",
+   "bytes": 269839
+  },
+  "audio/pygmy-goat_en_fact2.m4a": {
+   "sha256": "848150a61a2f54116b26bd2f5eb5614d20ae610c9a8eb9f54ca85c8e4e09d4b8",
+   "bytes": 31657
+  },
+  "audio/golden-pheasant_es_fact5.m4a": {
+   "sha256": "0a2b4dd0033a2fcb9f0926c5ef864c06ca10f3feb4dd558c5094e770bef62332",
+   "bytes": 28350
+  },
+  "audio/ferret_es_fact4.m4a": {
+   "sha256": "d0a1e4cf1c2e65005516bae42232158d38ae839bd06c5fb09d3f5c2ccdd325ae",
+   "bytes": 53171
+  },
+  "audio/ferret_es_fact5.m4a": {
+   "sha256": "3eb51a58c776ada42951ff3412a09147336e8cca53f093e4c3ddba193c31b033",
+   "bytes": 47995
+  },
+  "audio/pygmy-goat_en_fact1.m4a": {
+   "sha256": "4b33ff27e0b6ec105a294721d9b126dd90f93db8931722288bea7dfe63a224eb",
+   "bytes": 27842
+  },
+  "audio/golden-pheasant_es_fact4.m4a": {
+   "sha256": "6540ead2a693d70716c321f0c9429be699e4ac0f93d72b7f1feeb237f99a3c8b",
+   "bytes": 34995
+  },
+  "audio/pygmy-goat_en_fact5.m4a": {
+   "sha256": "5189ccf724bb1534f052ace560af7bdf6da347c5c3860a0fef43d9a84b886379",
+   "bytes": 36306
+  },
+  "audio/ferret_es_fact1.m4a": {
+   "sha256": "3887da0d40693f58a89b07d313f74365ad332e8a5eb4a6864614b25b4830a887",
+   "bytes": 42548
+  },
+  "audio/golden-pheasant_es_fact1.m4a": {
+   "sha256": "aa8fb37088d25a4f0dab439cc603faa60a78007bd020e1a038b51f5889709486",
+   "bytes": 34237
+  },
+  "audio/pygmy-goat_en_fact4.m4a": {
+   "sha256": "cbf5519262dc220b9f775ddb8de0f0b07626c64b5b18a33c34854ed32b7034f7",
+   "bytes": 25082
+  },
+  "audio/golden-pheasant_es_fact3.m4a": {
+   "sha256": "085fd01c3eb3659c60c5d4b70546d1087770e9a1098a806ba7874d6d9f16ae99",
+   "bytes": 55958
+  },
+  "audio/ferret_es_fact2.m4a": {
+   "sha256": "da97d47fa241c0e02e8e38e225b830938d477c0dd795f6542c029f427ff741f6",
+   "bytes": 37285
+  },
+  "audio/ferret_es_fact3.m4a": {
+   "sha256": "076f61539fa4a90cc6aeb7ecbb9ee8de8f75ad54d56cae322472ace85c925919",
+   "bytes": 51049
+  },
+  "audio/kunekune-pig_es.m4a": {
+   "sha256": "8059ace8051b80fd843051bc0255d5e3043e21aeac7c8cedfbc58754dde54e05",
+   "bytes": 275164
+  },
+  "audio/golden-pheasant_es_fact2.m4a": {
+   "sha256": "63ed940d9a966b0f87c79dddc5724ef22db5ba0e16c61cf49bc71994bf1eea32",
+   "bytes": 35419
+  }
+ },
+ "counts": {
+  "enclosures": 6,
+  "species": 6,
+  "speciesReferenced": 6,
+  "paths": 0,
+  "features": 20,
+  "viewpoints": 0,
+  "images": 6,
+  "catalogueEntries": 6,
+  "audio": 108
+ },
+ "attribution": [
+  "Map data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+  "Independent Your Zoo guide; not an official app or partnership.",
+  "Zoo presence from the zoo's own published animal pages, map or reports, checked 2026-12-28; presence only, not a live stock guarantee.",
+  "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
+  "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
+ ],
+ "updatedAt": "2026-12-28T16:35:11Z",
+ "website": "https://www.murtontrust.org.uk/",
+ "ticketShop": null
+}

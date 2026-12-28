@@ -1,0 +1,2733 @@
+{
+ "id": "filey",
+ "version": 1,
+ "name": {
+  "de": "Filey Zoo",
+  "en": "Filey Zoo",
+  "es": "Filey Zoo"
+ },
+ "city": "Filey",
+ "center": {
+  "latitude": 54.21702195,
+  "longitude": -0.3085553
+ },
+ "bounds": {
+  "minLatitude": 54.216092,
+  "minLongitude": -0.3103387,
+  "maxLatitude": 54.2179519,
+  "maxLongitude": -0.3067719
+ },
+ "defaultLanguage": "en",
+ "languages": [
+  "de",
+  "en",
+  "es"
+ ],
+ "files": {
+  "features.geojson": {
+   "sha256": "bfa3f08cc3dcf22f27dd93d290e7ceb91d9de84ca9bb78fabf5a240220d5bc37",
+   "bytes": 8778
+  },
+  "species.json": {
+   "sha256": "2346b3043746d922e8d4034d0ed34ca1a070d14cd072225e9b131a9f8ae4b288",
+   "bytes": 217736
+  },
+  "paths.geojson": {
+   "sha256": "298a943d4e390001bb3e80e5f587dd379292536c573668e9fef2f7ca4333dc52",
+   "bytes": 6085
+  },
+  "catalogue.json": {
+   "sha256": "b713b27a3d6db8a09d3704a1d35a581dd4b9ad293bd5fd7c3b762433bcebd3bf",
+   "bytes": 11066
+  },
+  "animal-locations.json": {
+   "sha256": "d801aa1fb7ddcc330a5e3173372ea6af4a3d08ec58074478e85aa5603e926658",
+   "bytes": 14
+  },
+  "enclosures.geojson": {
+   "sha256": "7e4f4b1b6a865dec0de26e6fb18892ef47de68eb3c110809d2376ef51b432f33",
+   "bytes": 8179
+  },
+  "images/taxon-numida-meleagris.jpg": {
+   "sha256": "18c19bc899425f2aedf442986d4e0705c96dd1c971838ed9f057beecbaa70029",
+   "bytes": 222582
+  },
+  "images/taxon-paleosuchus-palpebrosus.jpg": {
+   "sha256": "1d59e459912aec8fdf919e37d8f8fed583f34a98c549c3a3df2b3e9fdf32683c",
+   "bytes": 180777
+  },
+  "images/taxon-bos-taurus-indicus--miniaturezebudomesticform.jpg": {
+   "sha256": "5126151259f7c9ee47aea316820dd9d67596a78681105a129ffc7f2717034ee8",
+   "bytes": 234415
+  },
+  "images/taxon-testudo-hermanni.jpg": {
+   "sha256": "68370d8fe45e5f0163839a17da906e2309e5f69c1995c81b80f038354d983901",
+   "bytes": 420003
+  },
+  "images/taxon-mephitis-mephitis.jpg": {
+   "sha256": "212e4590a84b333dea6ccfe63e8163d41b5dcf1217b6364c451c9ecdc70f5c2b",
+   "bytes": 2924639
+  },
+  "images/taxon-notamacropus-parma.jpg": {
+   "sha256": "c72611a3d0ca8169211e8bc45c60d04f51fd612df377bf7b3cf6965a955947c2",
+   "bytes": 477717
+  },
+  "images/taxon-amazona-auropalliata.jpg": {
+   "sha256": "c0e7399927d41a356658fd30ea4c3847f1b73c1d65ca1531aef2ca5732faef42",
+   "bytes": 116150
+  },
+  "images/taxon-cavia-porcellus-dom--hausmeerschweinchen.jpg": {
+   "sha256": "e9edcb5828638da956001b00791c8b2bd1d2a48eda97fd07f09c1bdd15efd087",
+   "bytes": 287366
+  },
+  "images/taxon-rhea-americana.jpg": {
+   "sha256": "9c817f4fbad536f68f43bd48ad4e2c8c3047c899719158508864fb6842cc0e47",
+   "bytes": 817337
+  },
+  "images/taxon-suricata-suricatta.jpg": {
+   "sha256": "b6e64cb707851bba3dd09651c92b7b16ee4e643c5768f9a219d1c05273f86af5",
+   "bytes": 681530
+  },
+  "images/taxon-notamacropus-rufogriseus.jpg": {
+   "sha256": "ef20bc7a9061be6c10f11b2cd42028d4d65ce09e8533a258481eeb82b6c98d9a",
+   "bytes": 306746
+  },
+  "images/taxon-tyto-alba.jpg": {
+   "sha256": "e0f5a7b0ee5ee480ab2a464ff779f80a7ad563aa9c51af068284544732838bb0",
+   "bytes": 297759
+  },
+  "images/taxon-ara-ararauna.jpg": {
+   "sha256": "029e1589348f440a7d7f4f6c773e665192599c1648592329ad9af0f08bdaf225",
+   "bytes": 196358
+  },
+  "images/taxon-psittacula-krameri.jpg": {
+   "sha256": "cb6cd334a862116d978a5bf1680e81895bb2f895704808ec12594fd845742f2a",
+   "bytes": 274784
+  },
+  "images/taxon-malayopython-reticulatus.jpg": {
+   "sha256": "99231b9e28f2cd31d3cb4ea64d0ff9ea24bb2ef57dae234e37c5aba995185e09",
+   "bytes": 300895
+  },
+  "images/taxon-trichoglossus-moluccanus.jpg": {
+   "sha256": "a80ebd3c3c8083eb7bd5439bb674b7c8c7bc5eb85ecc95b1432b724dc06cbcac",
+   "bytes": 108869
+  },
+  "images/taxon-equus-asinus.jpg": {
+   "sha256": "bccfb1c0ef09e7905035a5d74ea0d904b5d9f104132cdf01a1a9f9abc9ef7a40",
+   "bytes": 99271
+  },
+  "images/taxon-ovis-aries--ouessantschaf.jpg": {
+   "sha256": "84481f6e7a3c7ee19736f067241a5400d7930c47301a80952879de0299978519",
+   "bytes": 287314
+  },
+  "images/taxon-centrochelys-sulcata.jpg": {
+   "sha256": "7fc719b832ba8025d2d9b8ec08a48b02d9e5acd73e648ed7e80f65f67e075aa5",
+   "bytes": 298684
+  },
+  "images/taxon-nasua-nasua.jpg": {
+   "sha256": "b25ec595295dea81f2fd54525ac0274af87b647292cea0f7604f30273a2bb245",
+   "bytes": 133614
+  },
+  "images/taxon-chrysolophus-pictus.jpg": {
+   "sha256": "0a2fb5d97b89c7857dfce58f9bd2d2aada75a71213ccb27dc07388693950846c",
+   "bytes": 514169
+  },
+  "images/taxon-phelsuma-klemmeri.jpg": {
+   "sha256": "9e590a89ac02589245cff6e543dd86aaceae5774a7b02981d5bbbad303f768fd",
+   "bytes": 730743
+  },
+  "images/taxon-equus-caballus-caballus--shetlandpony.jpg": {
+   "sha256": "a9b4690570bd788191771abe0e06c690072964ec0d645a6a3b8afe3a64308f8b",
+   "bytes": 82595
+  },
+  "images/taxon-phelsuma-grandis.jpg": {
+   "sha256": "f5542011426086f95ccd35390724c0d401954a0f405a3f016340d4e492e1665f",
+   "bytes": 128496
+  },
+  "images/taxon-peruphasma-schultei.jpg": {
+   "sha256": "a03e2b7d345b99eb5c1429ddcdd1c61a5a2800a4ba74011d306c663f155481d1",
+   "bytes": 504094
+  },
+  "images/taxon-furcifer-pardalis.jpg": {
+   "sha256": "4eca4b2a1183b020a3c86d178a7c1a3241a28088cef06d9f3d274c9f18202874",
+   "bytes": 214336
+  },
+  "images/taxon-vicugna-pacos.jpg": {
+   "sha256": "64ff9a1470d6d4841ef2df067c120fb449e757899bb4825752f98caa7b69039e",
+   "bytes": 346688
+  },
+  "images/taxon-aix-galericulata.jpg": {
+   "sha256": "f2fc624df1b4dd69ead8cbdede60dd675549d1ac56507e1ae87d5d2924cfc8a4",
+   "bytes": 314044
+  },
+  "images/taxon-dolichotis-patagonum.jpg": {
+   "sha256": "da7aa2595e01a4652fe808fd7e04e1c7aaf147d81a2170a7797bea47caa2f655",
+   "bytes": 120916
+  },
+  "images/taxon-rollulus-rouloul.jpg": {
+   "sha256": "e6c605c394458277d20aac40b423ae978af99bd1c6e7586c7a425aebfd6ec026",
+   "bytes": 288893
+  },
+  "images/taxon-varecia-variegata.jpg": {
+   "sha256": "5c4aab6de43fffab9946f812f2b6bb5e7a8d8575a3193adf73809becb1002e5f",
+   "bytes": 121346
+  },
+  "images/taxon-melopsittacus-undulatus.jpg": {
+   "sha256": "b5c274a4bee7139b4101459741c06c19ae6be9e7f471933aca1f47d8c367ae15",
+   "bytes": 405184
+  },
+  "images/taxon-dasyprocta-azarae.jpg": {
+   "sha256": "c718bbfc35b1c1a669ecafd8ade6d3d8082d110a5b22a8d84193c2fd7fc85767",
+   "bytes": 331282
+  },
+  "images/taxon-psittacus-erithacus.jpg": {
+   "sha256": "403f26d45a98bc40f19653f7aa678dfdf0c03d3c5786e0b2e4e0e66f4f72014f",
+   "bytes": 236568
+  },
+  "images/taxon-polytelis-swainsonii.jpg": {
+   "sha256": "6665f58d0d3510c0a617ac0a7afdf23bb6c94afa8ec1429e7a5a6d2f99562c84",
+   "bytes": 216454
+  },
+  "audio/bennetts-wallaby_en_fact1.m4a": {
+   "sha256": "2e99d9057ff0246ed746d9b6368e3407254d937830e8fc5a5839d52ad7c4ee1a",
+   "bytes": 35103
+  },
+  "audio/golden-pheasant_en_fact2.m4a": {
+   "sha256": "a6e10a88317e4b062874a8655e9607b16ef7cacf6900a3750509f93b6bc07ba4",
+   "bytes": 33038
+  },
+  "audio/miniature-zebu_es_fact4.m4a": {
+   "sha256": "dc4069a82cae1fd85e7e6afa38861a55eadc8959ca6d70679ef3c53eb4562f4d",
+   "bytes": 39209
+  },
+  "audio/sulcata-tortoise_es_fact4.m4a": {
+   "sha256": "84a560a224b94d07ffac69275973d7ac27023debd8359faa8cf11e525139504e",
+   "bytes": 32658
+  },
+  "audio/rainbow-lorikeet_es_fact4.m4a": {
+   "sha256": "9d288a43eed5ad6cc93f129ca624298fc774d54748d9d1abad0a7d144a6cb17b",
+   "bytes": 37508
+  },
+  "audio/hermanns-tortoise_en_fact3.m4a": {
+   "sha256": "8d2170eb533e70350080bc6de34215136cba892a58d990f17647de296157e6e2",
+   "bytes": 26853
+  },
+  "audio/greater-rhea_en_fact2.m4a": {
+   "sha256": "e2916015f65b64fb688bbc8b9e71f24df7c85eb3ba629bca6a5d608531cd4b04",
+   "bytes": 29655
+  },
+  "audio/reticulated-python_es.m4a": {
+   "sha256": "f9fa6bad5f6d61e105bd9a3d70156192b363f6c8180f9eff71b8da1e561fb34d",
+   "bytes": 259277
+  },
+  "audio/yellow-headed-day-gecko_es_fact2.m4a": {
+   "sha256": "9fff0ed4f50a345725d0169fafd7da053f7399d0453c2c63fd35833d419de4c9",
+   "bytes": 34772
+  },
+  "audio/miniature-shetland-pony_en_fact2.m4a": {
+   "sha256": "b47611c7608f4cf61cf8c8aa5308648c18492646408d21d0b60146673ae0565d",
+   "bytes": 31233
+  },
+  "audio/donkey_de_fact4.m4a": {
+   "sha256": "56c61e27ea540cb988f334fe269d5fea08aba4fa0e9609e9e392fd5356b025ce",
+   "bytes": 41278
+  },
+  "audio/giant-day-gecko_en_fact2.m4a": {
+   "sha256": "2d80a6149d7c449fd1bf4ad563500fc86fa929121e677cd5e241d49e5dd6667d",
+   "bytes": 25618
+  },
+  "audio/reticulated-python_es_fact4.m4a": {
+   "sha256": "b3ba88b805091e7660d3af187a0cea88988c48250af263e80ba134a7c096f81c",
+   "bytes": 44702
+  },
+  "audio/helmeted-guineafowl_de_fact2.m4a": {
+   "sha256": "d1621382f279afd3a0607d2cf2e2354eedf73a5f6e374ad3e9a8677446947a07",
+   "bytes": 46651
+  },
+  "audio/patagonian-mara_de_fact5.m4a": {
+   "sha256": "a54d86beab6268113092c5e2f0e6536aaa0063f8b9d1e45b1a4edd05355adb9d",
+   "bytes": 36882
+  },
+  "audio/roul-roul-partridge_es_fact4.m4a": {
+   "sha256": "490370e328432c85f833008b79e2ce695dc9021a10e73c526032a7aadff6f599",
+   "bytes": 36324
+  },
+  "audio/barn-owl_en_fact4.m4a": {
+   "sha256": "e660fc85b4bc6e48dfe589421f2b57882365da680e97d56a8486c360c05d5117",
+   "bytes": 37618
+  },
+  "audio/black-and-white-ruffed-lemur_en_fact3.m4a": {
+   "sha256": "d99e5b262a15940ca2317958d79393aaa860be13fd547a2ce4649e7e0bf70138",
+   "bytes": 31849
+  },
+  "audio/sulcata-tortoise_de.m4a": {
+   "sha256": "adcaf2548af3f924d64672a5a91e5fb9221eb392e2450fc5177d9b8bc09a8e07",
+   "bytes": 241992
+  },
+  "audio/alpaca_en.m4a": {
+   "sha256": "7b2186e71d2dfcb317e673ea2fdce94345df7aa1b5970025b88615d33770cad7",
+   "bytes": 226654
+  },
+  "audio/roul-roul-partridge_en.m4a": {
+   "sha256": "017625464bdc91532b642ef9ddfb09eaa6350681181cd5b2fa82977c07a7725d",
+   "bytes": 271620
+  },
+  "audio/ring-tailed-coati_de_fact1.m4a": {
+   "sha256": "609beafa6073b9f588a768987be091da3720380c0a16e436106c33d7de960aa6",
+   "bytes": 24230
+  },
+  "audio/bennetts-wallaby_de.m4a": {
+   "sha256": "36539450c0ec810d2ada1d3b058eab46eedb68d3da1361f7b61dc6d6a8871970",
+   "bytes": 256277
+  },
+  "audio/black-and-white-ruffed-lemur_en_fact2.m4a": {
+   "sha256": "ddff56d6093cda83082decf6df4b7f385de1697d116c373a204deb842fd539e8",
+   "bytes": 31568
+  },
+  "audio/barn-owl_en_fact5.m4a": {
+   "sha256": "70fd86bd36d66fbce3861b8a479c9037632d866a14223c30fbfaeef780189a72",
+   "bytes": 28939
+  },
+  "audio/roul-roul-partridge_es_fact5.m4a": {
+   "sha256": "c944131b1eba5c34e3011a1f17271a6f621b8b8fa061d1826a1a36b4d6b6a7bd",
+   "bytes": 28267
+  },
+  "audio/patagonian-mara_de_fact4.m4a": {
+   "sha256": "459d50608c01ab1bbe386a71b5dd5d5bb08e7f548d68d472fcb7c2bd519b685a",
+   "bytes": 30927
+  },
+  "audio/barrabands-parakeet_en_fact1.m4a": {
+   "sha256": "ea6844aa59ea7fbb3a4b3cc033d3072637193fdb79ad37cbc9630651cd6a863c",
+   "bytes": 50502
+  },
+  "audio/helmeted-guineafowl_de_fact3.m4a": {
+   "sha256": "6da06b4d39890857199a7db8586986b09c0bbd2e2a097baeaa0710404da2dbaa",
+   "bytes": 36269
+  },
+  "audio/reticulated-python_es_fact5.m4a": {
+   "sha256": "2dc20b157798fef342aa746afd0a76ae020b7e25b67f690d17c26df1e813e562",
+   "bytes": 36411
+  },
+  "audio/giant-day-gecko_en_fact3.m4a": {
+   "sha256": "d9efb609920662cf13c030cf1db661392bcd6f01d39420201643a83789e6b8d5",
+   "bytes": 23176
+  },
+  "audio/donkey_de_fact5.m4a": {
+   "sha256": "14595c4d523096f519a6ef8ffc9ac8ff949d9a0f7cff5a30cf36da50c6a314d7",
+   "bytes": 47238
+  },
+  "audio/miniature-shetland-pony_en_fact3.m4a": {
+   "sha256": "9915e0f30fe1502747f1af514ccfc060fa97c51d4cb042ea412e7824c9c92249",
+   "bytes": 39539
+  },
+  "audio/black-and-white-ruffed-lemur_es.m4a": {
+   "sha256": "f03fe85f452190c3b641f1d36b9e7a933c8940d16ef6414174565d355bde1c50",
+   "bytes": 220952
+  },
+  "audio/african-grey-parrot_es.m4a": {
+   "sha256": "38da40c212dd4d14a2c8af0656b2ee6884fc758257c2dafc3ae603cc012b5cdc",
+   "bytes": 235969
+  },
+  "audio/yellow-headed-day-gecko_es_fact3.m4a": {
+   "sha256": "5874141b083b32dc39b8fc6abd503336ca57f5a7f1ab8ecfbe70558ec381afb8",
+   "bytes": 30074
+  },
+  "audio/barn-owl_de.m4a": {
+   "sha256": "8f0371f9435c5f96d14fae804cc22e8bf47ad0343aa303d1220d6128cf30c891",
+   "bytes": 275569
+  },
+  "audio/ringnecked-parakeet_es.m4a": {
+   "sha256": "dc22824680da50dc89b46326b1a401e64e5059dccbf275107f8fa4836c89ebf7",
+   "bytes": 230060
+  },
+  "audio/hermanns-tortoise_en_fact2.m4a": {
+   "sha256": "f4b65274a79f502c0572a74b4e0445b132317e5a179588767bdff216375b067a",
+   "bytes": 34049
+  },
+  "audio/greater-rhea_en_fact3.m4a": {
+   "sha256": "ad504674ce50af1d68bf8d551f6a4e3b24f3aa787c62568a2b9295970fa2f97c",
+   "bytes": 34422
+  },
+  "audio/rainbow-lorikeet_es_fact5.m4a": {
+   "sha256": "84a14bd3da8555e7d68425727cbc79554525b68a860dc4e609901ab712810d84",
+   "bytes": 76100
+  },
+  "audio/sulcata-tortoise_es_fact5.m4a": {
+   "sha256": "e95ee778ef74ef1d0375601c19e5e86e1e266661abf3741c0ec041f9c3cabaff",
+   "bytes": 32368
+  },
+  "audio/miniature-zebu_es_fact5.m4a": {
+   "sha256": "e46ae1263abed0965fd0400defe6ff991cc1e02b875b3d16fd6094507b16f6f4",
+   "bytes": 33980
+  },
+  "audio/golden-pheasant_en_fact3.m4a": {
+   "sha256": "746e85d7523293f642429b837b1ad590efc8a03fcdd2fcb32b2a729185af6fe9",
+   "bytes": 37041
+  },
+  "audio/budgerigar_de_fact1.m4a": {
+   "sha256": "7ff1eb5fd977272950487b080774b367c2a6b8f0c35108c6813e3c547c55e0f7",
+   "bytes": 27423
+  },
+  "audio/golden-pheasant_en_fact1.m4a": {
+   "sha256": "5c3a736edc45a6a01ec88e9c5da25b76a287ba3be4e0fe48c92027b31276329d",
+   "bytes": 28068
+  },
+  "audio/bennetts-wallaby_en_fact2.m4a": {
+   "sha256": "0faca67d3b1f8dbac7955436696085f1cd1284b1f19cce7f3fbc909dc5b3fcf2",
+   "bytes": 24611
+  },
+  "audio/budgerigar_de_fact3.m4a": {
+   "sha256": "682bcf35397fa2b6df23b9b85b9ed2f20f3037c3d9b28120cb857546c6a315e7",
+   "bytes": 31861
+  },
+  "audio/cuviers-dwarf-caiman_es.m4a": {
+   "sha256": "8105ce664971f8427eadd489b32102e05b5ce9b9dbfb5e3cddb87e5d88e466ae",
+   "bytes": 260575
+  },
+  "audio/greater-rhea_en_fact1.m4a": {
+   "sha256": "3e89f5482e27bee036f554c67bd168bc375475bc750c5e9b9b7201d265c9e409",
+   "bytes": 32403
+  },
+  "audio/yellow-naped-amazon_de_fact4.m4a": {
+   "sha256": "74e24d333dd720654711d14721474700a25ba383c0c4438426d7f24719c74f3f",
+   "bytes": 31934
+  },
+  "audio/yellow-headed-day-gecko_es_fact1.m4a": {
+   "sha256": "0aed115b00ee251f1dca70b5ff9de26847e2dd2de49a502276e24b2ad8de664d",
+   "bytes": 33425
+  },
+  "audio/blue-and-gold-macaw_en_fact4.m4a": {
+   "sha256": "ca0c1000344315a48bacb68baa26969b6ede764f63095ae00bb744b96868fcd1",
+   "bytes": 22561
+  },
+  "audio/miniature-shetland-pony_en_fact1.m4a": {
+   "sha256": "9869298659fce2fd5f131a027b526f8cad1f8b8b30f9e0649a29b4b4710e111e",
+   "bytes": 23230
+  },
+  "audio/helmeted-guineafowl_es.m4a": {
+   "sha256": "05a2cc74c12a40e69e3cdbca9392cafe5a4dc093c012a7ddfb6123646063d854",
+   "bytes": 249903
+  },
+  "audio/black-beauty-stick-insect_de_fact4.m4a": {
+   "sha256": "636e35924738dd833abf53cffa330a49a404aeb00d80e0b788b1894f70040f03",
+   "bytes": 31866
+  },
+  "audio/giant-day-gecko_en_fact1.m4a": {
+   "sha256": "0d06b149a37dfae12ef945114b2e3133210f77473b96c610700709fb9d55b18d",
+   "bytes": 34324
+  },
+  "audio/african-grey-parrot_de_fact4.m4a": {
+   "sha256": "3a67ba4ec4c9d99a258c307e16faf1859ea4a288382c47b0cc7626efef536b5d",
+   "bytes": 20253
+  },
+  "audio/striped-skunk_en_fact4.m4a": {
+   "sha256": "c0347883febe2b96fa7b67475cf1443b867412a0567436a1d7560756134f876f",
+   "bytes": 22347
+  },
+  "audio/helmeted-guineafowl_de_fact1.m4a": {
+   "sha256": "60317c413efeec8c53efc40cce7ce8315c70f0f645410e8dc04adac066d12906",
+   "bytes": 30958
+  },
+  "audio/barrabands-parakeet_en_fact3.m4a": {
+   "sha256": "8dd7e71e63273ca48df2039ae2eae2658639744992c318872d246e9ba6a4286b",
+   "bytes": 33840
+  },
+  "audio/guinea-pig_de_fact5.m4a": {
+   "sha256": "ce35c26473502227682fd7582e08abecfc6a1918ebe4d32972bfd5c93347bd8d",
+   "bytes": 34873
+  },
+  "audio/miniature-shetland-pony_de.m4a": {
+   "sha256": "7cee18617f46c41972de07abbbff60f1d3377d77329adb0d1496f5c847a38da5",
+   "bytes": 242624
+  },
+  "audio/azaras-agouti_en_fact5.m4a": {
+   "sha256": "811d4a4c4e8af89d970641b36527709c5e120fa09bf4e16c252f24db6efde3a5",
+   "bytes": 30693
+  },
+  "audio/ouessant-sheep_es.m4a": {
+   "sha256": "5ee89ad06ef3a4ce32aa91ab8c241a9da2de260d29a55c4b7460ac2ecda92fd2",
+   "bytes": 296464
+  },
+  "audio/ring-tailed-coati_de_fact2.m4a": {
+   "sha256": "ccb2f525703a636f2de886813de0c610158c22e0b15e72aabfa3ac496d117b30",
+   "bytes": 30829
+  },
+  "audio/meerkat_es.m4a": {
+   "sha256": "69d8a82801969e4942d45532543f4eb3f03ca2fa5947827af75c53bb4da290b8",
+   "bytes": 222507
+  },
+  "audio/ring-tailed-coati_de_fact3.m4a": {
+   "sha256": "1c6c2183ec657f2cfd84893cfeedfdd5baa0f34e4e10d1a12b59b8adc942f22f",
+   "bytes": 28267
+  },
+  "audio/azaras-agouti_en_fact4.m4a": {
+   "sha256": "3153c2bccd128ba06f92e02ad7ff71835cb3311c9635be5f0df349aeb3e7fcb3",
+   "bytes": 32026
+  },
+  "audio/guinea-pig_de_fact4.m4a": {
+   "sha256": "0eb7965b78fb4519b9c618d592ae4a77a4ffec07b1e6d48524420e77e9d6e145",
+   "bytes": 31337
+  },
+  "audio/black-and-white-ruffed-lemur_en_fact1.m4a": {
+   "sha256": "7d621d46d0e1311828711b365183f4e67d45383ded35b8502cd4f14452f2d851",
+   "bytes": 41996
+  },
+  "audio/barrabands-parakeet_en_fact2.m4a": {
+   "sha256": "7a5b33d4176221bd51dc3b753dc54dab8fc7a35a557973063f65a5f9fe884fbd",
+   "bytes": 37249
+  },
+  "audio/striped-skunk_en_fact5.m4a": {
+   "sha256": "5263789138943dc5464b10d388162e37da305faee27c6ee758ac1452eedcbe08",
+   "bytes": 20868
+  },
+  "audio/african-grey-parrot_de_fact5.m4a": {
+   "sha256": "459f43a9ee01dc0f2227294ca67307993d5b70043c5ab2606856f12184146a11",
+   "bytes": 15283
+  },
+  "audio/black-beauty-stick-insect_de_fact5.m4a": {
+   "sha256": "6ede6fbc65e3c488519931116b28636101486f2f13bf72a146a7cdd5f6e65d4b",
+   "bytes": 37261
+  },
+  "audio/blue-and-gold-macaw_en_fact5.m4a": {
+   "sha256": "6ed450b386fa4216fd54e7b6c64129e2615ab2996195ffc7f18fc90ef92db8e4",
+   "bytes": 21159
+  },
+  "audio/yellow-naped-amazon_de_fact5.m4a": {
+   "sha256": "730c1f428361d5d8f2b6930edcec0bc3a17ecea4392922d2512c708d13af1c36",
+   "bytes": 38380
+  },
+  "audio/yellow-headed-day-gecko_de.m4a": {
+   "sha256": "0127e9a2a2c359e8e71efd88ac311e8c5c4a87532905cb5b2acb03628fdeefde",
+   "bytes": 240251
+  },
+  "audio/hermanns-tortoise_en_fact1.m4a": {
+   "sha256": "269a165c87a6f098b0e910e273669ad88286cad92d3caef840dc8afa849420ed",
+   "bytes": 20167
+  },
+  "audio/bennetts-wallaby_en_fact3.m4a": {
+   "sha256": "ca970bfc64e2b54ddd329db7dc7f809464277f42b9c9c72ed9828a0f35dc3645",
+   "bytes": 42864
+  },
+  "audio/budgerigar_de_fact2.m4a": {
+   "sha256": "a7a9e5977d61217550f4a22b3d6b4331afd3ae426e1504a33a84f59b83e45926",
+   "bytes": 37224
+  },
+  "audio/cuviers-dwarf-caiman_de.m4a": {
+   "sha256": "ad765534e221891f887680b5173ad5bc708ea948d46527561cf865b79a4cc7b3",
+   "bytes": 249994
+  },
+  "audio/miniature-zebu_es_fact2.m4a": {
+   "sha256": "12a0dfe893956fa2956392dd0836d6cff679c569922893f07882077f61f052b7",
+   "bytes": 54988
+  },
+  "audio/golden-pheasant_en_fact4.m4a": {
+   "sha256": "50d52d71d783cf881e35dd55f58f21ed7eac372b3dc5a2756bdc15a006e3467b",
+   "bytes": 29777
+  },
+  "audio/hermanns-tortoise_en_fact5.m4a": {
+   "sha256": "0e9913c3ee963cefdfd3b3ef9baae13ecc22793439960a096565189b8b9fe39a",
+   "bytes": 30976
+  },
+  "audio/greater-rhea_en_fact4.m4a": {
+   "sha256": "2ae502407caca74d6cf8b0e3702d4b86ac2b977056356e62b1eacab8ced71435",
+   "bytes": 42046
+  },
+  "audio/rainbow-lorikeet_es_fact2.m4a": {
+   "sha256": "19cb4877b1bb93eb1e660514a51fe7cd5c67bc1be97e9eb0b7575cf8322fc604",
+   "bytes": 31452
+  },
+  "audio/sulcata-tortoise_es_fact2.m4a": {
+   "sha256": "07a2ca5d0967e5f46c501a32736d138de84b60baea3d834f011b0808e0befb7a",
+   "bytes": 38801
+  },
+  "audio/yellow-headed-day-gecko_es_fact4.m4a": {
+   "sha256": "9c1b93cfb66c2cf22802edda713a5f925e6a7ff794e5aa789ef3bfbd79915c17",
+   "bytes": 32738
+  },
+  "audio/blue-and-gold-macaw_en_fact1.m4a": {
+   "sha256": "622759fd430ba2d975f70bce98278004e43046f58640aca84fabf598848008f9",
+   "bytes": 18779
+  },
+  "audio/yellow-naped-amazon_de_fact1.m4a": {
+   "sha256": "251af1f0a9dbc43b782f95e9dfa5e2461583a05e00cbafa92b0015a73f124cff",
+   "bytes": 32898
+  },
+  "audio/miniature-shetland-pony_en_fact4.m4a": {
+   "sha256": "15fce26a662e3c0c6f25aad18eed3a64d7914c8bbe72feb687d0231ebcbfa928",
+   "bytes": 18308
+  },
+  "audio/donkey_de_fact2.m4a": {
+   "sha256": "2e77c852d80853019c2fbfcf5ff0c5d73d9dfe0cbe9f5811e3356c60d1d43f97",
+   "bytes": 44949
+  },
+  "audio/black-beauty-stick-insect_de_fact1.m4a": {
+   "sha256": "648f5b40dd364fb71caa7132759aa0413fdadf1d6b967cda3e7ed7d143d58bcb",
+   "bytes": 25876
+  },
+  "audio/helmeted-guineafowl_de.m4a": {
+   "sha256": "b14fc59d8432196460388781fe567c580635854ef9b26bf635534593d2846373",
+   "bytes": 238447
+  },
+  "audio/yellow-naped-amazon_en.m4a": {
+   "sha256": "ce188d84eb060d268e7b5294c1ae501823da200e3d72c6e48d7f1f1c6c61ff87",
+   "bytes": 231743
+  },
+  "audio/african-grey-parrot_de_fact1.m4a": {
+   "sha256": "882b1aebbef514ec0413090b4319c88d79976110bb02f184d97b327c6620e83d",
+   "bytes": 26438
+  },
+  "audio/reticulated-python_es_fact2.m4a": {
+   "sha256": "d94250591ba8c96897836d22f4c571903f58d067bc0f411042110b3505a6b88e",
+   "bytes": 27388
+  },
+  "audio/giant-day-gecko_en_fact4.m4a": {
+   "sha256": "5e3baeaae5e8413868f56c2ecb1b24548b4253a8b9433b883f0a190fca4aa685",
+   "bytes": 31909
+  },
+  "audio/roul-roul-partridge_es_fact2.m4a": {
+   "sha256": "d56f4baeaa5bc5d3482fb50cd16eed6729e34f151abb186c736c5a7587385749",
+   "bytes": 27830
+  },
+  "audio/barn-owl_en_fact2.m4a": {
+   "sha256": "0ec70b19c5326ffbd5dd06bb6e825c9312bf00bcad9f67a0724ac82e1b1f2f71",
+   "bytes": 42652
+  },
+  "audio/patagonian-mara_de_fact3.m4a": {
+   "sha256": "1fd56315b1a0285c7d0a4192a1cc4f9bbeead68ff22659cb97ce400ba9fd172e",
+   "bytes": 35037
+  },
+  "audio/striped-skunk_en_fact1.m4a": {
+   "sha256": "6869a3d663360af4b3be82b14e167ba3d1b63918fd6588ce4639a0d6f576b923",
+   "bytes": 21635
+  },
+  "audio/helmeted-guineafowl_de_fact4.m4a": {
+   "sha256": "86670d7906274d4a7ebe1c89cf44621841328ab82e8e2a284a2202aa361b6f19",
+   "bytes": 35206
+  },
+  "audio/black-and-white-ruffed-lemur_en_fact5.m4a": {
+   "sha256": "4ead1156b85d71140b164dc7bd038152bab0d4a0461936953e7d4209b3f40363",
+   "bytes": 52440
+  },
+  "audio/miniature-shetland-pony_es.m4a": {
+   "sha256": "11b0b055c0a8bfd156fc1a523730b89e9db42d2f61a1b32200fa63582d77e610",
+   "bytes": 262302
+  },
+  "audio/ouessant-sheep_de.m4a": {
+   "sha256": "f99e554139dba2af2b8ee5d01b412ba35e87270d22823c1148935516fa4d31a5",
+   "bytes": 276797
+  },
+  "audio/meerkat_de.m4a": {
+   "sha256": "808f430781b83073dad5dcd808c1f520e36f7d5d2cf057b3dc683bf4331cc650",
+   "bytes": 240240
+  },
+  "audio/azaras-agouti_en_fact1.m4a": {
+   "sha256": "9a66704021645f181378067f1efa23aff1dab91ff9b8157ca6435df62700913d",
+   "bytes": 33778
+  },
+  "audio/black-and-white-ruffed-lemur_en_fact4.m4a": {
+   "sha256": "c15dc35d9a04da2e8c1f5722927b457f28aa83eaea2ec358690dc73630076c5f",
+   "bytes": 38443
+  },
+  "audio/guinea-pig_de_fact1.m4a": {
+   "sha256": "50f7cacd9cc2f1ee3183f79abfc6dad9bc7fb4f72dcbefe571224fcc2fed8267",
+   "bytes": 20787
+  },
+  "audio/helmeted-guineafowl_de_fact5.m4a": {
+   "sha256": "9d6a399a09e9785373fbc84691969997aacd3f0dd9667f521132c8ce60dbcce2",
+   "bytes": 38533
+  },
+  "audio/patagonian-mara_de_fact2.m4a": {
+   "sha256": "a5293473199510bbf541eaed091987fcb8e95e1b32990e9a12e25c60749a1319",
+   "bytes": 38106
+  },
+  "audio/barn-owl_en_fact3.m4a": {
+   "sha256": "7c26114fe6563852b351bcd833d8ba7889256b7560d365bf3ef9cfa5357813c2",
+   "bytes": 30813
+  },
+  "audio/roul-roul-partridge_es_fact3.m4a": {
+   "sha256": "aa3d2d8cd4a8efbe8caeba135bb39dbd6ad450038edd322efadb16265263313a",
+   "bytes": 32326
+  },
+  "audio/giant-day-gecko_en_fact5.m4a": {
+   "sha256": "3333c57fa69dac707660fd1fbdaebd8d286bb9f9a97d31074b9f1d51bbde3f7d",
+   "bytes": 26190
+  },
+  "audio/reticulated-python_es_fact3.m4a": {
+   "sha256": "efc40eab51d2bb8aa917e818acf0df62403ade76486c6afaa9cc762029b80bd0",
+   "bytes": 36057
+  },
+  "audio/donkey_de_fact3.m4a": {
+   "sha256": "8a8eeb5d07525ff5cf3aaac89e67b18ba6cd236a44e7e936a532b87c0d9917c5",
+   "bytes": 27563
+  },
+  "audio/miniature-shetland-pony_en_fact5.m4a": {
+   "sha256": "c4bc9529f8608a3c0d41b9ee0c29b57506d4dd0b16420591048a2556cb4c7108",
+   "bytes": 24048
+  },
+  "audio/yellow-headed-day-gecko_es_fact5.m4a": {
+   "sha256": "c2d87e089cfb901062b1deb2992680bbb144cb389fc0af36dad86d0ef6ac48fb",
+   "bytes": 32163
+  },
+  "audio/sulcata-tortoise_es_fact3.m4a": {
+   "sha256": "996a683784cdb7f446685874790b388bfd502d960555ce79f2a2618bcad98a86",
+   "bytes": 33686
+  },
+  "audio/yellow-headed-day-gecko_es.m4a": {
+   "sha256": "0cff900d12f54e0dcad0bfce8ad96269ddbb618c23a414fbea5b4bbb9c6fa00b",
+   "bytes": 260622
+  },
+  "audio/rainbow-lorikeet_es_fact3.m4a": {
+   "sha256": "cd3d513d5a033adc8d7b02472d250616ee262b227ca6f03e7a5e6aec2fdf28bb",
+   "bytes": 44414
+  },
+  "audio/hermanns-tortoise_en_fact4.m4a": {
+   "sha256": "49d75575a0a917fc46221c865a5ef3320c812c93e21646242df2cbd5311e10f7",
+   "bytes": 26861
+  },
+  "audio/greater-rhea_en_fact5.m4a": {
+   "sha256": "de9a8c2f9441752d5773a50601593d9f5da6fa548cf314185ca8e205c572d665",
+   "bytes": 59946
+  },
+  "audio/golden-pheasant_en_fact5.m4a": {
+   "sha256": "36e384c4a84281209770aafb915cf3521460e77f4498613e86967dec273e9776",
+   "bytes": 23607
+  },
+  "audio/miniature-zebu_es_fact3.m4a": {
+   "sha256": "301b67b623599fbb0e222a76e52f43d92c5810616b02fe138cd0ae49a576e4bb",
+   "bytes": 36999
+  },
+  "audio/miniature-zebu_es_fact1.m4a": {
+   "sha256": "372e74e47aa0dd0160176da33937ba65a9806c08edccdea47f171e30c64b7019",
+   "bytes": 37436
+  },
+  "audio/bennetts-wallaby_en_fact4.m4a": {
+   "sha256": "18dc1c3be19b9e1bbabc7d4132215b25c74cbf71182b9a250c3761d0a23fa3cb",
+   "bytes": 43710
+  },
+  "audio/budgerigar_de_fact5.m4a": {
+   "sha256": "49bd484346d30f3b2c5a15cdf07ba6741a87459ebdd018b00639eb7432a82849",
+   "bytes": 38753
+  },
+  "audio/sulcata-tortoise_es_fact1.m4a": {
+   "sha256": "6ec66fce8e0a8e20323b6d2cfc1d988b8d64b42324d052f6c9d65b423d4c9122",
+   "bytes": 42252
+  },
+  "audio/rainbow-lorikeet_es_fact1.m4a": {
+   "sha256": "f47ec149d5e56dbfbe42908e8f7f3d5a23b1cb697bfdcdbcbf2e33ed05d9ac23",
+   "bytes": 48478
+  },
+  "audio/reticulated-python_de.m4a": {
+   "sha256": "e27a485320f73b7d5b9229b09eca892d17cff853e90bb233ab1513fdce1583a8",
+   "bytes": 246426
+  },
+  "audio/blue-and-gold-macaw_en_fact2.m4a": {
+   "sha256": "cb2abf9efb7dc62a0e7a168f2944428a1a8ab84cc0573381625cf21d364f8378",
+   "bytes": 18172
+  },
+  "audio/yellow-naped-amazon_de_fact2.m4a": {
+   "sha256": "f07a6af66af562115fe6b3e752511b8a157e9c2ecbf9c41dfce2ba3f52725a4a",
+   "bytes": 35251
+  },
+  "audio/black-beauty-stick-insect_de_fact2.m4a": {
+   "sha256": "90b4e0d017d60d649ca5a926eedbe1337640b2b429995bf93e0c9908ca12488e",
+   "bytes": 24996
+  },
+  "audio/donkey_de_fact1.m4a": {
+   "sha256": "acbf76c2724c6fdfbb29cb314fafe080e506e29a9dcf5d774a6c679bb65c2d5d",
+   "bytes": 45612
+  },
+  "audio/reticulated-python_es_fact1.m4a": {
+   "sha256": "cfba7911265e28fdfbb8ebccefaf05e26223c85a173c456bbb9bfc5ac530619b",
+   "bytes": 36757
+  },
+  "audio/african-grey-parrot_de_fact2.m4a": {
+   "sha256": "a58e14166d9d1c91a9cff0bc3396bf160f23e4e16e355e2130d45d89bd8c4544",
+   "bytes": 18855
+  },
+  "audio/roul-roul-partridge_es_fact1.m4a": {
+   "sha256": "bd02d46faa62d14e43870c4ea94bd83500a6e2293b855bafc7332363c0ecf035",
+   "bytes": 29138
+  },
+  "audio/barn-owl_en_fact1.m4a": {
+   "sha256": "ff3bc508fc3c2bea978bf635506f942f24a81235b5e3e46a67d40d7d96cc32de",
+   "bytes": 35490
+  },
+  "audio/barrabands-parakeet_en_fact5.m4a": {
+   "sha256": "54bebccc1683bf12cfc279bfcedb215a856fe0d654c22adf48149ba2a87480f9",
+   "bytes": 48092
+  },
+  "audio/striped-skunk_en_fact2.m4a": {
+   "sha256": "a510b28b48017055429b63d98bb56414a62330ff277bffe1765801b87ebc0efa",
+   "bytes": 18031
+  },
+  "audio/guinea-pig_de_fact3.m4a": {
+   "sha256": "ac0deb3969d041fa7ad4d0ac650033883ca773baf1a8fd2e25ec8a400da48173",
+   "bytes": 32900
+  },
+  "audio/sulcata-tortoise_es.m4a": {
+   "sha256": "ce0dfba73e34854f8859d06ee3132df917b26175595844b1880137bbd8324eb4",
+   "bytes": 256504
+  },
+  "audio/azaras-agouti_en_fact3.m4a": {
+   "sha256": "fc6647d0e429f2c60de973bebebb77fd3af71244405bd8c49847fbce32920863",
+   "bytes": 20099
+  },
+  "audio/ring-tailed-coati_de_fact4.m4a": {
+   "sha256": "106c3552f4f389671543147e5aa119801dc9b59fcabd493771aeda42831d948d",
+   "bytes": 32017
+  },
+  "audio/ring-tailed-coati_de_fact5.m4a": {
+   "sha256": "c2a664a8e6a782259b2b073f2aee1f8ce0a39ff9a7ba871205b406e6a182d36e",
+   "bytes": 38734
+  },
+  "audio/azaras-agouti_en_fact2.m4a": {
+   "sha256": "c6eac2753d84aed695f9bbef0fc6bc3d8477cf04a054f3167a82bccc231e6c32",
+   "bytes": 26029
+  },
+  "audio/guinea-pig_de_fact2.m4a": {
+   "sha256": "defac9f6af52261a52ac1e3a9fc2f628102b5ff9289d510559d27b20ea0ef18b",
+   "bytes": 23132
+  },
+  "audio/bennetts-wallaby_es.m4a": {
+   "sha256": "0962ae55f9da714e90006a216e8884e220aab9b5b11a98d3108923956a66ca35",
+   "bytes": 260688
+  },
+  "audio/striped-skunk_en_fact3.m4a": {
+   "sha256": "f91aaef45e0496f929effc62d95ade684ca849d79f8dc32fec7f3c36bb175bf6",
+   "bytes": 15221
+  },
+  "audio/patagonian-mara_de_fact1.m4a": {
+   "sha256": "d1049607e745a75d16509ad6e0b2fe10b1dd72b06e9a193e2d72d63318a917ab",
+   "bytes": 37429
+  },
+  "audio/barrabands-parakeet_en_fact4.m4a": {
+   "sha256": "6a6107d5a37bcb6c5e9a03f9b03dd25997ecfd6519c5b549a170e41cf5274aa0",
+   "bytes": 40511
+  },
+  "audio/african-grey-parrot_de_fact3.m4a": {
+   "sha256": "f7e7ca1a17d4ad8b24b23bbbdcbc6befa13df6c9e4e5cf72ea613c1feabd1267",
+   "bytes": 16696
+  },
+  "audio/black-and-white-ruffed-lemur_de.m4a": {
+   "sha256": "df9487df2ba11232f69b8a5a223a36e555987478471ae87223d952e029292bdd",
+   "bytes": 240391
+  },
+  "audio/black-beauty-stick-insect_de_fact3.m4a": {
+   "sha256": "ac49412dd519627b4a965e47baabc7d020fc2242638ebbd7036681efca9d434c",
+   "bytes": 21559
+  },
+  "audio/yellow-naped-amazon_de_fact3.m4a": {
+   "sha256": "7510b6dc652a664e1ee1e5d49a184b84cccde2271cc5dddea2342d5a0bce50a9",
+   "bytes": 36123
+  },
+  "audio/african-grey-parrot_de.m4a": {
+   "sha256": "1104e160553bdfed6849aab71bce2f3ce765210c25f66717731c97244a9e54c4",
+   "bytes": 233300
+  },
+  "audio/barn-owl_es.m4a": {
+   "sha256": "2c7fa27836710f82c2ff9b1979ed3cfcb66ae7eeb7d1a1705b905b688d9a9a47",
+   "bytes": 301090
+  },
+  "audio/blue-and-gold-macaw_en_fact3.m4a": {
+   "sha256": "dc3ac1fb92019f98a0713a7b589a36bab0c62eb2a86a00d721974a1a4fa23bb1",
+   "bytes": 16647
+  },
+  "audio/ringnecked-parakeet_de.m4a": {
+   "sha256": "9aae361fef207b656175cb2167fd786227ae568648986cfcc4a4e3f025c981d6",
+   "bytes": 237575
+  },
+  "audio/giant-day-gecko_en.m4a": {
+   "sha256": "4bfd1f113fbcf0252ed0a8c43029ed29c4efbbbfc4f78e4d40c62bb2cd949e71",
+   "bytes": 243846
+  },
+  "audio/parma-wallaby_en.m4a": {
+   "sha256": "f461c50b4bcad53bbe05b2fc7963db939d618024b03ee3ebff56da97fc2144fa",
+   "bytes": 235519
+  },
+  "audio/bennetts-wallaby_en_fact5.m4a": {
+   "sha256": "9c704dde99276017381cca77ee920c642e2b5014b1b48efaa47fcad134062b96",
+   "bytes": 28395
+  },
+  "audio/budgerigar_de_fact4.m4a": {
+   "sha256": "fcdf89bd21f4373f11970322944ac9e4b96754a26fcc5c38bca31f8424673ab2",
+   "bytes": 48403
+  },
+  "audio/donkey_es_fact2.m4a": {
+   "sha256": "62099224a72d0dcb0f7122c21c273cbb682b3d78d715099731286363598af3de",
+   "bytes": 44958
+  },
+  "audio/black-beauty-stick-insect_es_fact1.m4a": {
+   "sha256": "ed00ca2c79b3ceb70c964441625adb59c621fce84a74d716ea9029736ffd25c0",
+   "bytes": 27668
+  },
+  "audio/alpaca_en_fact2.m4a": {
+   "sha256": "0f83b77ca05fd3a26de1a2e80fe5da177750aaaec7385041f9e856d766f5b0df",
+   "bytes": 36158
+  },
+  "audio/ouessant-sheep_en_fact4.m4a": {
+   "sha256": "ccc00edbef401c4013d7d0db4ffbc995e0f9c5c1b150d2cc84cda698d74597af",
+   "bytes": 35630
+  },
+  "audio/ringnecked-parakeet_en_fact1.m4a": {
+   "sha256": "63f85adb8754fc7732ea02f8136d8696c10e2bbcd8ff0f8fa045d5d62207af7b",
+   "bytes": 45217
+  },
+  "audio/yellow-headed-day-gecko_de_fact4.m4a": {
+   "sha256": "b1940ecdf87ba8ee01f45f266719c46330b6d0f862ec5d3fa7454e17a4e4ffd8",
+   "bytes": 30101
+  },
+  "audio/yellow-naped-amazon_es_fact1.m4a": {
+   "sha256": "7fa61bd7a7a45c96b138df1b7029b95cd76cfcd2923c2cf5ce5e712e62490a35",
+   "bytes": 32265
+  },
+  "audio/rainbow-lorikeet_de_fact2.m4a": {
+   "sha256": "d5b16bf1435fc53d1c6198e0e2832b397a6720f611e78cc30dad73955a6554f8",
+   "bytes": 32778
+  },
+  "audio/cuviers-dwarf-caiman_en_fact3.m4a": {
+   "sha256": "a22d7e24f284bf504441f292a34ff1a00563468f334093717697fa86c9717b4a",
+   "bytes": 31308
+  },
+  "audio/sulcata-tortoise_de_fact2.m4a": {
+   "sha256": "4b4b129d90589d86e7e9984c9e46f91c5e78c8e69404e35da6c1c4749575b8b6",
+   "bytes": 37093
+  },
+  "audio/miniature-zebu_de_fact2.m4a": {
+   "sha256": "3abb30ee0020c60844e7b838ad30353bbd7e6bacbdb4edabbfe0cefe90fd15c3",
+   "bytes": 48721
+  },
+  "audio/panther-chameleon_de.m4a": {
+   "sha256": "e7141952a405159e1ccc3a4caf83a37776ef54e0a0cda8288f1b3283b8e03bb3",
+   "bytes": 281301
+  },
+  "audio/roul-roul-partridge_de_fact2.m4a": {
+   "sha256": "180dc42ffb657b2fbf0962af77c4f06359203581aa8b38294b2b23db168306f8",
+   "bytes": 25112
+  },
+  "audio/patagonian-mara_es_fact3.m4a": {
+   "sha256": "eefcd9877e2178f033d406d88affcce9e542f37db04628e28c7244f0727bf96a",
+   "bytes": 33674
+  },
+  "audio/helmeted-guineafowl_es_fact4.m4a": {
+   "sha256": "2ed6d7eaec81188666bc567fa2dec3370373e918ca8fb80e46e797b168a339f2",
+   "bytes": 31890
+  },
+  "audio/african-grey-parrot_es_fact1.m4a": {
+   "sha256": "cfa7bb2397f5853e2ef21aab69225e5fd1255f4e29fdfd0c3d40a500145c308c",
+   "bytes": 22954
+  },
+  "audio/ring-tailed-coati_de.m4a": {
+   "sha256": "f4ff5dff0dbbccfb7c27a9f8f8be10eeab47f7deeec51a97bc5f9cd4c1829958",
+   "bytes": 267333
+  },
+  "audio/reticulated-python_de_fact2.m4a": {
+   "sha256": "a0248598f20e656a2c1252a2960f11445f1b170baf5c5b46e76e07b019c67dcb",
+   "bytes": 38760
+  },
+  "audio/reticulated-python_de_fact3.m4a": {
+   "sha256": "c904683ea0c83258449908bb02ece1f56094a285984d4d36fc16202ff288c03f",
+   "bytes": 38877
+  },
+  "audio/miniature-zebu_es.m4a": {
+   "sha256": "f73a0b4fe56dbf37f8a06bcd8c7ec70ac393298aa79ece23fc936a0ada5bc284",
+   "bytes": 250721
+  },
+  "audio/helmeted-guineafowl_es_fact5.m4a": {
+   "sha256": "19810184de6852195f1cdd3f572e8074dc3897c8efad3734b393d87bd7cdb3a4",
+   "bytes": 43158
+  },
+  "audio/patagonian-mara_es_fact2.m4a": {
+   "sha256": "d8357d80d84ea5ac99fdc7fc8ad029cf6c19bb01bf95057dae00e407f28deeeb",
+   "bytes": 33827
+  },
+  "audio/roul-roul-partridge_de_fact3.m4a": {
+   "sha256": "2ca7c87c2315cea1dfe23b9dcc3f88362536d9eab6f555a37053968885dbd9be",
+   "bytes": 32095
+  },
+  "audio/striped-skunk_es.m4a": {
+   "sha256": "9a74cb12a3afc9c2e4f9b6fd020bcdcac037439be26e7f655cbf0884a79b25f6",
+   "bytes": 316982
+  },
+  "audio/guinea-pig_es_fact1.m4a": {
+   "sha256": "60d078d24acd1db299a43e524775530c17c5affc7dea272df9a19770b6bdd5a3",
+   "bytes": 27424
+  },
+  "audio/miniature-zebu_de_fact3.m4a": {
+   "sha256": "a1ebcf0be7ceebddd7e063fd1aed5439636bf5dcb4fdfe15875c4603c1725c82",
+   "bytes": 44071
+  },
+  "audio/sulcata-tortoise_de_fact3.m4a": {
+   "sha256": "ebef1110ac40432836ed665ba6acfb114b29b79dea5eb3560292a291c43df9f8",
+   "bytes": 23317
+  },
+  "audio/cuviers-dwarf-caiman_en_fact2.m4a": {
+   "sha256": "363406ccfa4d0d6971618f040ef97df0281401cdf10b0c20c2572612ba1b0b79",
+   "bytes": 31681
+  },
+  "audio/rainbow-lorikeet_de_fact3.m4a": {
+   "sha256": "4152d8f7dd8c31fd020e734b143bccc3d7208a4d80be926a7743d3bf61c8780c",
+   "bytes": 41959
+  },
+  "audio/yellow-headed-day-gecko_de_fact5.m4a": {
+   "sha256": "7e7656eab04b79af29d65ba44b75239127ea57c1cfdd7fe27793fea60b68b4c4",
+   "bytes": 34458
+  },
+  "audio/patagonian-mara_en.m4a": {
+   "sha256": "01e171b138b4c39bcb163f6e4beab4436e0221d989850d84deebefb92e9f7ae4",
+   "bytes": 221402
+  },
+  "audio/ouessant-sheep_en_fact5.m4a": {
+   "sha256": "dab32e5f06f0ff0ae75e915220c7595fdcc8144cdc9fe8cdd381cccd6169ea4f",
+   "bytes": 32079
+  },
+  "audio/alpaca_en_fact3.m4a": {
+   "sha256": "a5df8d28df618d6067a77c2169f085b9ad5d26501e950f61f9b4008d64f914be",
+   "bytes": 24667
+  },
+  "audio/donkey_es_fact3.m4a": {
+   "sha256": "19d389272760eb5908c3d218c77f8e81c58930685045e19c23627b4e2583b1b2",
+   "bytes": 27262
+  },
+  "audio/mandarin-duck_en_fact1.m4a": {
+   "sha256": "296a1d9f4895bfa0a90b7154e8b89014a49cc5e705d3c6b8a3ed1a5e84010121",
+   "bytes": 45799
+  },
+  "audio/alpaca_en_fact1.m4a": {
+   "sha256": "eff471c4a3ed02d0c11ab71388a5a4e795f8b0a6496919541cc1540ca9c923c7",
+   "bytes": 52570
+  },
+  "audio/black-beauty-stick-insect_es_fact2.m4a": {
+   "sha256": "acdc2845a82019df357de29a6c0528a8adbff73496393910f78d89e9e7bb0912",
+   "bytes": 24227
+  },
+  "audio/mandarin-duck_en_fact3.m4a": {
+   "sha256": "09a4c16e939fb8fd1e9a42789901eabddd50d79c5f9bed7ff6347c6e02bffb69",
+   "bytes": 31909
+  },
+  "audio/donkey_es_fact1.m4a": {
+   "sha256": "08f3841276f54763837c7ad6486b686bce019a0fc072c8eb2ba52f81d82eea6b",
+   "bytes": 44705
+  },
+  "audio/ringnecked-parakeet_en_fact2.m4a": {
+   "sha256": "0669763e129e4b2a5d64b226c423322f706caee1b0de5e5115d826f95feecd21",
+   "bytes": 36354
+  },
+  "audio/meerkat_en_fact5.m4a": {
+   "sha256": "d16905eced28651b6b835c9c6ea3ae583095536a920cb23e6c42c71aef6b58cc",
+   "bytes": 36803
+  },
+  "audio/yellow-naped-amazon_es_fact2.m4a": {
+   "sha256": "7ce0990602b2f33e0258c5d3f71ba7b781e5419b565b1d13d947c8e637553a09",
+   "bytes": 32024
+  },
+  "audio/sulcata-tortoise_de_fact1.m4a": {
+   "sha256": "7b720140c8b717c86220f7029507c20ad6e55690e93391b671320cccf3b10fa3",
+   "bytes": 41597
+  },
+  "audio/rainbow-lorikeet_de_fact1.m4a": {
+   "sha256": "b7c531da9e6a460a0c25dbe0cabe70a6ebd2852695bfea5d26cb81c3993d6bff",
+   "bytes": 44512
+  },
+  "audio/rainbow-lorikeet_en.m4a": {
+   "sha256": "62c9e7019f182476313ed52024a012ddf69ae5ade1f3870f35571adf24409458",
+   "bytes": 262166
+  },
+  "audio/miniature-zebu_de_fact1.m4a": {
+   "sha256": "f8ceb022151ccc40002c7a1885693552e28f1cc6337c78bdb3446518ab82acb1",
+   "bytes": 41237
+  },
+  "audio/budgerigar_es_fact5.m4a": {
+   "sha256": "4b1a786f082be431c44393bf001a923ad75c04ed3fda33ae87d987b309b47eaf",
+   "bytes": 42580
+  },
+  "audio/blue-and-gold-macaw_es.m4a": {
+   "sha256": "79c79d071d8f84e4c9cf50c72512a32d25cd1c18c3162fde44d8404a9778406e",
+   "bytes": 254122
+  },
+  "audio/ring-tailed-coati_es_fact4.m4a": {
+   "sha256": "74fba596f1b173502acf4b149758d1a49a1f3c8c783ccb0c418ac3525d5f53d2",
+   "bytes": 27509
+  },
+  "audio/panther-chameleon_en_fact4.m4a": {
+   "sha256": "28ef291ddd1ec1f1582537c6e35aa29c56ae6a301006209e5be71881d9ca0721",
+   "bytes": 35553
+  },
+  "audio/guinea-pig_es_fact3.m4a": {
+   "sha256": "a2f51296bfcca55ae02330df2b71880961d52ee20f17f178d7192b618b213fc1",
+   "bytes": 36454
+  },
+  "audio/parma-wallaby_en_fact5.m4a": {
+   "sha256": "e2da7e2d79b74e92ca17233f5a253541faf2de2d5f3b58113fb95778e9614c11",
+   "bytes": 28133
+  },
+  "audio/roul-roul-partridge_de_fact1.m4a": {
+   "sha256": "d774264727470dab8f20952450b7bbc03d7c3cac39b0a0a12c3bca3ea8e0fb48",
+   "bytes": 35093
+  },
+  "audio/reticulated-python_de_fact1.m4a": {
+   "sha256": "92acf8d8698ad3e275bf3b9aba9ab6435b2b44348365599ae964edba3c05e308",
+   "bytes": 34378
+  },
+  "audio/african-grey-parrot_es_fact2.m4a": {
+   "sha256": "d388f961c87354519cc5dff1483e1159ca48b6e31ffd0b04a37de577363cd0e9",
+   "bytes": 24953
+  },
+  "audio/donkey_en.m4a": {
+   "sha256": "a657e1e77dba02bcb481a33a04f89cefad9fa06c2600ff498399c7f0bfee3a66",
+   "bytes": 274598
+  },
+  "audio/guinea-pig_en.m4a": {
+   "sha256": "1eec951abaae235527a7da907f43cf747e7df8755cb3b2005fea3b728d3453bc",
+   "bytes": 264853
+  },
+  "audio/african-grey-parrot_es_fact3.m4a": {
+   "sha256": "3cd227855aa32a171ee82295f4a363158c4f471fc654f22795bc0f3a61c67347",
+   "bytes": 22234
+  },
+  "audio/azaras-agouti_es.m4a": {
+   "sha256": "9be19a8223c7d91db9f77a43a86e2d19a546d69f7835c4d0024a54f8393a7d10",
+   "bytes": 258035
+  },
+  "audio/patagonian-mara_es_fact1.m4a": {
+   "sha256": "57ecbe6cbba3e8e4244faddcef14de636ffb3af41e6a00d11c2e0228a98c2d09",
+   "bytes": 39033
+  },
+  "audio/parma-wallaby_en_fact4.m4a": {
+   "sha256": "c6b8e568f77836132f2d4e80512556cd807c6357d84e9d05a9bc9b5e1f82823c",
+   "bytes": 45159
+  },
+  "audio/guinea-pig_es_fact2.m4a": {
+   "sha256": "150ce27825aacf657f2a3d0771ef9dbf850db9ca16b89b1bb8eb3f062d52b762",
+   "bytes": 28203
+  },
+  "audio/panther-chameleon_en_fact5.m4a": {
+   "sha256": "a5d5c816da9f8cad4bdd0dd7873b551c4c70ef74669dd073fd14bc71c4b37651",
+   "bytes": 32563
+  },
+  "audio/ring-tailed-coati_es_fact5.m4a": {
+   "sha256": "01097bed40415680509d1e26f286fbd6c259e966e392ff4967ddfd695b7a9e2e",
+   "bytes": 37939
+  },
+  "audio/budgerigar_es_fact4.m4a": {
+   "sha256": "a28e6cf3e6fa5e77eb9caeda83f331f4cda08f17200f89a791a3e56684e9bd1f",
+   "bytes": 47783
+  },
+  "audio/black-beauty-stick-insect_en.m4a": {
+   "sha256": "1e442ce348f1e7e8f8d84de872c7d923cb8ec5426d6c1289ebe03f7ba74f0d5a",
+   "bytes": 295958
+  },
+  "audio/cuviers-dwarf-caiman_en_fact1.m4a": {
+   "sha256": "736056f84e5af410e5ddd50d235fd015a2ac8afb3f94117f11d7a466229858db",
+   "bytes": 37250
+  },
+  "audio/yellow-naped-amazon_es_fact3.m4a": {
+   "sha256": "86359955a00e17cf1429f901425f40ab1155efd364e53021f2b2e9e5b5acec5e",
+   "bytes": 44066
+  },
+  "audio/meerkat_en_fact4.m4a": {
+   "sha256": "b65e35f1145a5fa35881700e482c8a481f282c569773626d6a6d225f496208bd",
+   "bytes": 19045
+  },
+  "audio/golden-pheasant_en.m4a": {
+   "sha256": "5340ef72de4bd63bc257eb676ab86d3fe26683a10002d31554b3661d9b831e9e",
+   "bytes": 254523
+  },
+  "audio/ringnecked-parakeet_en_fact3.m4a": {
+   "sha256": "b863ec8e06a96ae17108fef8b4ec6f4bab39712ba341765acc8ffd259a5bd6be",
+   "bytes": 39301
+  },
+  "audio/mandarin-duck_en_fact2.m4a": {
+   "sha256": "eee6a434f6573e6fd9914fb0f1ce51c5e721ccaa841ba86ca2ba63cb97066c7d",
+   "bytes": 29569
+  },
+  "audio/black-beauty-stick-insect_es_fact3.m4a": {
+   "sha256": "3965377277b3c7209705e621c0fe3388b9863802a2631a297ef5c80f31422c56",
+   "bytes": 21108
+  },
+  "audio/barrabands-parakeet_en.m4a": {
+   "sha256": "23b37acc8ddcb2601434f951f9eea13a85222d90d19f99c0cbc130eeaac17df6",
+   "bytes": 250586
+  },
+  "audio/alpaca_en_fact4.m4a": {
+   "sha256": "c5436d0f967fa33dd138a2468aacea2f77813a96ddfd434b17135b011dd99615",
+   "bytes": 27435
+  },
+  "audio/ouessant-sheep_en_fact2.m4a": {
+   "sha256": "6dbcb8a41d56b96e49d843efbb2254bd3327b80cc2cd779876b25aa1bd36d6ad",
+   "bytes": 38539
+  },
+  "audio/donkey_es_fact4.m4a": {
+   "sha256": "620b46a27b51bd64177e1e172d68db6eb40c0b3ac9a3e6647510a3d74cfbf19b",
+   "bytes": 35960
+  },
+  "audio/yellow-headed-day-gecko_de_fact2.m4a": {
+   "sha256": "be51a29db52278d3ce0b2e56242b2695471befe08577878f631b521911f2cae7",
+   "bytes": 36319
+  },
+  "audio/sulcata-tortoise_de_fact4.m4a": {
+   "sha256": "5accb042b26d5cbe2e2155fc6ef4d0a872950679c9cd2cdb64a59d3f7222393c",
+   "bytes": 29917
+  },
+  "audio/cuviers-dwarf-caiman_en_fact5.m4a": {
+   "sha256": "70bd44953c945e4e88fb9bb596c449013c596e0a954aa5ee1780ef90dd07a375",
+   "bytes": 37487
+  },
+  "audio/rainbow-lorikeet_de_fact4.m4a": {
+   "sha256": "3914c8c53304a39514265ab23b5a6e1708b3ca97397686197ef87bc144b25bbd",
+   "bytes": 37831
+  },
+  "audio/blue-and-gold-macaw_de.m4a": {
+   "sha256": "cc1e8ebfd8984d692ef763cc93d59e8641aa4d81f133d542eff738433cdbfda9",
+   "bytes": 277574
+  },
+  "audio/miniature-zebu_de_fact4.m4a": {
+   "sha256": "ef67840cc8d47cf032b3fb3631f9f69b0c3f7ee0ece994178f51e87b98c91918",
+   "bytes": 41620
+  },
+  "audio/panther-chameleon_en_fact1.m4a": {
+   "sha256": "ab1af4454000364dfadb27b0a03bc5405e46828e85f7149755b5e0db5579b838",
+   "bytes": 57071
+  },
+  "audio/ring-tailed-coati_es_fact1.m4a": {
+   "sha256": "58351195cf3a3e81f2e27cbf442b124402bb6e0229d10b1b73e30d5e3d9c5279",
+   "bytes": 23474
+  },
+  "audio/helmeted-guineafowl_es_fact2.m4a": {
+   "sha256": "5a1f8c0953a3068f2404ec2d910527ea6899f764ccb6a3a998c0fdece4e5a3d5",
+   "bytes": 40178
+  },
+  "audio/patagonian-mara_es_fact5.m4a": {
+   "sha256": "b94ecd05dfb30e8cbbacff6f74de0b71f3d6839ed6f05391cf173929309a480c",
+   "bytes": 43552
+  },
+  "audio/roul-roul-partridge_de_fact4.m4a": {
+   "sha256": "0ea557b51547970790c4f45b1a8861e97db7db1c1821f21979771e5b494396fa",
+   "bytes": 37926
+  },
+  "audio/reticulated-python_de_fact4.m4a": {
+   "sha256": "2d466201c4b2827a17413cfd489b568ee6eaeabb8c899acdfbc452907497b64d",
+   "bytes": 40210
+  },
+  "audio/greater-rhea_en.m4a": {
+   "sha256": "e02d303781cb78079979457472b8734c40b35ebcdcc731a5abb0a25679916143",
+   "bytes": 235488
+  },
+  "audio/reticulated-python_de_fact5.m4a": {
+   "sha256": "a9bb3ea229ec0f97ae181c3017252aa953bac3dfd8aa26f9f07171f5c7dd616a",
+   "bytes": 35127
+  },
+  "audio/roul-roul-partridge_de_fact5.m4a": {
+   "sha256": "561d69bd51b8ccee57cb3f2aa44c777f150bddc2fc5297182315e30a84bfd52c",
+   "bytes": 29870
+  },
+  "audio/azaras-agouti_de.m4a": {
+   "sha256": "4ff5f8e276dda7f9e5b8eb9f0243f79f8a09bbd8226d449550f6b4ba6122e893",
+   "bytes": 231706
+  },
+  "audio/patagonian-mara_es_fact4.m4a": {
+   "sha256": "382a96ead2142dd2ff392ce1f0b232cbb98a37b1866798704a1c93320fdc6797",
+   "bytes": 39858
+  },
+  "audio/helmeted-guineafowl_es_fact3.m4a": {
+   "sha256": "6700adc24d94aa41ab7c71e8c6cf9004f164ea207f948479f4f9347103efac56",
+   "bytes": 39837
+  },
+  "audio/parma-wallaby_en_fact1.m4a": {
+   "sha256": "21b87e1ba8bf9c56c6257aacb204bee324f7c93f0344f582c5dfc408fe6284d5",
+   "bytes": 41210
+  },
+  "audio/miniature-zebu_de_fact5.m4a": {
+   "sha256": "d907fb07ab0872b09b97d44b1d3b7f857d14f9eb2e628ba5b14b5ee40c9a3d3b",
+   "bytes": 38136
+  },
+  "audio/budgerigar_es_fact1.m4a": {
+   "sha256": "fcdef1f980813782b60b829f5bde168780ad8af1ad5daff797d0cc7904560f2f",
+   "bytes": 38532
+  },
+  "audio/rainbow-lorikeet_de_fact5.m4a": {
+   "sha256": "e2b8b868647ea0f9ad2120eac80921684a30ca697c94245216f95e86390a827d",
+   "bytes": 58491
+  },
+  "audio/cuviers-dwarf-caiman_en_fact4.m4a": {
+   "sha256": "8aead204ebd66d6282b938d18b009343147c98e9434b09bab31974beace48070",
+   "bytes": 27982
+  },
+  "audio/sulcata-tortoise_de_fact5.m4a": {
+   "sha256": "c2cf85437c2173e98613f0d2717b2decec2cfe5c3156c31b5ac3c5f34e578e57",
+   "bytes": 32479
+  },
+  "audio/meerkat_en_fact1.m4a": {
+   "sha256": "7fba32b7c9d25f173ea20466bec6909c72648daecd8f153f5a506e541b17fd3c",
+   "bytes": 40355
+  },
+  "audio/yellow-headed-day-gecko_de_fact3.m4a": {
+   "sha256": "26dc592eeb86b73e390df31245784c60669d7cd65d44a6b3bf7a6df8b6948dae",
+   "bytes": 30983
+  },
+  "audio/donkey_es_fact5.m4a": {
+   "sha256": "d56604d7ee8a386bc121b7fc05967eb3f6aaa31d1ffa5f6aa34740b8a7b22d63",
+   "bytes": 44507
+  },
+  "audio/ouessant-sheep_en_fact3.m4a": {
+   "sha256": "eb5128619fc8a580cae9b3b695e4658228d6c9d67798b7045311230deca95777",
+   "bytes": 37876
+  },
+  "audio/alpaca_en_fact5.m4a": {
+   "sha256": "f5acb86630aa172146d53953ae0c5376258dace66d1e5c085d3793bd17f32614",
+   "bytes": 39049
+  },
+  "audio/ringnecked-parakeet_en_fact4.m4a": {
+   "sha256": "3d4832a0d586c2166a2aa265016bf580a1442c9fa50e4fce2b0b32489f90b4e3",
+   "bytes": 33403
+  },
+  "audio/mandarin-duck_en_fact5.m4a": {
+   "sha256": "bfee5da755fceb0d9ea745b51906b3bb53e64a1276c242b54625d049709c17c5",
+   "bytes": 33836
+  },
+  "audio/ouessant-sheep_en_fact1.m4a": {
+   "sha256": "ae1b8339eb4b4f74536e20df14efd7d8085ec97bbc8ee222bcfe764500b5440b",
+   "bytes": 37738
+  },
+  "audio/black-beauty-stick-insect_es_fact4.m4a": {
+   "sha256": "b1b8018ecf4bb43ebc5f5bfda01980930b91330c256f93714eb4bc36215acee7",
+   "bytes": 31710
+  },
+  "audio/yellow-naped-amazon_es_fact4.m4a": {
+   "sha256": "a9486344daca3943418061a439b4437c3db5c2a1421534b64045f8045bda9d0d",
+   "bytes": 28140
+  },
+  "audio/yellow-headed-day-gecko_de_fact1.m4a": {
+   "sha256": "4a202320002788b3636618b9b178cac35a00536b9df699d8a44d691a35cced6f",
+   "bytes": 33600
+  },
+  "audio/meerkat_en_fact3.m4a": {
+   "sha256": "745ea9c4261f42c87e8740242fd71d54a6ccef19a73e8a2fb3f0064400ef5cac",
+   "bytes": 35106
+  },
+  "audio/budgerigar_es_fact3.m4a": {
+   "sha256": "3825b500aa3aefa517cd243c8df546e8028fd9c7632f7573690faf72e5927e57",
+   "bytes": 31156
+  },
+  "audio/panther-chameleon_en_fact2.m4a": {
+   "sha256": "ee308a5b073cc8f0019f592a5c32e70d104948604f3c84b950809c2690b65585",
+   "bytes": 39544
+  },
+  "audio/ring-tailed-coati_es_fact2.m4a": {
+   "sha256": "66dd922301deb66737bdb91d2a5e8268e1f76cd63227d4fed0a8de0feb79f887",
+   "bytes": 30200
+  },
+  "audio/mandarin-duck_en.m4a": {
+   "sha256": "2075819ddb4d25f8917b6c963c01bb40bff80f3b75df6b0b7f872873a0e63470",
+   "bytes": 259094
+  },
+  "audio/parma-wallaby_en_fact3.m4a": {
+   "sha256": "9ea9a31752c8e59d66a4c3502d87db9bf7c8364bd099dbeccbb4c0b44d24978a",
+   "bytes": 55475
+  },
+  "audio/guinea-pig_es_fact5.m4a": {
+   "sha256": "9b590d38060108dd33b95657ac871d7efe92b0877a7210aae48dc43d3f48f6b2",
+   "bytes": 49079
+  },
+  "audio/helmeted-guineafowl_es_fact1.m4a": {
+   "sha256": "366aab765aa1b7ebccf350f54864eababfd5843d10277725f9b91ee32d4132f0",
+   "bytes": 32951
+  },
+  "audio/panther-chameleon_es.m4a": {
+   "sha256": "89c5cbd5308b2b64f633b9b00f3e94fcb35d00ebb6f11b8b6092bb2bf061c9cf",
+   "bytes": 273256
+  },
+  "audio/ring-tailed-coati_es.m4a": {
+   "sha256": "6fa986370fafc340fa872c19217387c1365d6697265c43972ed288813a059c1d",
+   "bytes": 247420
+  },
+  "audio/african-grey-parrot_es_fact4.m4a": {
+   "sha256": "45650f5f99ee76deb24b789586d7b30f1ef10ab1f62f2b85d3ca31a12170e9a3",
+   "bytes": 21413
+  },
+  "audio/african-grey-parrot_es_fact5.m4a": {
+   "sha256": "9fa3e935fced5d3472817dca654b8d0ff7c80464408c53d3baf0e0b0936d51ba",
+   "bytes": 16496
+  },
+  "audio/miniature-zebu_de.m4a": {
+   "sha256": "33cee0bb19c60a9cd8ae62949ff4bfef8ac99a730458962040c33b68ac21cb89",
+   "bytes": 253221
+  },
+  "audio/striped-skunk_de.m4a": {
+   "sha256": "5ccc4cbaf31fe60cd35c6e3129dc959cc57bc9268a0e568261dc7528d753c038",
+   "bytes": 331251
+  },
+  "audio/hermanns-tortoise_en.m4a": {
+   "sha256": "1ccfad2b7d9ec8512f245e3b4a7d37064b1035621831f59151114df6d89926a7",
+   "bytes": 233722
+  },
+  "audio/guinea-pig_es_fact4.m4a": {
+   "sha256": "b9652682f95a6e5019c685faca37339c41d6cb5f1ebc001f35c81c0fa927e7e7",
+   "bytes": 39864
+  },
+  "audio/parma-wallaby_en_fact2.m4a": {
+   "sha256": "45aba31efee770b6d8c0287fb3c6c0e43e2c06c522cbae7754c9bae0d9a8b3ad",
+   "bytes": 33980
+  },
+  "audio/ring-tailed-coati_es_fact3.m4a": {
+   "sha256": "39f247e0e189a799fa254e45f2497fa807d9cacab071af913402749a8631e256",
+   "bytes": 20906
+  },
+  "audio/panther-chameleon_en_fact3.m4a": {
+   "sha256": "9e049eb4d1178d73acc6a5b930e31bb4220e5bb94222eea21767f3e7786b555e",
+   "bytes": 29856
+  },
+  "audio/budgerigar_es_fact2.m4a": {
+   "sha256": "7da5e50d61165cabb5887a5a4554c142449367260b0fa66fa1519170c628978b",
+   "bytes": 34955
+  },
+  "audio/budgerigar_en.m4a": {
+   "sha256": "e61450eaf5d504764187fd16dfb616c5929c4b67337a8661d6b0ce6d6f8838ab",
+   "bytes": 240726
+  },
+  "audio/meerkat_en_fact2.m4a": {
+   "sha256": "b17cc530591e20b2726dd5a09cb1e367f7e59cd2f432fb2d3054e09ce7dbd9ca",
+   "bytes": 45456
+  },
+  "audio/yellow-naped-amazon_es_fact5.m4a": {
+   "sha256": "40b5be9557c52fbb2658bb9e5dfa544edb30fc8dceebca5c4c4e935ce140a7f7",
+   "bytes": 34446
+  },
+  "audio/black-beauty-stick-insect_es_fact5.m4a": {
+   "sha256": "8ea76ee22fb74764bbc107073f5af26367f6532ef3c656d2716e0ab3e0231c04",
+   "bytes": 41034
+  },
+  "audio/mandarin-duck_en_fact4.m4a": {
+   "sha256": "902a939820ca524329eca83e19435f6f5250b48f8f40545c2db1f0f48d7af4c6",
+   "bytes": 25162
+  },
+  "audio/ringnecked-parakeet_en_fact5.m4a": {
+   "sha256": "172460275286e316f13a13d8df9c496f0f4bd78002f70c5d3d8365c3738c678c",
+   "bytes": 32283
+  },
+  "audio/budgerigar_en_fact2.m4a": {
+   "sha256": "cadfff4ee640e5f1b60f0844a486eb2b901aabf82ddf2b2e8fbb8aee6aa6b0ce",
+   "bytes": 31193
+  },
+  "audio/bennetts-wallaby_de_fact3.m4a": {
+   "sha256": "387fc3f790a952102cf9266ea5e91bd94bdb86af3439bcb49dab110f453de62f",
+   "bytes": 45610
+  },
+  "audio/barrabands-parakeet_de.m4a": {
+   "sha256": "579441152b47848219c89cd3738a94b764b709a7f6621068bee6671a38e4b5ca",
+   "bytes": 231898
+  },
+  "audio/hermanns-tortoise_de_fact1.m4a": {
+   "sha256": "8ac3ad1e3edbc8aefbcc49f092c3f7143d7e9bfd0c8c1bf15c12414ee4ed3042",
+   "bytes": 27134
+  },
+  "audio/meerkat_es_fact2.m4a": {
+   "sha256": "ffe602475dfbd9daa5b6f60275e6299b41397d41420e69ac9e29e47b528a8a97",
+   "bytes": 44390
+  },
+  "audio/blue-and-gold-macaw_de_fact5.m4a": {
+   "sha256": "db7917a632ec6c6f959fa7c02e7f63d262cef33aebca9f2e0a2bec5506323743",
+   "bytes": 20391
+  },
+  "audio/yellow-naped-amazon_en_fact5.m4a": {
+   "sha256": "7ba2583097b1ee9f8dac3b80ddc59d4b981ab2ffe5a51d781f8b8771928e6966",
+   "bytes": 29997
+  },
+  "audio/rainbow-lorikeet_es.m4a": {
+   "sha256": "ef2139c8acf37ab2936ab34e41e3f5184809d8677436e336185da0b0be8ef321",
+   "bytes": 277431
+  },
+  "audio/black-beauty-stick-insect_en_fact5.m4a": {
+   "sha256": "b7963b073d12d38d9f12b279ea77a02d5713e5c962adb37cd6f80917a50572a0",
+   "bytes": 33651
+  },
+  "audio/mandarin-duck_es_fact4.m4a": {
+   "sha256": "6c6f02b511111e9f90331935885b92d3beadc249747e9a82482cd78f694ecf40",
+   "bytes": 27107
+  },
+  "audio/ringnecked-parakeet_es_fact5.m4a": {
+   "sha256": "6f4ec2a97f8188ffd5b362ed3fa3efad119413babdaa8c7e235efffe1b7893ad",
+   "bytes": 34631
+  },
+  "audio/blue-and-gold-macaw_en.m4a": {
+   "sha256": "b043c723237834687aebcc316563cee693193a35e1537e90dee374e60611adb3",
+   "bytes": 219505
+  },
+  "audio/african-grey-parrot_en_fact5.m4a": {
+   "sha256": "628fee1d146341c16e04189f3a8e430c5ad56dc178d937d898c2ced37cfbdc49",
+   "bytes": 18257
+  },
+  "audio/barrabands-parakeet_de_fact2.m4a": {
+   "sha256": "f369f9ae9d270b8ec1ab6e9efa8d9a5215621ae9d1610de21762a6d85c72f3c5",
+   "bytes": 35231
+  },
+  "audio/striped-skunk_de_fact5.m4a": {
+   "sha256": "dfc351ac84ffb98a8acc742579549f27d598916d2667c59856fc73097041d5fd",
+   "bytes": 26381
+  },
+  "audio/guinea-pig_en_fact4.m4a": {
+   "sha256": "6f318dd4aed58c62d23a17ec73d8ca83c06bcb11ede624c3bc7f504fe14bd3cf",
+   "bytes": 30329
+  },
+  "audio/parma-wallaby_es_fact2.m4a": {
+   "sha256": "ea0b023ce95f40229218040224f71077b80d6bfea5bb67bdffb1ac385fd50dcb",
+   "bytes": 40184
+  },
+  "audio/black-and-white-ruffed-lemur_de_fact1.m4a": {
+   "sha256": "3d618539cffb492a140b527626c5d2b8d2989480f44fdc098b063d2ce3e65593",
+   "bytes": 42646
+  },
+  "audio/ring-tailed-coati_en_fact3.m4a": {
+   "sha256": "a4f1a174acbde94246b3367132146326f3c0854ccec1b3347b366061d4a2d23b",
+   "bytes": 18535
+  },
+  "audio/azaras-agouti_de_fact4.m4a": {
+   "sha256": "3d405455205e374330eb86142477b7c605fccf5fd0da7e4b18c479beaadb228f",
+   "bytes": 38359
+  },
+  "audio/panther-chameleon_es_fact3.m4a": {
+   "sha256": "5261a11be82e286026ce93f2035e7dae43c72edc828fb1b8187c5e1ec48d99cc",
+   "bytes": 32317
+  },
+  "audio/donkey_es.m4a": {
+   "sha256": "dfe3086ee5c209e877eb436f81b6051373e797dbd1da2f5b9dc92f15b355e968",
+   "bytes": 249819
+  },
+  "audio/greater-rhea_de.m4a": {
+   "sha256": "6337a253de9dadb5f95636d3a6640fc06a97acf46f1140bd780d0be79f22bdbe",
+   "bytes": 253229
+  },
+  "audio/panther-chameleon_es_fact2.m4a": {
+   "sha256": "70b8362206381d6370aebdfa591ecd2ab65a6e39e3fd87633fbb4c65deb7334e",
+   "bytes": 41381
+  },
+  "audio/guinea-pig_es.m4a": {
+   "sha256": "711ffdbe3f5ff9744e14538a1e617038eb47f55abb6760d6fb8e607b8c4603fd",
+   "bytes": 308465
+  },
+  "audio/azaras-agouti_de_fact5.m4a": {
+   "sha256": "c433abaf33ff1712270a14e7ed9df2ff4d27a9384a70bea85de113abc39ee8de",
+   "bytes": 34570
+  },
+  "audio/ring-tailed-coati_en_fact2.m4a": {
+   "sha256": "d6a891e4b73113f30be6700fc84a8faba18ba92c6ec150036623c1f0d08f3296",
+   "bytes": 19058
+  },
+  "audio/azaras-agouti_en.m4a": {
+   "sha256": "1b79fe83d053ae7bee48ea00c56ba866441e86dae9bb75cb88022a9ffd899b7f",
+   "bytes": 244661
+  },
+  "audio/parma-wallaby_es_fact3.m4a": {
+   "sha256": "1dff3ee2d640e3f69d422ca521834857aecbfa1c2ce36f61019d90153c4e0335",
+   "bytes": 68407
+  },
+  "audio/guinea-pig_en_fact5.m4a": {
+   "sha256": "5b7af87f1b19254df0532ee3e89fd136bb869da6c4611f32657780c0164f9c29",
+   "bytes": 37455
+  },
+  "audio/striped-skunk_de_fact4.m4a": {
+   "sha256": "528d0786508a507863d3ab2b8dbd31feb4c9884627fa7ba96106e6e604826aa5",
+   "bytes": 20602
+  },
+  "audio/barrabands-parakeet_de_fact3.m4a": {
+   "sha256": "ffb101a56a32bf6225f1f4fc0d2f88666796fee4659790846cbab50567625124",
+   "bytes": 35571
+  },
+  "audio/helmeted-guineafowl_en_fact1.m4a": {
+   "sha256": "7e05bf8187b4ded6b7dd6001d819c7f6ba70e23a55bb4b0f5d2b07d5bec5e979",
+   "bytes": 28247
+  },
+  "audio/giant-day-gecko_de_fact1.m4a": {
+   "sha256": "95ab5e3d6a0ab7189f66951716bd4fc4c8245cba8bbf4b8c53b955258630607e",
+   "bytes": 36969
+  },
+  "audio/african-grey-parrot_en_fact4.m4a": {
+   "sha256": "9e3c44f7e72f05f6fdbcc43c7d67799ce6ce80eed6170adb8409eb5ad1ee3a7b",
+   "bytes": 20919
+  },
+  "audio/ringnecked-parakeet_es_fact4.m4a": {
+   "sha256": "c2d7cfbab4df583ef0a7f163b75dad4de86a4ebb821cd6bec0db8f26c9b28bc6",
+   "bytes": 43334
+  },
+  "audio/miniature-shetland-pony_de_fact1.m4a": {
+   "sha256": "b585efd7c7187272f7ce281d678793d56c2d4bb3c1c5989a647ebbfda20d3862",
+   "bytes": 21759
+  },
+  "audio/mandarin-duck_es_fact5.m4a": {
+   "sha256": "53abd4ffbcf3e3001856c02d67d4774bac2d96d44fd39f52fa5364c9cbdfdc7d",
+   "bytes": 28581
+  },
+  "audio/black-beauty-stick-insect_en_fact4.m4a": {
+   "sha256": "d11ddfc1595d82e3826d83f8f13790018f952b7564869c980cc77ad4aba22991",
+   "bytes": 32922
+  },
+  "audio/ouessant-sheep_es_fact1.m4a": {
+   "sha256": "8a2a21811e75da8a561d34db4cd61a84635e3b5ef0f0e8649ff711f2caeb4318",
+   "bytes": 37563
+  },
+  "audio/black-beauty-stick-insect_es.m4a": {
+   "sha256": "23b1b965e554363007fd16e2d9021771b2f770c133947fcdccdc699aa6da6f39",
+   "bytes": 272429
+  },
+  "audio/yellow-naped-amazon_en_fact4.m4a": {
+   "sha256": "d4180258f2eabb8417e547aa0b51796562c6eb4d50e107c109801f173b3e89c3",
+   "bytes": 30966
+  },
+  "audio/meerkat_es_fact3.m4a": {
+   "sha256": "a286174f70627a352f983f13c39ca75c7aa2c477ce28337f0bb28be581a8cec3",
+   "bytes": 37084
+  },
+  "audio/blue-and-gold-macaw_de_fact4.m4a": {
+   "sha256": "9c5dd810d5a983a9cfd8b249f0a05f2235c5aa2a0cc89825f8c501282d900712",
+   "bytes": 25784
+  },
+  "audio/golden-pheasant_es.m4a": {
+   "sha256": "53ffbc086dafc844dd800d181540a73dd58e1afde54befdebb3ad75d218c4883",
+   "bytes": 254898
+  },
+  "audio/greater-rhea_de_fact1.m4a": {
+   "sha256": "eacd680e28dffa3673cfd521756371a4585cd90ab6f3dcc48ec0882b28859b8a",
+   "bytes": 34562
+  },
+  "audio/golden-pheasant_de_fact1.m4a": {
+   "sha256": "c1532936e7feaa2ff2c80631fb28c5dcb0552b2e95327dbe4b8ab4d9727dd074",
+   "bytes": 34375
+  },
+  "audio/budgerigar_en_fact3.m4a": {
+   "sha256": "433fc47d938b8150e831c2dfdfb93197fd099c78c2f4b0b7e6b16c9480730e0c",
+   "bytes": 28118
+  },
+  "audio/bennetts-wallaby_de_fact2.m4a": {
+   "sha256": "1fa713a05c3a171047f62816350d2c5f773dd09bbaac0456f60de525d6609c46",
+   "bytes": 25661
+  },
+  "audio/golden-pheasant_de_fact3.m4a": {
+   "sha256": "9b583bef7bfb3ceec1a2abfede977a8b6b4bf1839cea39f19ada0476fc154e4a",
+   "bytes": 47253
+  },
+  "audio/budgerigar_en_fact1.m4a": {
+   "sha256": "371fb331630d42f3484253784c43234ca35ea7797383adfcc5c23180ee55dd4b",
+   "bytes": 25294
+  },
+  "audio/greater-rhea_de_fact3.m4a": {
+   "sha256": "6791630b82da58848058524ee1a6a98605189df2d9aaba3b26453d55eb2a8605",
+   "bytes": 37955
+  },
+  "audio/hermanns-tortoise_de_fact2.m4a": {
+   "sha256": "72f50c6143d072b80fef9f94cf83a90fa62fb7162873f6ec4c6a1eedd29b91d4",
+   "bytes": 37660
+  },
+  "audio/cuviers-dwarf-caiman_es_fact4.m4a": {
+   "sha256": "4d692528ad38b288101cbf0e97dfa8aa1d85e2903cfbf12f3727d0f72f8bf9b0",
+   "bytes": 35006
+  },
+  "audio/meerkat_es_fact1.m4a": {
+   "sha256": "468625ead533c6c4403b76db7b1da14ed38ceba5adcd9eb29d7c497cc31a2148",
+   "bytes": 42770
+  },
+  "audio/miniature-shetland-pony_de_fact3.m4a": {
+   "sha256": "28c46d5115675a2e6a15adb5f5716b87374d08dcc8c98f8550d14b6d03058fe6",
+   "bytes": 39445
+  },
+  "audio/donkey_en_fact5.m4a": {
+   "sha256": "e56c245ebaaaca73c82395c302ef3c3b3eccba80c5ae6985f25343a052784d46",
+   "bytes": 53423
+  },
+  "audio/alpaca_es_fact5.m4a": {
+   "sha256": "49423733fdc57e86a949db5b6b339de2649efc43cf3f4997b2cf9684abb277fd",
+   "bytes": 43275
+  },
+  "audio/ouessant-sheep_es_fact3.m4a": {
+   "sha256": "5f6ca8080ceabd35d745640a62265af4297da36400f11e98c219495f5c146035",
+   "bytes": 45558
+  },
+  "audio/giant-day-gecko_de_fact3.m4a": {
+   "sha256": "85dd90d61f24e1a7cd2f4dee6aa9ac7752aadbc650de03ec50a8344d4228bc57",
+   "bytes": 27756
+  },
+  "audio/mandarin-duck_de.m4a": {
+   "sha256": "c66184af4a16c4e560bb0c96c45dd3700c19311150fb511c48a3884cd04aa8c8",
+   "bytes": 247986
+  },
+  "audio/barn-owl_de_fact5.m4a": {
+   "sha256": "5b059aae44504debeca00225dee02a7bc9e8d4490c9dd2315690e5252b4f27de",
+   "bytes": 31512
+  },
+  "audio/patagonian-mara_en_fact4.m4a": {
+   "sha256": "e37bd603ef2730a79958eaf6a648bff8694d843c3216edf8ec990b439a99abc2",
+   "bytes": 32914
+  },
+  "audio/helmeted-guineafowl_en_fact3.m4a": {
+   "sha256": "571be35ccbe8348704290b10e2d5cd9052194c6ffc8e8c25f4828db204f5cec6",
+   "bytes": 32612
+  },
+  "audio/barrabands-parakeet_de_fact1.m4a": {
+   "sha256": "f2e9f05a36a0d0c0e8911f130a8043a254bad3f0b400d91be5f458b72bdd66f9",
+   "bytes": 55292
+  },
+  "audio/parma-wallaby_es_fact1.m4a": {
+   "sha256": "6b68ae086a3c0b7997b5968e0aa8fef4aa780a035165e02f039f8dfcd3a2ee17",
+   "bytes": 38398
+  },
+  "audio/black-and-white-ruffed-lemur_de_fact2.m4a": {
+   "sha256": "9b359cd4c6e659cb672354cbf3208c761e805b5547a70a39ed1e042a166cfce7",
+   "bytes": 28423
+  },
+  "audio/panther-chameleon_es_fact1.m4a": {
+   "sha256": "e8001ba8692a153b0ad7cb0f2f2c6e8320f6e742aa1a05d347fde437d489311e",
+   "bytes": 58418
+  },
+  "audio/miniature-zebu_en.m4a": {
+   "sha256": "280051fce43bc39f227b0969dc3d208cb2cab6c337c6975bcaea8c5047ffcb7f",
+   "bytes": 243840
+  },
+  "audio/ring-tailed-coati_en_fact1.m4a": {
+   "sha256": "efebccaec9f8026cb29f2c8d398e0aa879f964a2efb9bfd6aac4978789141698",
+   "bytes": 19940
+  },
+  "audio/black-and-white-ruffed-lemur_de_fact3.m4a": {
+   "sha256": "e9056d8829d3cb0c151fe588cbaf4c09a8691bb7a7ad38bb5f1da6ee51c23d8d",
+   "bytes": 35824
+  },
+  "audio/striped-skunk_en.m4a": {
+   "sha256": "51ee9a1f493446dc803f26595cb55b5605854bd5d5816289800a58725df36444",
+   "bytes": 262852
+  },
+  "audio/hermanns-tortoise_de.m4a": {
+   "sha256": "8e6d46c955eb4b11c3140473c4e447a0e354a3e2338e762031f9253187362619",
+   "bytes": 249320
+  },
+  "audio/helmeted-guineafowl_en_fact2.m4a": {
+   "sha256": "29834aa6eea5215edddaea1607e895a5f4a7ba6ef502c43f39b002faa5a80b5d",
+   "bytes": 47120
+  },
+  "audio/patagonian-mara_en_fact5.m4a": {
+   "sha256": "aca4c60dd7e0c5318225b7b637cdf17f17e48b00a5aacfee6ded44819054b96b",
+   "bytes": 38535
+  },
+  "audio/barn-owl_de_fact4.m4a": {
+   "sha256": "cfc7371da310367b6626b9f34d1b1a766f8dbf228842286a34bfb41469346d09",
+   "bytes": 38395
+  },
+  "audio/giant-day-gecko_de_fact2.m4a": {
+   "sha256": "90ed11e54f76d1624266f8373871786eac9db5072a0307b10a7ad809bd5cdb57",
+   "bytes": 26752
+  },
+  "audio/ouessant-sheep_es_fact2.m4a": {
+   "sha256": "7501bcb472db703cd1ace4e76480d950f0cf52895aa6a296e995873a550c8528",
+   "bytes": 47272
+  },
+  "audio/alpaca_es_fact4.m4a": {
+   "sha256": "2fb9426c26bda8449c2bdabff53f9a1abe152687d17d8e04db0ef1e6258aeb92",
+   "bytes": 29399
+  },
+  "audio/donkey_en_fact4.m4a": {
+   "sha256": "7fb4910deed092f0bbfa76f68b153975f2c3ee0a2c80afed7c89c051d81e4323",
+   "bytes": 34900
+  },
+  "audio/miniature-shetland-pony_de_fact2.m4a": {
+   "sha256": "27638fa6712a12bdb277799df5532b06bf6ac778801651de8db6a2c05269b78c",
+   "bytes": 39306
+  },
+  "audio/budgerigar_de.m4a": {
+   "sha256": "3b92ad15460ec170126675138ce4ad43076530a077dcc4ed1a8921b94e4f9818",
+   "bytes": 262492
+  },
+  "audio/cuviers-dwarf-caiman_es_fact5.m4a": {
+   "sha256": "854fca86e508754c66e7e58afed5cbd51625e8792d9074e8102eeb52fc000f76",
+   "bytes": 46366
+  },
+  "audio/greater-rhea_de_fact2.m4a": {
+   "sha256": "0213a39b10414db18d565562aa2d2134b4af7445b95b77e4e26a32a7c3129006",
+   "bytes": 38306
+  },
+  "audio/hermanns-tortoise_de_fact3.m4a": {
+   "sha256": "21b08bf1dc2a64140900b09cb2a41b78c1c394099972ea8f9f9003be96981790",
+   "bytes": 28330
+  },
+  "audio/bennetts-wallaby_de_fact1.m4a": {
+   "sha256": "bc9035947926add17f33de87a2b7bc2234d5778b3307304cc67d12ee4f1ce79d",
+   "bytes": 41575
+  },
+  "audio/patagonian-mara_es.m4a": {
+   "sha256": "89673b74a32d07947b82ad876dda65597482adb409fcc8754beec40d2f2c9fb8",
+   "bytes": 230377
+  },
+  "audio/golden-pheasant_de_fact2.m4a": {
+   "sha256": "a8b8f905b0b8888e0f1113ea5362f54f0fb58395b7f0bb95ee63b5f5a3c80743",
+   "bytes": 27073
+  },
+  "audio/budgerigar_en_fact4.m4a": {
+   "sha256": "b613069a6e35738b0d66b3a61479672ced8fa0f5a2c597adabce485b0b94a7fc",
+   "bytes": 43713
+  },
+  "audio/bennetts-wallaby_de_fact5.m4a": {
+   "sha256": "a6cea4902cf37cecd38bdd517cb60f85a06eaecc2369a683164a2b8126b994b8",
+   "bytes": 32537
+  },
+  "audio/cuviers-dwarf-caiman_es_fact1.m4a": {
+   "sha256": "490e45da8d6f1b91bfea129098d93245403e4074297fe5bc1cdd3f4fbe0a83c5",
+   "bytes": 38527
+  },
+  "audio/yellow-naped-amazon_en_fact3.m4a": {
+   "sha256": "ce9d003ff83898669ce0b881590f23f67c2b569633ebe5d0c078bcbf8f9f82be",
+   "bytes": 35110
+  },
+  "audio/meerkat_es_fact4.m4a": {
+   "sha256": "821a93ab8d30694de5d8377e92f177057584817dcfc7884dd08dbb659882a05b",
+   "bytes": 19271
+  },
+  "audio/blue-and-gold-macaw_de_fact3.m4a": {
+   "sha256": "ae0646d9f0c4f4f57c5008bba27a2a5fc4d38ad2fb6214217db74cf7caa3de6a",
+   "bytes": 18023
+  },
+  "audio/ringnecked-parakeet_es_fact3.m4a": {
+   "sha256": "e154522d9dec1921df0a0a1145ef44dd61cbc9075488cc4573c46842af71b8df",
+   "bytes": 41383
+  },
+  "audio/mandarin-duck_es_fact2.m4a": {
+   "sha256": "26f32b300e8165527d4caed5d4592015e17a41cb331b23c0250c358d14bcb5c3",
+   "bytes": 34801
+  },
+  "audio/black-beauty-stick-insect_en_fact3.m4a": {
+   "sha256": "ab8892b6281851779bb7e6fd85d9b8391c29f11c64c39a1a81a0fdb9b23227ac",
+   "bytes": 20023
+  },
+  "audio/african-grey-parrot_en_fact3.m4a": {
+   "sha256": "29261a8b1cf220414895a03a3301ad131a302bef165ce102192f3a9a4ba178a5",
+   "bytes": 21058
+  },
+  "audio/patagonian-mara_en_fact1.m4a": {
+   "sha256": "6d59bacbbe02752f7b3b45d6582c977347da81bbbadcb1037a42ae30206a8561",
+   "bytes": 35377
+  },
+  "audio/mandarin-duck_es.m4a": {
+   "sha256": "8d38fbc9bbf4d961cea1271265e3da3d19cb0626b56747b432cc9d678931a5b7",
+   "bytes": 254908
+  },
+  "audio/striped-skunk_de_fact3.m4a": {
+   "sha256": "33502177253583374a41a9c683f85e54bd22d29070c3faab662d3b9b8fe12894",
+   "bytes": 15952
+  },
+  "audio/barrabands-parakeet_de_fact4.m4a": {
+   "sha256": "af5b4862163ea484cc752daeb24219d7e7ed51727d7eb0b325f6d56f34e19121",
+   "bytes": 45282
+  },
+  "audio/parma-wallaby_es_fact4.m4a": {
+   "sha256": "529236eda461e0e2d771f7f0b3270c779a654727669f9884ee7f4233954f501d",
+   "bytes": 50215
+  },
+  "audio/panther-chameleon_en.m4a": {
+   "sha256": "eeabf1686654dce463ea223f5a81a2e27c210c02fab7267e92ed27540c0f2b12",
+   "bytes": 254316
+  },
+  "audio/guinea-pig_en_fact2.m4a": {
+   "sha256": "3667d7f8e1b4362843f983b5cc3f474968b74456c1fba7ced7fe35b14358092a",
+   "bytes": 23408
+  },
+  "audio/ring-tailed-coati_en.m4a": {
+   "sha256": "aef856c765f2a3ba195db5c178766fec70e0a72dd606f404e281ffbe491b8978",
+   "bytes": 222307
+  },
+  "audio/panther-chameleon_es_fact5.m4a": {
+   "sha256": "31fa2e8e1b0056d432bcb58cd5b18099dad8fcba9211d0d4f5eab3979c62f8c4",
+   "bytes": 34099
+  },
+  "audio/ring-tailed-coati_en_fact5.m4a": {
+   "sha256": "4368425aec866b5d4353a6e561c20bb484aea96272c27dfababd4e2c6169c49f",
+   "bytes": 35159
+  },
+  "audio/azaras-agouti_de_fact2.m4a": {
+   "sha256": "c595f79712937d6d6c9f7aaa2bb36c9776b20cfa80b42cc56749a02b1e79550a",
+   "bytes": 33781
+  },
+  "audio/azaras-agouti_de_fact3.m4a": {
+   "sha256": "6236898424ba80f8d724e4e08ef878de9931daa123ae1b7c0751a50b9e7c9111",
+   "bytes": 21639
+  },
+  "audio/ring-tailed-coati_en_fact4.m4a": {
+   "sha256": "53e2060f5af4f6e72ee51789615ec30c8994cd36e81ab3e06d6844697a2ccb22",
+   "bytes": 27110
+  },
+  "audio/panther-chameleon_es_fact4.m4a": {
+   "sha256": "1a43fbb1b6dd34aa7b02d6b047f637b604a4286d444f02b94f1a9e29417c5127",
+   "bytes": 38914
+  },
+  "audio/guinea-pig_en_fact3.m4a": {
+   "sha256": "017d2547c5ed48470f19df8dbced683a2ab653797a502fe8c7d083ce29e07586",
+   "bytes": 35757
+  },
+  "audio/parma-wallaby_es_fact5.m4a": {
+   "sha256": "14c3001f533cd55b6cecdd14cc2eb2f3b515e09378bbbf846ad8f21f70a442e4",
+   "bytes": 33752
+  },
+  "audio/barn-owl_de_fact1.m4a": {
+   "sha256": "7af535f753a414d50f2a0c99915f70f04ab455ea5ea0e6f4bb54014d9009f5bd",
+   "bytes": 36811
+  },
+  "audio/hermanns-tortoise_es.m4a": {
+   "sha256": "4b6169de8f3ba77ae7293cec8b8336e4ffb2d914a8dd863673e405a104e306fd",
+   "bytes": 253160
+  },
+  "audio/barrabands-parakeet_de_fact5.m4a": {
+   "sha256": "8fe182535b0f01923e117101979c9e55c5ab16e07bd176fa9a6684f3dc4e7152",
+   "bytes": 52246
+  },
+  "audio/striped-skunk_de_fact2.m4a": {
+   "sha256": "b307c03e4feaa2e8a15cf23c3629bd495e8dd1bd2a386ef2f821f862480f2227",
+   "bytes": 21818
+  },
+  "audio/african-grey-parrot_en_fact2.m4a": {
+   "sha256": "078ca3eff76b30437ac08aed2c82cb3beae08d7bf594c1da90322684bd80aba7",
+   "bytes": 21551
+  },
+  "audio/black-beauty-stick-insect_en_fact2.m4a": {
+   "sha256": "4e6f0cfe103336969c3a0a532a76495aa14ab7a296ca32d1314e17236a3cf556",
+   "bytes": 19401
+  },
+  "audio/alpaca_es_fact1.m4a": {
+   "sha256": "8f04859a7f5f1dbf6e47b11df0b44184d62a02d5badd583dafc3443f7e14e4a8",
+   "bytes": 59898
+  },
+  "audio/donkey_en_fact1.m4a": {
+   "sha256": "5d7393cd919652229dcf9655c0a34d15fd31d5dd61d7c71073ad44815278aba3",
+   "bytes": 47672
+  },
+  "audio/mandarin-duck_es_fact3.m4a": {
+   "sha256": "a249ba03478b3c507298d4e2eb12bfe7977bb5ba6a05bfe86198e49174a408ac",
+   "bytes": 30933
+  },
+  "audio/ringnecked-parakeet_es_fact2.m4a": {
+   "sha256": "5ede246c06a766f7cf68f29d48cd8da27ee0febf47ad2955e357dd22abfac60f",
+   "bytes": 35548
+  },
+  "audio/meerkat_es_fact5.m4a": {
+   "sha256": "acb4d4aa005e2680dbd45d7f4d7aef1012fe38615b6cd28550e7014750b90dc4",
+   "bytes": 37419
+  },
+  "audio/budgerigar_es.m4a": {
+   "sha256": "bd6773df65fb224222492a967a871b79d9a511847fb37cf494d70c46e36d0889",
+   "bytes": 269663
+  },
+  "audio/blue-and-gold-macaw_de_fact2.m4a": {
+   "sha256": "ce3b20df61772a6752df438aff24e9cf0835df633a1b3997e540b66836ec2daf",
+   "bytes": 16362
+  },
+  "audio/yellow-naped-amazon_en_fact2.m4a": {
+   "sha256": "5c1d6f5161c0b1c21856aaeebc146938896ff8ce5ff96eca69e3e4a295cec879",
+   "bytes": 29011
+  },
+  "audio/patagonian-mara_de.m4a": {
+   "sha256": "9e56c6016346f13c1374b8cb45368fc5871566cf310b26b7d1cfeac7ef71294f",
+   "bytes": 236905
+  },
+  "audio/budgerigar_en_fact5.m4a": {
+   "sha256": "fb2873fcf8e9b89ad742b20bd6d2b6875537a48fa0d377f64d40dee691d0f091",
+   "bytes": 31224
+  },
+  "audio/bennetts-wallaby_de_fact4.m4a": {
+   "sha256": "73b4f2fd6cf193003d9efa77a1269e2832ed8a3bc0ecf6a63532715bc621b245",
+   "bytes": 52778
+  },
+  "audio/golden-pheasant_de_fact5.m4a": {
+   "sha256": "43b0ee65a4047c1dbf514c8477ed767033cbb7d96266c6b70e42b1bffd2e128f",
+   "bytes": 31367
+  },
+  "audio/barrabands-parakeet_es.m4a": {
+   "sha256": "a9657a6b270699127af8dbfbeed26415aa7afcc20172737bb65b7335f33b361e",
+   "bytes": 239096
+  },
+  "audio/cuviers-dwarf-caiman_es_fact2.m4a": {
+   "sha256": "3a0186ad3d1d99cd144856e6cdb53e4871c957b600a2f8641b38e4d20b1cc17b",
+   "bytes": 40941
+  },
+  "audio/greater-rhea_de_fact5.m4a": {
+   "sha256": "3b18e8ca37e7c4afc05eb459414cada882b6e085b01eb42d53ccc77b5eaf2c2e",
+   "bytes": 68385
+  },
+  "audio/hermanns-tortoise_de_fact4.m4a": {
+   "sha256": "d71d09e5181d98f2f704c2f657dad10cf79fb353f7ac5ffe1fcc5e19291058b7",
+   "bytes": 30584
+  },
+  "audio/rainbow-lorikeet_de.m4a": {
+   "sha256": "13c11f21e757f50a2e40a08d2db9f934f31107ff9f5522090f31da8d540b7eff",
+   "bytes": 247145
+  },
+  "audio/alpaca_es_fact3.m4a": {
+   "sha256": "1c1533e2436b8b526084c177edeedebdc74483380cc2417cfa3b3c4c02c754f4",
+   "bytes": 27993
+  },
+  "audio/ouessant-sheep_es_fact5.m4a": {
+   "sha256": "1962f0dc667e7c5a78c2efec6d074284ad38ffc922d02a0025064a850cae8dd1",
+   "bytes": 46770
+  },
+  "audio/mandarin-duck_es_fact1.m4a": {
+   "sha256": "278a5c33805a37fa39fbf95abf414825e88a7dcb1dd7e70a938aa9ecd067b028",
+   "bytes": 39519
+  },
+  "audio/miniature-shetland-pony_de_fact5.m4a": {
+   "sha256": "c557dbed5bc38615891b05cb3fb9ec8dd3aa4ba6b7ed13c096ca4b79a487516d",
+   "bytes": 24720
+  },
+  "audio/donkey_en_fact3.m4a": {
+   "sha256": "bdf8ee3dd6933ce7f6e5706be86c358355c82f514e65b844b350742a254589fa",
+   "bytes": 31619
+  },
+  "audio/giant-day-gecko_de_fact5.m4a": {
+   "sha256": "ea3f23236cc5388aa1117613a88e065d5405e24321dad97cceeca5416df4b9af",
+   "bytes": 30386
+  },
+  "audio/helmeted-guineafowl_en_fact5.m4a": {
+   "sha256": "19ec33389433905a58546236b27be7b2a8530ec92f44dfb4c3a07c76f3b79c7d",
+   "bytes": 40886
+  },
+  "audio/patagonian-mara_en_fact2.m4a": {
+   "sha256": "41b549578f7cedb46d390955015ce1ceb68a4938ced1e444cf59e8b85a96b6cd",
+   "bytes": 33432
+  },
+  "audio/barn-owl_de_fact3.m4a": {
+   "sha256": "f2804836a1b6acb7f13f4e2f5ec1c4b5345358eb150cf0bfc01eaaf774955920",
+   "bytes": 33573
+  },
+  "audio/black-and-white-ruffed-lemur_de_fact4.m4a": {
+   "sha256": "0c9c3054938ac932d1cfdfbe95be4c7c207999a12f5ba64ed8013d6851dac426",
+   "bytes": 41290
+  },
+  "audio/guinea-pig_en_fact1.m4a": {
+   "sha256": "c772e09af2ed98be71d4a0dfe20c7ed8482eee3067bdfbe86687e308b4957c8c",
+   "bytes": 23720
+  },
+  "audio/azaras-agouti_de_fact1.m4a": {
+   "sha256": "69f41129d529de19ac12f6425cb74babbcab3b5f5edd4d66a828cb358b65f827",
+   "bytes": 34195
+  },
+  "audio/greater-rhea_es.m4a": {
+   "sha256": "f2411a3990b50fafc9bdf95e2e83eb697040c67d5c8796fc4ed4616047618191",
+   "bytes": 263520
+  },
+  "audio/donkey_de.m4a": {
+   "sha256": "ee9a6aef24d388110be45f3598c2d2b6bd3e62c412c86b22dd461bbb21e12e1f",
+   "bytes": 273004
+  },
+  "audio/guinea-pig_de.m4a": {
+   "sha256": "95c74ed3a8657f38508642ec2329a43e03068c67622b4ddb9fe74adf6517a27d",
+   "bytes": 261429
+  },
+  "audio/black-and-white-ruffed-lemur_de_fact5.m4a": {
+   "sha256": "78027d31f4e2da13ec1dbccf22ac2bad59113d950f37f87c714734f4f1564d20",
+   "bytes": 54653
+  },
+  "audio/barn-owl_de_fact2.m4a": {
+   "sha256": "955da88360d0f02cad7bebdcb3165ee7033e0db913033bc2fa5aefdcf29d5112",
+   "bytes": 42065
+  },
+  "audio/striped-skunk_de_fact1.m4a": {
+   "sha256": "94a0c9c123fa518e40d80815a928f5da63cbc66a6ac6953cce56345cb9bdbf3d",
+   "bytes": 25045
+  },
+  "audio/patagonian-mara_en_fact3.m4a": {
+   "sha256": "49e7cf4e1479c52a13ded14b0ea4636781b70e2fec38fdc415e7531ddfff1b78",
+   "bytes": 34194
+  },
+  "audio/helmeted-guineafowl_en_fact4.m4a": {
+   "sha256": "545707ab9ea9bc56c5bbbdf4b357420e245a740cff496f9ff4a8eeb00e07ca6f",
+   "bytes": 27113
+  },
+  "audio/african-grey-parrot_en_fact1.m4a": {
+   "sha256": "9a992ee1a7380c7032ff1edb37b04e1210f83e100dd42048fc031f3a5bf459ae",
+   "bytes": 17154
+  },
+  "audio/giant-day-gecko_de_fact4.m4a": {
+   "sha256": "b34c46efdcd2500063442806334081278f3c6afc42cbcf088f01c88db5276afc",
+   "bytes": 28877
+  },
+  "audio/donkey_en_fact2.m4a": {
+   "sha256": "d2477028afbd6b66b88ecfbc62010ccb76f81307455083a2556164029da10170",
+   "bytes": 48532
+  },
+  "audio/miniature-shetland-pony_de_fact4.m4a": {
+   "sha256": "74dd723a006399c1a073c708e166e1c14216e2e99bf72e99d1c9a71fcabbdacb",
+   "bytes": 21122
+  },
+  "audio/ouessant-sheep_es_fact4.m4a": {
+   "sha256": "688705f2bc627b38af8d0c683088930759eba627cd081b7ad164b97f4fac468a",
+   "bytes": 40490
+  },
+  "audio/alpaca_es_fact2.m4a": {
+   "sha256": "b5c2e6bd8a1f41cfa30f72d8c9c00c893330b1277d1af6c0bda06e29cb055077",
+   "bytes": 32724
+  },
+  "audio/black-beauty-stick-insect_en_fact1.m4a": {
+   "sha256": "9f6b1c7f70328e8796bedb47a894878acb24153498a578f4cd3d0f425c3f342d",
+   "bytes": 25400
+  },
+  "audio/black-beauty-stick-insect_de.m4a": {
+   "sha256": "f17e518bd8d403e62d424c8c984111ff368948de7e1d974aa047601bd599c0b3",
+   "bytes": 264884
+  },
+  "audio/ringnecked-parakeet_es_fact1.m4a": {
+   "sha256": "c878691924202ae26819d7431d388c9f43d3d4d284c191ee04180ee25a191bb0",
+   "bytes": 46269
+  },
+  "audio/blue-and-gold-macaw_de_fact1.m4a": {
+   "sha256": "5d261cb7a3aeada9b6c9b6f2f4b9571319393bdca68ff739c98f48987ba09d7e",
+   "bytes": 23104
+  },
+  "audio/yellow-naped-amazon_en_fact1.m4a": {
+   "sha256": "7637f504fc908c34c968b9bf306fa7930beb243a1e72a1ae33e93617659b8e4e",
+   "bytes": 26422
+  },
+  "audio/greater-rhea_de_fact4.m4a": {
+   "sha256": "61e5742823f9fe040ef4839836bd51e87c6fb756c4fbf7f7b6f2abb07f55e9e6",
+   "bytes": 45796
+  },
+  "audio/hermanns-tortoise_de_fact5.m4a": {
+   "sha256": "7c0e205d8de532e3f43d33afa17af58e1423f4997b1577508272039962364f9b",
+   "bytes": 32672
+  },
+  "audio/golden-pheasant_de.m4a": {
+   "sha256": "230720f4fd3c29c72f9e4e69d1733e217a7bf949c2ae0c0fe9a1bea80d11f335",
+   "bytes": 249540
+  },
+  "audio/cuviers-dwarf-caiman_es_fact3.m4a": {
+   "sha256": "49459ba5b2297eaec3f9172b2e204f87f261e5a97ed5dc323b1759b02244e123",
+   "bytes": 32310
+  },
+  "audio/golden-pheasant_de_fact4.m4a": {
+   "sha256": "1b6df5f56fe0db799e3b4043f9308d8e783cd69ab41c5772c533ed720f16b9f8",
+   "bytes": 31982
+  },
+  "audio/ringnecked-parakeet_de_fact3.m4a": {
+   "sha256": "80fdd555ad98ff8a3d0bc9a2300f003006fe6ded11c40debe0094ac72f63936c",
+   "bytes": 41873
+  },
+  "audio/cuviers-dwarf-caiman_en.m4a": {
+   "sha256": "22c5c02924fdf6543ed779da4cf268cb2a76d13831384f602136a06907893aa1",
+   "bytes": 240721
+  },
+  "audio/mandarin-duck_de_fact2.m4a": {
+   "sha256": "1c108998d2428ddf473adeae43f4b6a9e4ad086260c7f14cac44ebaeda346a7a",
+   "bytes": 37306
+  },
+  "audio/meerkat_de_fact4.m4a": {
+   "sha256": "dcd99f2f2b231710a43214292057ec1a59acc20cf9098145756928e53856f035",
+   "bytes": 18524
+  },
+  "audio/blue-and-gold-macaw_es_fact3.m4a": {
+   "sha256": "ff05f2483ebd9c706b7a7ba34fdf7c723350a8c39fe13a3b4ca5ccc79e884f0c",
+   "bytes": 18649
+  },
+  "audio/cuviers-dwarf-caiman_de_fact1.m4a": {
+   "sha256": "4084f8f80797977e4230f4bc0b260e46ce8b18ab8dcbd2ee7237e18afea6a17d",
+   "bytes": 42116
+  },
+  "audio/bennetts-wallaby_es_fact5.m4a": {
+   "sha256": "a9cd08e19a0fefd0a9d317b382c02be962bb104767819388bba49515af705ef9",
+   "bytes": 35965
+  },
+  "audio/yellow-naped-amazon_de.m4a": {
+   "sha256": "f7b9f612280212047fc40b12142ce5ef2c680b754b7cfdab52461862d21d7b1c",
+   "bytes": 243587
+  },
+  "audio/helmeted-guineafowl_en.m4a": {
+   "sha256": "ed3a871cdd5b0c5118ce8da4286fe3fa2d25369bae72f8afde598dea287fb731",
+   "bytes": 237273
+  },
+  "audio/panther-chameleon_de_fact5.m4a": {
+   "sha256": "bb7f6856efe1b6d3c71b2e7d1fda978befb5bcb341aa2aedd1a8793e709ce2e1",
+   "bytes": 39098
+  },
+  "audio/azaras-agouti_es_fact2.m4a": {
+   "sha256": "b78df786c4e8c03fa28808ae52b06b44d990fbb895dba6914ce1beb6ed506097",
+   "bytes": 30101
+  },
+  "audio/parma-wallaby_de_fact4.m4a": {
+   "sha256": "a40ea7300ed28c26d2cbea9f5f2671653152dae811e6ce156d1f6f9a69fde8bb",
+   "bytes": 50568
+  },
+  "audio/striped-skunk_es_fact3.m4a": {
+   "sha256": "b47332c14f2a04142df935dc0ce2ecdf2f5bdd86835ebc99ad4939fa8e89a28f",
+   "bytes": 18957
+  },
+  "audio/barrabands-parakeet_es_fact4.m4a": {
+   "sha256": "a3369b7c76f403510d67b29e156d6bb0bccf0dfefa62cca2afb9600ea6074947",
+   "bytes": 41355
+  },
+  "audio/ouessant-sheep_en.m4a": {
+   "sha256": "02ee65dac45a1a2f914d70b706e903c5ced506b1e9069a93d5c11dc36056ae79",
+   "bytes": 253854
+  },
+  "audio/reticulated-python_en_fact1.m4a": {
+   "sha256": "25f91837a5106a90158a479ed0907f23e92186b300c90fec42406e1035f808ac",
+   "bytes": 36852
+  },
+  "audio/meerkat_en.m4a": {
+   "sha256": "a63aa7974e65cfaeea2d83478328d6293d9f1a10256d20a8031818d1dab91c0c",
+   "bytes": 238060
+  },
+  "audio/roul-roul-partridge_en_fact1.m4a": {
+   "sha256": "dd1378f3d7922818268d5294f90d56d984d7dc57320261c7ef3d76cdf08ac191",
+   "bytes": 30132
+  },
+  "audio/barn-owl_es_fact1.m4a": {
+   "sha256": "939ce873e28561b78282eb698610f27f2aec23cfa09d51895287dd1e067f402d",
+   "bytes": 40176
+  },
+  "audio/barrabands-parakeet_es_fact5.m4a": {
+   "sha256": "7a615d85c5bf52b4a1e676c7222a719a7bfd555f9b548c1c869136da22bb1250",
+   "bytes": 51023
+  },
+  "audio/striped-skunk_es_fact2.m4a": {
+   "sha256": "2872df3698ff6c21405471f95b1934f6c34132ae814de02d7b2cc348a2107209",
+   "bytes": 22388
+  },
+  "audio/parma-wallaby_de_fact5.m4a": {
+   "sha256": "e7fac27701cf434e430c87a1278bff7419c22c7a9fbaf40c5cdd3e9d860b189d",
+   "bytes": 38619
+  },
+  "audio/azaras-agouti_es_fact3.m4a": {
+   "sha256": "495bd21e589f00b040d7f7bb18e37ffe2cc2fde790fd7da65116eca36894aa70",
+   "bytes": 21106
+  },
+  "audio/panther-chameleon_de_fact4.m4a": {
+   "sha256": "3df1e7048af5cd87df6bb3880d68fec5f493dcbd31356f5cd630a8d22f03db91",
+   "bytes": 37057
+  },
+  "audio/miniature-zebu_en_fact1.m4a": {
+   "sha256": "778ce594970619bed64d8acd212bc8aec343a68938b0ed224b1716a58d88535b",
+   "bytes": 41864
+  },
+  "audio/bennetts-wallaby_es_fact4.m4a": {
+   "sha256": "cd8840ecb8fb3eba858a16bdec0e50e5b18f78fc001085f78a486eef068e102e",
+   "bytes": 57527
+  },
+  "audio/sulcata-tortoise_en_fact1.m4a": {
+   "sha256": "90299007d4c97167535cb8f2506c8d282df177b2c356f08d5918744c275c3b38",
+   "bytes": 42534
+  },
+  "audio/rainbow-lorikeet_en_fact1.m4a": {
+   "sha256": "fb6b19a73fc1bc13a4958d5ee7c85c692195130acf2dde8aaa4952181102cf7f",
+   "bytes": 37797
+  },
+  "audio/meerkat_de_fact5.m4a": {
+   "sha256": "3aca2c13b4d5e7e964276b85a167f17dfcb58713bf447a7e0c1e572d44231c8c",
+   "bytes": 35236
+  },
+  "audio/blue-and-gold-macaw_es_fact2.m4a": {
+   "sha256": "226d8a7b1dc7aa652ad47de67daee741010f7053405e8c782d3827a0f09b2c46",
+   "bytes": 22061
+  },
+  "audio/alpaca_de_fact1.m4a": {
+   "sha256": "8c8bfb96649a2c2d0f2dab6e62f6c2b5a06eb6cb82efeb284aef5fbd1d7662b8",
+   "bytes": 52018
+  },
+  "audio/mandarin-duck_de_fact3.m4a": {
+   "sha256": "8d7536398ff9a36f9b994acc130c97197b3a876242e38f4d5478ebb7c660e032",
+   "bytes": 27970
+  },
+  "audio/ringnecked-parakeet_de_fact2.m4a": {
+   "sha256": "87bbc962df2a2060bb447362821aa2c13aa249fc1d6c84822c7b4cede309a781",
+   "bytes": 36819
+  },
+  "audio/ouessant-sheep_de_fact5.m4a": {
+   "sha256": "786e69d6b473cdba7de2149b87e922cc5335f73db2064603c252c72729502148",
+   "bytes": 34921
+  },
+  "audio/alpaca_de_fact3.m4a": {
+   "sha256": "f33e244fd4372cd68c52d06d59c130f2c332138cb19f7d56f9d3d22d0f5b4e72",
+   "bytes": 29451
+  },
+  "audio/miniature-shetland-pony_es_fact5.m4a": {
+   "sha256": "d43ba132dd086f9b6f664ff4d0088823237bd2880f5fe3b9b34d7b12ae1d7155",
+   "bytes": 28114
+  },
+  "audio/mandarin-duck_de_fact1.m4a": {
+   "sha256": "728410abf52fa12080c30473ee494cb836b82a7bae34a60524f1ff31c8fa494b",
+   "bytes": 43077
+  },
+  "audio/yellow-headed-day-gecko_en_fact5.m4a": {
+   "sha256": "bf1e925230051bbbdfa52ad57d580dc01fc092b2ba0ddfff6ba13c55920f5a94",
+   "bytes": 29179
+  },
+  "audio/reticulated-python_en.m4a": {
+   "sha256": "eaffc3147129bda1d62932e75a832eebff77f6d661f0f5f2957d1aa70b2fc2e0",
+   "bytes": 254036
+  },
+  "audio/sulcata-tortoise_en_fact3.m4a": {
+   "sha256": "29993adfcccc5689a68e94a16c0584620130519237ed6a15ff20e6bd00a89323",
+   "bytes": 29296
+  },
+  "audio/rainbow-lorikeet_en_fact3.m4a": {
+   "sha256": "9d487fdc796e09fbbb60087b6d8db679ebb638bf19e9379e3bd3d63fecd3a819",
+   "bytes": 41877
+  },
+  "audio/cuviers-dwarf-caiman_de_fact2.m4a": {
+   "sha256": "e7fc1a17e241ad2128c32a4eb80ec1b5993599375961406abf951c1c72f455f3",
+   "bytes": 40843
+  },
+  "audio/greater-rhea_es_fact5.m4a": {
+   "sha256": "b4bafc44f39d9884334e05aa0a2a103fc53d6731ac772979d08ad7d26ca339d7",
+   "bytes": 61770
+  },
+  "audio/hermanns-tortoise_es_fact4.m4a": {
+   "sha256": "f3e216012c72f786402fb47e5706928585fa6f15a5303f2260bc6f594a4c65fd",
+   "bytes": 32750
+  },
+  "audio/golden-pheasant_es_fact5.m4a": {
+   "sha256": "0a2b4dd0033a2fcb9f0926c5ef864c06ca10f3feb4dd558c5094e770bef62332",
+   "bytes": 28350
+  },
+  "audio/miniature-zebu_en_fact3.m4a": {
+   "sha256": "5696808ecb72567d8d3c28d11a1a8285ce69a7a96e1f1383a8e120ab664ce815",
+   "bytes": 38769
+  },
+  "audio/azaras-agouti_es_fact1.m4a": {
+   "sha256": "9d2f4c0fdb4f94c5fbb99386e7b32296c5b12bdfd94254d3d1f35c6b306be572",
+   "bytes": 32297
+  },
+  "audio/black-and-white-ruffed-lemur_es_fact4.m4a": {
+   "sha256": "834a4c83f58016fd19de2536fef99938d637002af349f8d0be60725122359231",
+   "bytes": 38471
+  },
+  "audio/barn-owl_es_fact3.m4a": {
+   "sha256": "2bc01f8520181a87118fa6b1fffd6400037798b2b9bb4712ba1ef56b973d00fc",
+   "bytes": 35729
+  },
+  "audio/roul-roul-partridge_en_fact3.m4a": {
+   "sha256": "17455443cd600164e23e40a812effef6f6e914762b8416d0ad267abd8de883a2",
+   "bytes": 30237
+  },
+  "audio/alpaca_es.m4a": {
+   "sha256": "182bf5b2fd08d179ab62eac15d341924c0a1bd6f1d9110197a06baf674f822ab",
+   "bytes": 238277
+  },
+  "audio/giant-day-gecko_es_fact5.m4a": {
+   "sha256": "a70008d2ad4a860dedec30330c0c9a427dd674cfe9c35b9a543c14194b218dad",
+   "bytes": 33897
+  },
+  "audio/roul-roul-partridge_es.m4a": {
+   "sha256": "f6a093e26671589e0a784b3ace3fe68bc6d90882d061004cea194711be900d60",
+   "bytes": 284316
+  },
+  "audio/reticulated-python_en_fact3.m4a": {
+   "sha256": "32ac7e6dd5496f7872505bf9edf27fb92530e5edd5dfb9a21de693aee67425d9",
+   "bytes": 34431
+  },
+  "audio/reticulated-python_en_fact2.m4a": {
+   "sha256": "b6e30cc7d274cef6af5f95a908862be0025744629e66b4d1973a4fa541284a42",
+   "bytes": 35919
+  },
+  "audio/giant-day-gecko_es_fact4.m4a": {
+   "sha256": "dced31e88d27d22dfc3b1238b015103ee1bbc5b650526e61bd6d893ebd2be05a",
+   "bytes": 32781
+  },
+  "audio/roul-roul-partridge_en_fact2.m4a": {
+   "sha256": "a519d6e622847308ed48a144288cb2d7386f77d9439b1b7e5a0475b8bb192c41",
+   "bytes": 24721
+  },
+  "audio/barn-owl_es_fact2.m4a": {
+   "sha256": "2b99b67b47d38fe5aeea25df1f13f3b0511a107cb90dcbdde286412b426c8ef6",
+   "bytes": 49852
+  },
+  "audio/striped-skunk_es_fact1.m4a": {
+   "sha256": "964ed16ff7ab64f28c482274925a4a90dca38164a3be60851364fafdf67783e8",
+   "bytes": 23848
+  },
+  "audio/black-and-white-ruffed-lemur_es_fact5.m4a": {
+   "sha256": "27aab815a98a5f08f38df6bf8842c511ee5883febfd2ebfc081b02a71bc0f9cb",
+   "bytes": 54608
+  },
+  "audio/miniature-zebu_en_fact2.m4a": {
+   "sha256": "de91854dd84b12304a61334ba6ad4503264003e5a64b45e71bbd47105baf401d",
+   "bytes": 48721
+  },
+  "audio/black-and-white-ruffed-lemur_en.m4a": {
+   "sha256": "3f38e3b6d69d5b2ded65e9b304fba748780fceff67b06cdc05b43a9e34bcd10d",
+   "bytes": 235545
+  },
+  "audio/golden-pheasant_es_fact4.m4a": {
+   "sha256": "6540ead2a693d70716c321f0c9429be699e4ac0f93d72b7f1feeb237f99a3c8b",
+   "bytes": 34995
+  },
+  "audio/african-grey-parrot_en.m4a": {
+   "sha256": "f6f8eddacaccb598950b99a13fb9497ab1a79ea25e24088a8f85c9a64cb36c2d",
+   "bytes": 221676
+  },
+  "audio/greater-rhea_es_fact4.m4a": {
+   "sha256": "82d300d77901275c14bf42b7b89c6ec76068315953a34bb46d82b152490bd207",
+   "bytes": 49953
+  },
+  "audio/hermanns-tortoise_es_fact5.m4a": {
+   "sha256": "ae0e9f4daadb1e500e55d84f6e30f2b0823f2bcb50b387f618fe42a9307c87dd",
+   "bytes": 32032
+  },
+  "audio/cuviers-dwarf-caiman_de_fact3.m4a": {
+   "sha256": "63383780035aaa6b8d5393d81d584866a1597243793bdd4a17f01719554e0837",
+   "bytes": 31005
+  },
+  "audio/rainbow-lorikeet_en_fact2.m4a": {
+   "sha256": "f97b92f9827cdbe480d76bd4f2568c92572b9978dcb8cd898d85f5ee86fe3937",
+   "bytes": 31290
+  },
+  "audio/sulcata-tortoise_en_fact2.m4a": {
+   "sha256": "3bc0f23161b2d747f83ba7ecd2a755aa2bee1f2c2e45fa8f7820d2095edfbff1",
+   "bytes": 32468
+  },
+  "audio/ringnecked-parakeet_en.m4a": {
+   "sha256": "d74bdc922575d600737ef96e8f9320be4fbf3e71f640c542255009b4cabcd572",
+   "bytes": 246140
+  },
+  "audio/yellow-headed-day-gecko_en_fact4.m4a": {
+   "sha256": "92ae6873fdde63ed84fdc34d72bb2e1cc66ad73965056889377425b25cf167d0",
+   "bytes": 27881
+  },
+  "audio/blue-and-gold-macaw_es_fact1.m4a": {
+   "sha256": "40366bf1a4d5d8c3a6677f6ea773b7da411c5b3ef22d117c8fd60e168905e954",
+   "bytes": 22800
+  },
+  "audio/giant-day-gecko_de.m4a": {
+   "sha256": "ec506cf9c9fd9cf9459a704d7aabe817d15bb66b7dc6a04848f91c39b3aeb164",
+   "bytes": 257468
+  },
+  "audio/miniature-shetland-pony_es_fact4.m4a": {
+   "sha256": "fc0ad855db09dfc1dc3f13672372d8dbea4470bb9147af51da6447b6d0be9afd",
+   "bytes": 21978
+  },
+  "audio/alpaca_de_fact2.m4a": {
+   "sha256": "dd4a5b314a7d3bb9a6672995028daaeb4d3fc8da7fb573f754120b6f8f7d97c2",
+   "bytes": 31957
+  },
+  "audio/ouessant-sheep_de_fact4.m4a": {
+   "sha256": "526e77048e34c23c0bdf87d2717dac9e610263c42e997f5146dea404b644eef3",
+   "bytes": 41843
+  },
+  "audio/parma-wallaby_de.m4a": {
+   "sha256": "50e4a37309dfedb17175a0a26a1e8691ff81452d484d960b3d9bc8cfc5bcf825",
+   "bytes": 260289
+  },
+  "audio/ringnecked-parakeet_de_fact1.m4a": {
+   "sha256": "0f22cfafc34af6f4dac69ee69db7d6c4c1cb4a056fa6e5271e464f9e60e7fc54",
+   "bytes": 53462
+  },
+  "audio/mandarin-duck_de_fact4.m4a": {
+   "sha256": "3e127d89a53bb963550f9cd78662075275a17e03d2af0d2a5ec7cda62f9832a6",
+   "bytes": 28008
+  },
+  "audio/ringnecked-parakeet_de_fact5.m4a": {
+   "sha256": "5950cd025b9b4cef9c9423151587089f0e1d7d10ee095e772bfc7573c6c32c39",
+   "bytes": 37563
+  },
+  "audio/meerkat_de_fact2.m4a": {
+   "sha256": "57e79451bfc2a1b0278f7b1cdf91486ce72583c5d0c3b476517d609ff8b15fee",
+   "bytes": 49692
+  },
+  "audio/blue-and-gold-macaw_es_fact5.m4a": {
+   "sha256": "a75523f6e396f2eeed74feb44655f95923a3ef9eb19076b18898b11c846e2a95",
+   "bytes": 24150
+  },
+  "audio/hermanns-tortoise_es_fact1.m4a": {
+   "sha256": "02ae1a19c6ea23fd0bb14a6b58d47b5efb42b2f4eb93919a8afdb83424830d30",
+   "bytes": 23699
+  },
+  "audio/bennetts-wallaby_es_fact3.m4a": {
+   "sha256": "d4f0afd11f44025f3c85c21a04ccdd28cbd224bebb881a94d5c3e04d861c3767",
+   "bytes": 50546
+  },
+  "audio/azaras-agouti_es_fact4.m4a": {
+   "sha256": "7ff29044498053013973d20427123cb945916a2d0a184633aca99cebaa6187f5",
+   "bytes": 38855
+  },
+  "audio/panther-chameleon_de_fact3.m4a": {
+   "sha256": "13514e37049bb8d0a8c496354f61cd3b2a196835c67da6355da1ca338b8478b7",
+   "bytes": 30163
+  },
+  "audio/black-and-white-ruffed-lemur_es_fact1.m4a": {
+   "sha256": "3e2df5e4c9e9dad3be4f46e7cc75a179db12089f31436f7be515b7584fe11da3",
+   "bytes": 38763
+  },
+  "audio/parma-wallaby_de_fact2.m4a": {
+   "sha256": "488738dfdbae5e74314f73074e62033e6998088fcee19d03465c5983e0707a44",
+   "bytes": 40607
+  },
+  "audio/barrabands-parakeet_es_fact2.m4a": {
+   "sha256": "438654f0f586b8a04ed0ded8de37987fc96d10250ed5d96a0fec81c541ad1cbd",
+   "bytes": 39817
+  },
+  "audio/alpaca_de.m4a": {
+   "sha256": "db11626d10b864c8992397089649482dfa16e4ed55398eeba09f485652a3a1b0",
+   "bytes": 241434
+  },
+  "audio/striped-skunk_es_fact5.m4a": {
+   "sha256": "bce2af69d3984d8775f6685723b9592228eb0dc806fe50ada68f4d5a9f8994f0",
+   "bytes": 29240
+  },
+  "audio/sulcata-tortoise_en.m4a": {
+   "sha256": "0a148452852a691ec83445c3c0f30126c8919c0150fdc3557a21d25be745e591",
+   "bytes": 224767
+  },
+  "audio/roul-roul-partridge_de.m4a": {
+   "sha256": "1f0d63cfb13cc63850ef1e9521d8a2cca498fe9e0b702761b492926ed33159dc",
+   "bytes": 271800
+  },
+  "audio/giant-day-gecko_es_fact1.m4a": {
+   "sha256": "1bf7bcc6d71fad0a436aaa78629977294b38ff2e6ceca04d555da7db6580f49a",
+   "bytes": 35856
+  },
+  "audio/striped-skunk_es_fact4.m4a": {
+   "sha256": "c02f3510cbfd738d39c274acd19a4f42deb3947892f31b7e8aec09e8b31afb0e",
+   "bytes": 24553
+  },
+  "audio/barrabands-parakeet_es_fact3.m4a": {
+   "sha256": "c3d0e3623758f2eb17a430fdbbf07cc2a1072ad4c83781d9109d316f652063ea",
+   "bytes": 34295
+  },
+  "audio/bennetts-wallaby_en.m4a": {
+   "sha256": "56e37d5c8e89603d047d35ea6e57863ac78556999221f2af489b97f35ad01b6e",
+   "bytes": 228936
+  },
+  "audio/parma-wallaby_de_fact3.m4a": {
+   "sha256": "6594fbcbfe8e6a98205d4a0cbb8eac438697d339b4d8b3cf80469a76a9a0c19e",
+   "bytes": 62922
+  },
+  "audio/panther-chameleon_de_fact2.m4a": {
+   "sha256": "dea4d139cae76a7f48ddc62b7142f252692f90cd2ea1ca9b5b3a8541ebe843fd",
+   "bytes": 43387
+  },
+  "audio/azaras-agouti_es_fact5.m4a": {
+   "sha256": "ad8e630ca068b54e08d37a2cb6437018d70871309eee2617feb0a5e0390a822d",
+   "bytes": 34534
+  },
+  "audio/golden-pheasant_es_fact1.m4a": {
+   "sha256": "aa8fb37088d25a4f0dab439cc603faa60a78007bd020e1a038b51f5889709486",
+   "bytes": 34237
+  },
+  "audio/bennetts-wallaby_es_fact2.m4a": {
+   "sha256": "4f9a94f36672a675fb3f028efe28864d19169b0adffaa0101cd1e890f0888931",
+   "bytes": 29059
+  },
+  "audio/barn-owl_en.m4a": {
+   "sha256": "9d7e003bcc6f414ebfc5d36e8d52504f4d376cbdcbc991caba80fc5571434735",
+   "bytes": 271748
+  },
+  "audio/greater-rhea_es_fact1.m4a": {
+   "sha256": "1e054b344bb8f1087ba226a7016a88495b1d46b63e50d3c00f27f37d65972349",
+   "bytes": 33300
+  },
+  "audio/giant-day-gecko_es.m4a": {
+   "sha256": "5f99a14952dec31f1232ccf1fe05d0be3240d4e439c39b505779e32da998feb5",
+   "bytes": 251473
+  },
+  "audio/meerkat_de_fact3.m4a": {
+   "sha256": "dd1ff242d75acf557a0e844642e9ea32ff42215c96a8ec06e704048fb1ac7b6f",
+   "bytes": 36630
+  },
+  "audio/yellow-headed-day-gecko_en_fact1.m4a": {
+   "sha256": "4ac6239ecade15784f8438f7709c8c3c2764e362c4bc14bbd2a990c5a23aae40",
+   "bytes": 30170
+  },
+  "audio/blue-and-gold-macaw_es_fact4.m4a": {
+   "sha256": "4dc098e860d14250a838f5b9d1227ae3a5b8149bd17e9928e6b1e79e8a7fdcc0",
+   "bytes": 27314
+  },
+  "audio/parma-wallaby_es.m4a": {
+   "sha256": "f5878ccb066a5251c1c2d3df7d59f4d120783b3231ddeb8fa0283417023196c0",
+   "bytes": 265459
+  },
+  "audio/ringnecked-parakeet_de_fact4.m4a": {
+   "sha256": "ab0eb8ab88bb6bf887652ff09bc1d67e4e141c001cad2bd096a626d23b9c1abb",
+   "bytes": 40523
+  },
+  "audio/mandarin-duck_de_fact5.m4a": {
+   "sha256": "02bfdc42c192d1a8e77be919eba2dc1c3cabcc7a2f2c1420bb59c6c89bb8c18f",
+   "bytes": 32375
+  },
+  "audio/miniature-shetland-pony_es_fact1.m4a": {
+   "sha256": "24188ed93b2e1d79dcd674c819c9c92251b374f2791aae24178613306aa116e5",
+   "bytes": 23307
+  },
+  "audio/ouessant-sheep_de_fact1.m4a": {
+   "sha256": "f47ed9d241c0e21d5e5dfabb5e9aa46a78db97cc91ee8b275502066bc9cb104f",
+   "bytes": 39647
+  },
+  "audio/miniature-shetland-pony_es_fact3.m4a": {
+   "sha256": "aba17d3821754b08a30e77f86d4bb6234469726ef17bfbcd42532955665c213a",
+   "bytes": 43680
+  },
+  "audio/ouessant-sheep_de_fact3.m4a": {
+   "sha256": "fb1438b85b1328deafa8fdcfe8c0f9281f71366fec4b7d8ee176e9e95b98ddff",
+   "bytes": 40854
+  },
+  "audio/alpaca_de_fact5.m4a": {
+   "sha256": "7b0ccd1f795a19a7f1f3e7522dceb0dd0926e2cab56e6bab0fc0e8ea4ae0cf3c",
+   "bytes": 41702
+  },
+  "audio/yellow-headed-day-gecko_en_fact3.m4a": {
+   "sha256": "99c617d1d5b8c82a457efb9ede4b3d7ff767e8fe8b488148147e5d9f71bfd93e",
+   "bytes": 24926
+  },
+  "audio/meerkat_de_fact1.m4a": {
+   "sha256": "7cfc8081014392f267b04e78dec83bd3c1630da3fc30bfcea7aa046a5d4d77e0",
+   "bytes": 43068
+  },
+  "audio/greater-rhea_es_fact3.m4a": {
+   "sha256": "dd82d0198c06b456c0b9e0452cbfcb93702e0f08324dc9dce6fcee9b0fbc7f04",
+   "bytes": 38536
+  },
+  "audio/hermanns-tortoise_es_fact2.m4a": {
+   "sha256": "a3d680d6846ef5f489921c7496b29a36910a409d69bca5fd5d726aea03b8937f",
+   "bytes": 35684
+  },
+  "audio/cuviers-dwarf-caiman_de_fact4.m4a": {
+   "sha256": "a68feee6a5f533fb19b606c2696af98886a736ed352951d2ea2f2eefe3de4bf1",
+   "bytes": 31054
+  },
+  "audio/rainbow-lorikeet_en_fact5.m4a": {
+   "sha256": "7a434e62aa92a480fc2dae6582333de1bcc135caa90b6e4fe47c66d22dd3172c",
+   "bytes": 57936
+  },
+  "audio/sulcata-tortoise_en_fact5.m4a": {
+   "sha256": "ac15be460f099ccfd44e592c1ce1fe53c9dff5b0c89f001c53be78cd17f1fd91",
+   "bytes": 30245
+  },
+  "audio/miniature-zebu_en_fact5.m4a": {
+   "sha256": "593289ece9eda8178f75b4216ae39bc7aa4cbf5571c6e2a84525508246da0913",
+   "bytes": 36114
+  },
+  "audio/golden-pheasant_es_fact3.m4a": {
+   "sha256": "085fd01c3eb3659c60c5d4b70546d1087770e9a1098a806ba7874d6d9f16ae99",
+   "bytes": 55958
+  },
+  "audio/yellow-naped-amazon_es.m4a": {
+   "sha256": "7d586cca9aaddef4c572fca26341de8d46f9c77bd3b07db005d300c565b4e738",
+   "bytes": 274786
+  },
+  "audio/black-and-white-ruffed-lemur_es_fact2.m4a": {
+   "sha256": "a4d02dc8da2b9e31e7c3abbfd86e29050cc266f131349b2798c46798a1112fd2",
+   "bytes": 35427
+  },
+  "audio/parma-wallaby_de_fact1.m4a": {
+   "sha256": "fe324820764c09212915dc4bafb3157929efa872f21421a5e8cddbbe8fadb78d",
+   "bytes": 35917
+  },
+  "audio/barn-owl_es_fact5.m4a": {
+   "sha256": "eef61d293caaea8de26534ad2787cc1a74a12436620f02ce38269f271bca7aac",
+   "bytes": 31679
+  },
+  "audio/roul-roul-partridge_en_fact5.m4a": {
+   "sha256": "48c1d501710facf7f4ee93b1f34dbb6b0e516bbbe7aefeb9029e03f9e94607f1",
+   "bytes": 30277
+  },
+  "audio/miniature-shetland-pony_en.m4a": {
+   "sha256": "af2995627df4648656d96bc117c0182cb290e971d1784ea83dc3714c6ae0d346",
+   "bytes": 274236
+  },
+  "audio/barrabands-parakeet_es_fact1.m4a": {
+   "sha256": "552d409ce005a2d2df6631777fad92a44d08b76c96c7c75371b548edd3686f8a",
+   "bytes": 57391
+  },
+  "audio/reticulated-python_en_fact5.m4a": {
+   "sha256": "4add0894a5ae25460775504c68bde6b7d8cce25e3d7af101f523ed4a758cc4c8",
+   "bytes": 33443
+  },
+  "audio/giant-day-gecko_es_fact3.m4a": {
+   "sha256": "c108e5f7ae0628b32f7368267ce4d1c3f828be309ec3c05adb8427d1c5d7edb0",
+   "bytes": 31228
+  },
+  "audio/giant-day-gecko_es_fact2.m4a": {
+   "sha256": "772a401f5c8c4e840c8ee00d5fad2e86d6ac309ab4cb23ee7c894b11ea9979d7",
+   "bytes": 27941
+  },
+  "audio/reticulated-python_en_fact4.m4a": {
+   "sha256": "c0bbbd49c0a352097accf76a6fcf7d307b8805bdd2652894a4b5a1150f6c4b87",
+   "bytes": 40754
+  },
+  "audio/roul-roul-partridge_en_fact4.m4a": {
+   "sha256": "8109aa099811fb97d0ce70ed0d20f11e746f4adfd5c28d5c7622c244db321a33",
+   "bytes": 36570
+  },
+  "audio/barn-owl_es_fact4.m4a": {
+   "sha256": "c5f00fd2a210dfd8faf777ec403b00e6fc4e3e9c2ecf7b372a91f3506a4c2932",
+   "bytes": 37176
+  },
+  "audio/black-and-white-ruffed-lemur_es_fact3.m4a": {
+   "sha256": "3e6d063f2a02b479014f98689bde09dea8925604f4f92c04d1ebad13c98299fe",
+   "bytes": 36096
+  },
+  "audio/panther-chameleon_de_fact1.m4a": {
+   "sha256": "a060aa11c64e41082ad697d8c095bd28be0fa1c615eedd87ae597e656158af6e",
+   "bytes": 55983
+  },
+  "audio/bennetts-wallaby_es_fact1.m4a": {
+   "sha256": "1792a06711c7226dbe773fa1b028b360e618412f627462542d31549e52b4dba1",
+   "bytes": 39692
+  },
+  "audio/golden-pheasant_es_fact2.m4a": {
+   "sha256": "63ed940d9a966b0f87c79dddc5724ef22db5ba0e16c61cf49bc71994bf1eea32",
+   "bytes": 35419
+  },
+  "audio/miniature-zebu_en_fact4.m4a": {
+   "sha256": "cd40ebaec487db734366a5398a0648b0279df9d4b7e8c59c7f7cda43b34d6683",
+   "bytes": 39697
+  },
+  "audio/sulcata-tortoise_en_fact4.m4a": {
+   "sha256": "25b30bb7bc232acfe9ee81e55e9d183eb147b5ef7718712778bcc3288fd8d580",
+   "bytes": 25306
+  },
+  "audio/rainbow-lorikeet_en_fact4.m4a": {
+   "sha256": "66a1888b4400eabd7c49bc766718ffd2178b4b37cf43c2843f86594fe91453e1",
+   "bytes": 37310
+  },
+  "audio/cuviers-dwarf-caiman_de_fact5.m4a": {
+   "sha256": "0a9defa0e371285122274213c5d9aed671138b0ba1351714090dcbcf4d8d1481",
+   "bytes": 41839
+  },
+  "audio/greater-rhea_es_fact2.m4a": {
+   "sha256": "79bb1b45c90e3e17391c71d1c703ab7a55ac4381c1958ef265de21291adf8a86",
+   "bytes": 34876
+  },
+  "audio/hermanns-tortoise_es_fact3.m4a": {
+   "sha256": "9c9fbe0c2fedb5d7ecf465ab19908a1c66054ea244c8862521937c90bedf1527",
+   "bytes": 28022
+  },
+  "audio/yellow-headed-day-gecko_en.m4a": {
+   "sha256": "758339e55774d9eabd8d7f26850e0ad2158b712e9ffbd699bea2f6bc5c357ce8",
+   "bytes": 259611
+  },
+  "audio/yellow-headed-day-gecko_en_fact2.m4a": {
+   "sha256": "c757e452a68e267f35737fe532ae1ccb3d7b48439a2a2560b6b2fdeb796c5372",
+   "bytes": 27834
+  },
+  "audio/alpaca_de_fact4.m4a": {
+   "sha256": "6a2eee4e24326d4b8ec7116b9e4ee395b54d4131de1b4c1280ea31a55a74f618",
+   "bytes": 37672
+  },
+  "audio/ouessant-sheep_de_fact2.m4a": {
+   "sha256": "35257d5ec416963244e3d908e73f38218dae6c33b0bf05e3d333a79340949983",
+   "bytes": 47914
+  },
+  "audio/miniature-shetland-pony_es_fact2.m4a": {
+   "sha256": "bb3a690fc774b7ab7674a95fcd323e7610b34cb5b507de9758a4684865080e39",
+   "bytes": 43249
+  }
+ },
+ "counts": {
+  "enclosures": 15,
+  "species": 35,
+  "speciesReferenced": 16,
+  "paths": 22,
+  "features": 28,
+  "viewpoints": 20,
+  "images": 35,
+  "catalogueEntries": 65,
+  "audio": 630
+ },
+ "attribution": [
+  "Map data © OpenStreetMap contributors, ODbL 1.0 — https://www.openstreetmap.org/copyright",
+  "Independent Your Zoo guide; not an official app or partnership.",
+  "Zoo presence from the zoo's own published animal pages, map or reports, checked 2026-12-28; presence only, not a live stock guarantee.",
+  "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
+  "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
+ ],
+ "updatedAt": "2026-12-28T16:33:33Z",
+ "website": "https://www.fileyzoo.com/",
+ "ticketShop": null
+}
