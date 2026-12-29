@@ -22,7 +22,7 @@
 <main id="main">
 
 <h1>Privacy policy</h1>
-<p class="meta">Your Zoo for iOS and Android · Effective 28 December 2026</p>
+<p class="meta">Your Zoo for iOS and Android · Effective 29 December 2026</p>
 
 <h2 id="kurz">In short</h2>
 <ul>
@@ -128,6 +128,10 @@ are all the cases:</p>
   <li><strong>Recorded stories:</strong> when a story starts, and in advance for the enclosures within about 150
   metres of you, the app fetches their recordings and keeps them on the device for next time. The names of these
   files say which animals' stories your device fetched.</li>
+  <li><strong>All of a zoo's recordings in advance:</strong> when you download a zoo's audio in Settings
+  (<em>Download this zoo's audio</em>), the app fetches all of the zoo's recordings in one language, one file
+  after another, by default over Wi-Fi only. These requests show which zoo you downloaded, and in which
+  language.</li>
 </ul>
 <p><strong>Nothing is sent but the request itself:</strong> the address of the wanted file and a marker of the
 app (<code>User-Agent: Wildnis/&lt;version&gt;</code>; on iOS, recordings are fetched through the system's standard
@@ -136,8 +140,10 @@ identifiers, no location and no card data are included, and the file store sets 
 unavoidable: the operator of the file store — GitHub, Inc. (USA) with the default setting — sees your device's IP
 address and the files it requests, and may log them under its own rules. Every downloaded file is verified against
 its SHA-256 checksum before it is used.</p>
-<p>The “Force offline mode” switch in Settings stops the update checks and the download of other zoos; recordings
-are still fetched while it is on. Airplane mode stops every request. The zoos already on your phone keep working
+<p>The “Force offline mode” switch in Settings stops the update checks and the download of other zoos and,
+since version 1.5.1, the fetching of recordings too, so the app then sends no request to the file store at
+all. Recordings already on your phone still play; stories whose recording is not on your phone are read by
+your phone's own voice. Airplane mode stops every request. The zoos already on your phone keep working
 either way.</p>
 
 <h3>2. The base map on the map screen</h3>
@@ -146,7 +152,7 @@ from the data of the zoo on your phone, so airplane mode changes nothing on the 
 <p><strong>On iOS</strong> Your Zoo draws its enclosures, paths and symbols on top of Apple's map (MapKit). While the map screen is open,
 MapKit loads map data for the visible region from Apple. That means the information that a device is currently
 looking at this region does leave the phone. These requests are made by the operating system, not by the app;
-according to Apple they are not tied to your Apple Account. The “Force offline mode” switch does not stop these map requests either. If you want to avoid them, put the device in airplane
+according to Apple they are not tied to your Apple Account. The “Force offline mode” switch does not stop these map requests. If you want to avoid them, put the device in airplane
 mode — location, audio guide and the digital card keep working, only the grey base map under the enclosures
 stays empty or shows just the regions already cached.</p>
 
@@ -160,8 +166,9 @@ policy of the site you visit applies.</p>
 
 <h3>The voice: recordings and your phone's speech</h3>
 <p>Most stories are recordings: audio files made in advance by speech synthesis and fetched from the file store
-described above, like the rest of the zoo's data. Where a story has no recording yet, or the recording cannot be
-fetched, your phone's speech synthesiser reads it out (on iOS the iOS one, on Android the system text-to-speech
+described above, like the rest of the zoo's data. Where a story has no recording yet, or its recording is not on
+your phone and cannot be fetched (no signal, or offline mode forced), your phone's speech synthesiser reads
+it out (on iOS the iOS one, on Android the system text-to-speech
 engine). The app sends no text to any speech service. Additional, better-sounding voices for your phone are
 downloaded through the system settings if you want them, not through this app; which engine is used, and whether
 it works offline, depends on your phone's settings.</p>

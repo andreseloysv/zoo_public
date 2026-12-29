@@ -22,7 +22,7 @@
 <main id="main">
 
 <h1>Datenschutzerklärung</h1>
-<p class="meta">Your Zoo für iOS und Android · Stand: 28. Dezember 2026</p>
+<p class="meta">Your Zoo für iOS und Android · Stand: 29. Dezember 2026</p>
 
 <h2 id="kurz">Kurz gesagt</h2>
 <ul>
@@ -135,6 +135,9 @@ von Apple. Das sind alle Fälle:</p>
   <li><strong>Aufgenommene Geschichten:</strong> Wenn eine Geschichte startet, und vorab für die Gehege im Umkreis
   von etwa 150 Metern, lädt die App deren Aufnahmen und behält sie für das nächste Mal auf dem Gerät. Die Namen
   dieser Dateien verraten, zu welchen Tieren dein Gerät Geschichten geladen hat.</li>
+  <li><strong>Alle Aufnahmen eines Zoos vorab:</strong> Wenn du in den Einstellungen die <em>Audios dieses
+  Zoos</em> herunterlädst, holt die App alle Aufnahmen des Zoos in einer Sprache, eine Datei nach der anderen,
+  standardmäßig nur über WLAN. Diese Anfragen zeigen, welchen Zoo du in welcher Sprache geladen hast.</li>
 </ul>
 <p><strong>Gesendet wird dabei nichts außer der Anfrage selbst:</strong> die Adresse der gewünschten Datei und
 eine Kennzeichnung der App (<code>User-Agent: Wildnis/&lt;Version&gt;</code>; unter iOS lädt die App Aufnahmen über die
@@ -144,7 +147,9 @@ Ablage setzt keine Cookies. Technisch unvermeidbar ist, dass der Betreiber der A
 GitHub, Inc. (USA) — die IP-Adresse deines Geräts und die angefragten Dateien sieht und nach seinen eigenen Regeln
 protokollieren kann. Jede geladene Datei wird über ihre SHA-256-Prüfsumme geprüft, bevor sie eingesetzt wird.</p>
 <p>Der Schalter „Offline-Modus erzwingen“ in den Einstellungen stoppt die Update-Abfragen und das Laden weiterer
-Zoos; Aufnahmen lädt die App auch dann. Der Flugmodus stoppt jede Anfrage. Die Zoos, die schon auf deinem Handy
+Zoos und seit Version 1.5.1 auch das Laden von Aufnahmen, sodass die App dann keine Anfrage mehr an die
+Datei-Ablage stellt. Aufnahmen, die schon auf deinem Handy sind, laufen weiter; Geschichten, deren Aufnahme
+nicht auf dem Handy ist, liest die Sprachausgabe deines Handys vor. Der Flugmodus stoppt jede Anfrage. Die Zoos, die schon auf deinem Handy
 sind, funktionieren in jedem Fall weiter.</p>
 
 <h3>2. Die Grundkarte im Karten-Screen</h3>
@@ -154,7 +159,7 @@ selbst aus den Daten des Zoos auf deinem Handy. Der Flugmodus ändert an der Kar
 Karten-Screen geöffnet, lädt MapKit die Kartendaten für den angezeigten Ausschnitt von Apple. Damit verlässt die
 Information, dass ein Gerät gerade diesen Ausschnitt betrachtet, das Telefon. Diese Anfragen stellt das
 Betriebssystem, nicht die App; nach Apples Angaben werden sie nicht mit deiner Apple-Account-ID verknüpft.
-Der Schalter „Offline-Modus erzwingen“ verhindert auch diese Kartenanfragen nicht. Wenn du sie vermeiden willst, schalte das Gerät in den Flugmodus — Ortung, Audioguide und Jahreskarte
+Der Schalter „Offline-Modus erzwingen“ verhindert diese Kartenanfragen nicht. Wenn du sie vermeiden willst, schalte das Gerät in den Flugmodus — Ortung, Audioguide und Jahreskarte
 funktionieren weiter, nur die graue Grundkarte unter den Gehegen bleibt leer bzw. zeigt nur bereits geladene
 Bereiche.</p>
 
@@ -168,8 +173,9 @@ Moment gilt die Datenschutzerklärung der besuchten Seite.</p>
 
 <h3>Die Stimme: Aufnahmen und die Sprachausgabe deines Handys</h3>
 <p>Die meisten Geschichten sind Aufnahmen: Audiodateien, die vorab per Sprachsynthese erzeugt wurden und wie die
-übrigen Daten des Zoos aus der oben beschriebenen Datei-Ablage kommen. Hat eine Geschichte noch keine Aufnahme oder
-lässt sich die Aufnahme nicht laden, liest die Sprachausgabe deines Handys sie vor (unter iOS die von iOS, unter
+übrigen Daten des Zoos aus der oben beschriebenen Datei-Ablage kommen. Hat eine Geschichte noch keine Aufnahme,
+oder ist die Aufnahme nicht auf dem Handy und lässt sich nicht laden (kein Netz oder Offline-Modus erzwungen),
+liest die Sprachausgabe deines Handys sie vor (unter iOS die von iOS, unter
 Android die Sprachausgabe des Systems). Die App sendet keinen Text an einen Sprachdienst. Zusätzliche, besser
 klingende Stimmen für dein Handy lädst du bei Bedarf über die Systemeinstellungen herunter, nicht über diese App;
 welche Sprachausgabe verwendet wird und ob sie offline funktioniert, hängt von den Einstellungen deines Handys

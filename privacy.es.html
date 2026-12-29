@@ -22,7 +22,7 @@
 <main id="main">
 
 <h1>Política de privacidad</h1>
-<p class="meta">Your Zoo para iOS y Android · En vigor desde el 28 de diciembre de 2026</p>
+<p class="meta">Your Zoo para iOS y Android · En vigor desde el 29 de diciembre de 2026</p>
 
 <h2 id="kurz">En pocas palabras</h2>
 <ul>
@@ -133,6 +133,10 @@ los casos:</p>
   <li><strong>Historias grabadas:</strong> cuando empieza una historia, y por adelantado para los recintos a menos
   de unos 150 metros, la app descarga sus grabaciones y las guarda en el dispositivo para la próxima vez. Los nombres
   de esos archivos indican de qué animales ha descargado historias tu dispositivo.</li>
+  <li><strong>Todas las grabaciones de un zoo por adelantado:</strong> cuando descargas los audios de un zoo
+  en los ajustes (<em>Descargar audios de este zoo</em>), la app descarga todas sus grabaciones en un idioma,
+  un archivo tras otro, por defecto solo con Wi-Fi. Estas peticiones muestran qué zoo has descargado y en qué
+  idioma.</li>
 </ul>
 <p><strong>No se envía nada salvo la propia petición:</strong> la dirección del archivo solicitado y una marca de
 la app (<code>User-Agent: Wildnis/&lt;versión&gt;</code>; en iOS, las grabaciones se descargan con la conexión estándar
@@ -142,7 +146,9 @@ Técnicamente inevitable: el operador del almacén — con el ajuste por defecto
 dirección IP de tu dispositivo y los archivos que pide, y puede registrarlos según sus propias normas. Cada archivo
 descargado se verifica con su suma SHA-256 antes de usarse.</p>
 <p>El interruptor «Forzar modo sin conexión» de los ajustes detiene las consultas de actualización y la descarga de
-otros zoos; las grabaciones se siguen descargando. El modo avión detiene cualquier petición. Los zoos que ya están en
+otros zoos y, desde la versión 1.5.1, también la de grabaciones, de modo que la app ya no hace ninguna petición
+al almacén de archivos. Las grabaciones que ya están en tu móvil siguen sonando; las historias cuya grabación
+no está en el móvil las lee la voz de tu móvil. El modo avión detiene cualquier petición. Los zoos que ya están en
 tu móvil siguen funcionando en todo caso.</p>
 
 <h3>2. El mapa base de la pantalla del mapa</h3>
@@ -150,7 +156,7 @@ tu móvil siguen funcionando en todo caso.</p>
 <p><strong>En iOS</strong> Your Zoo dibuja sus recintos, caminos y símbolos sobre el mapa de Apple (MapKit). Mientras la pantalla del mapa
 está abierta, MapKit carga de Apple los datos cartográficos de la zona visible. Es decir: la información de que
 un dispositivo está mirando esa zona sí sale del teléfono. Estas peticiones las hace el sistema operativo, no la
-app; según Apple no se vinculan con tu cuenta de Apple. El interruptor «Forzar modo sin conexión» tampoco detiene estas peticiones del mapa. Si quieres evitarlas, pon el dispositivo
+app; según Apple no se vinculan con tu cuenta de Apple. El interruptor «Forzar modo sin conexión» no detiene estas peticiones del mapa. Si quieres evitarlas, pon el dispositivo
 en modo avión: la ubicación, la audioguía y la tarjeta digital siguen funcionando; solo el mapa base gris bajo
 los recintos queda vacío o muestra únicamente las zonas ya almacenadas.</p>
 
@@ -166,7 +172,8 @@ aplica la política de privacidad del sitio visitado.</p>
 <h3>La voz: grabaciones y la voz de tu móvil</h3>
 <p>La mayoría de las historias son grabaciones: archivos de audio creados de antemano mediante síntesis de voz que
 llegan, como el resto de los datos del zoo, del almacén de archivos descrito arriba. Si una historia aún no tiene
-grabación o la grabación no se puede descargar, la lee el sintetizador de voz de tu móvil (en iOS el de iOS; en
+grabación, o la grabación no está en el móvil y no se puede descargar (sin cobertura o con el modo sin conexión
+forzado), la lee el sintetizador de voz de tu móvil (en iOS el de iOS; en
 Android el motor de texto a voz del sistema). La app no envía ningún texto a ningún servicio de voz. Las voces
 adicionales de mejor calidad para tu móvil se descargan, si las quieres, desde los ajustes del sistema, no desde
 esta app; qué motor se usa y si funciona sin conexión depende de los ajustes de tu móvil.</p>
