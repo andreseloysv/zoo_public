@@ -1,6 +1,6 @@
 {
  "id": "howletts",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Howletts Wild Animal Park",
   "en": "Howletts Wild Animal Park",
@@ -29,8 +29,8 @@
    "bytes": 4294
   },
   "species.json": {
-   "sha256": "a53b252d597fb8aa238778b81883b58edf7683164df0c4a304d890c6d04256aa",
-   "bytes": 268314
+   "sha256": "816b2d763335d930ba85256ac6c3be48385fead6e3e28bd5acbe62c29a7e9ee6",
+   "bytes": 270979
   },
   "paths.geojson": {
    "sha256": "e396151881b5e14a530e44c9f00e457f0df2edd9af03c9b53e58c0bc7d3e2862",
@@ -80,9 +80,21 @@
    "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
    "bytes": 16112
   },
+  "calls/sulawesi-macaque.m4a": {
+   "sha256": "f52e4717830e72431e5bf0fadc3efe657ffab54bc91bd345f0bb50f579bae2f9",
+   "bytes": 11706
+  },
   "calls/black-and-white-ruffed-lemur.m4a": {
    "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
    "bytes": 36588
+  },
+  "calls/dhole.webp": {
+   "sha256": "2bc51ce95ddb969095eaac17a52cf35e56accebe72296ca460cf8ce01413a560",
+   "bytes": 28902
+  },
+  "calls/sulawesi-macaque.webp": {
+   "sha256": "042e0022ee551b1fde08e50279797d39b8a71f865a1b154c2856fb41109bdb2e",
+   "bytes": 15478
   },
   "calls/african-elephant.m4a": {
    "sha256": "ce98e53cfc937da965dd7abbf741c03521756024aad37831a7390d98d6684041",
@@ -100,6 +112,10 @@
    "sha256": "4efdb4b6b10238e3a9408cba328933eae0a3e90b620074f7df94c75d543419f5",
    "bytes": 26997
   },
+  "calls/waterbuck.webp": {
+   "sha256": "2b2482f5289bee0474a552090ce8c776edd2e31bd0ee94ac2dcbd8366ae1aa81",
+   "bytes": 19898
+  },
   "calls/western-lowland-gorilla.m4a": {
    "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
    "bytes": 10827
@@ -108,9 +124,21 @@
    "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
    "bytes": 20430
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
+  "calls/greater-kudu.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
+  },
   "calls/sumatran-tiger.m4a": {
    "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
    "bytes": 18695
+  },
+  "calls/dhole.m4a": {
+   "sha256": "da93e1b14bb53d1b4dda702bfce4d26ee3f192b1a5d527a562f560e4cd9a0b1b",
+   "bytes": 16850
   },
   "calls/capybara.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
@@ -140,9 +168,17 @@
    "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
    "bytes": 33811
   },
+  "calls/waterbuck.m4a": {
+   "sha256": "3aa40387bdb62f983d9658217a7fe675f3142f4e8bb85a096adc430b9f1cd4bc",
+   "bytes": 12184
+  },
   "calls/black-and-white-ruffed-lemur.webp": {
    "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
    "bytes": 20642
+  },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/javan-gibbon.m4a": {
    "sha256": "d6a66ce614d44fe316d3f7b95ffb6714e2024af042d96de87d9b5deef8fa283e",
@@ -167,6 +203,10 @@
   "calls/siamang.m4a": {
    "sha256": "b10c7d39295e3c45fd0f9aacd5219eec0da855dabbe895f8fbdc48857a95b3c3",
    "bytes": 37930
+  },
+  "calls/greater-kudu.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
   },
   "images/taxon-cuon-alpinus.jpg": {
    "sha256": "6dc9d37f489c350b70bff23b0bbb37b5acf79a5aa03655850c4fe6238ea71c10",
@@ -3369,7 +3409,7 @@
   "features": 12,
   "viewpoints": 18,
   "images": 42,
-  "calls": 15,
+  "calls": 20,
   "catalogueEntries": 50,
   "audio": 756
  },
@@ -3380,7 +3420,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:43Z",
+ "updatedAt": "2026-12-31T11:30:11Z",
  "website": "https://www.aspinallfoundation.org/howletts/",
  "ticketShop": "https://www.aspinallfoundation.org/howletts/book-your-tickets/"
 }

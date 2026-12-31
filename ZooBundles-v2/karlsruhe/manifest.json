@@ -1,6 +1,6 @@
 {
  "id": "karlsruhe",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Zoologischer Stadtgarten Karlsruhe",
   "en": "Karlsruhe Zoo",
@@ -29,8 +29,8 @@
    "bytes": 110853
   },
   "species.json": {
-   "sha256": "ec14c0ea6ac8e6eb78a49d0c65caa85b4d3d8329e99f9aa868f0ae04f605ae12",
-   "bytes": 815428
+   "sha256": "11e16715d0fd273aaa2588ec6886cc25998925e0d03c6812b18eef49e0c92f70",
+   "bytes": 817987
   },
   "paths.geojson": {
    "sha256": "d8df0c2ccc797c5e3f18fd8ad652b32c0f74c9b19e37e20732a22e3133192255",
@@ -59,6 +59,10 @@
   "calls/shetlandpony.webp": {
    "sha256": "df394d02027eb3d600853e8c1d83be84b10c8451bd2e3c75e2fe7b4435cf4aaf",
    "bytes": 20264
+  },
+  "calls/eiderente.m4a": {
+   "sha256": "ebbfb312eb271d7faa2ccae195a7d958bf3cb68eccdc8b53baf1c19426422656",
+   "bytes": 34012
   },
   "calls/huehnergans.webp": {
    "sha256": "34b967efd55edaf14709089167829e27a04b61b224b978e9f146eebe527a2d72",
@@ -92,6 +96,10 @@
    "sha256": "2c3cd16937c6aff1f8274ff257af2d77d20c1604b526065e1d65c6cec123cf07",
    "bytes": 13387
   },
+  "calls/europaeische-sumpfschildkroete.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
   "calls/habichtskauz.webp": {
    "sha256": "d86b2abd2b32c664ae4dcf7e5031bb43cae8baede56978150da95a28ea3f029f",
    "bytes": 14034
@@ -119,6 +127,14 @@
   "calls/shetlandpony.m4a": {
    "sha256": "91cd26a186610805c769f8d23745521a81a597d06a53f22453087ba5d0d6ce2c",
    "bytes": 29019
+  },
+  "calls/europaeische-sumpfschildkroete.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
+  },
+  "calls/sumbawadrossel.webp": {
+   "sha256": "26d22dc3fcef49c928bbd0a71d8f0230b91316559a70f4ae96b30a41e0960dd1",
+   "bytes": 11414
   },
   "calls/bartlett-dolchstichtaube.webp": {
    "sha256": "934f4b9349864ae6787b4530b539c12a3e66668f1dcff32987813997487df488",
@@ -148,6 +164,10 @@
    "sha256": "7f3ecc99b83e5b73ac4433561ca80067225aa6e9028575907c13b279bc944c9c",
    "bytes": 18190
   },
+  "calls/koehlerschildkroete.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
+  },
   "calls/emu.webp": {
    "sha256": "c86300e2c8c77033669e2f25170be23ff6466b75510e63d19ca88b17ddbd82f1",
    "bytes": 19918
@@ -160,9 +180,17 @@
    "sha256": "993e0061c4f26be14ed64ba889f436301b0daf00f068503bddc3f02000a03a38",
    "bytes": 29849
   },
+  "calls/koehlerschildkroete.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
+  },
   "calls/karpatenluchs.webp": {
    "sha256": "5177908c218c7accaeeb849c0c35a3bde4278ef8332744f6976c4450fcfa9a19",
    "bytes": 11562
+  },
+  "calls/gestreifter-baumsteiger.m4a": {
+   "sha256": "53dd48b01e8f9fe31c475f02372f7912b04969fe4fed5fa0bfdce2b9193b1869",
+   "bytes": 31418
   },
   "calls/zwergesel.webp": {
    "sha256": "3f89b0c719126e58e8052cd2e1ca0545ece8429fd5feb16314a9e2bf1efb0b00",
@@ -224,6 +252,10 @@
    "sha256": "aa54c7f39d2081b2895c9aa40aca3415b58d767ec61c8d4960ef3dd5f52407bd",
    "bytes": 25622
   },
+  "calls/chinesische-zacken-erdschildkroete.webp": {
+   "sha256": "b350d765d9be99138bc91142950ef33269baa0119871fb01d4711d88ff3097c9",
+   "bytes": 19860
+  },
   "calls/zwergotter.m4a": {
    "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
    "bytes": 15218
@@ -235,6 +267,10 @@
   "calls/schnee-eule.m4a": {
    "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
    "bytes": 22545
+  },
+  "calls/schrecklicher-pfeilgiftfrosch.webp": {
+   "sha256": "7d4153d44bff5d91b18033047efd9a90af32924448d509fecf4b1ad5c6cc9437",
+   "bytes": 19802
   },
   "calls/riesentukan.webp": {
    "sha256": "568bf8d37a86e758537f77c834a033e79c2549a0e709d265f4fd1686366de541",
@@ -287,6 +323,14 @@
   "calls/westafrikanische-zwergziege.webp": {
    "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
    "bytes": 23134
+  },
+  "calls/eiderente.webp": {
+   "sha256": "e6e9b1f5ae4622271293a19b2cf7ca75eb093ab9a28df5703fcf8ecba2c5f4e5",
+   "bytes": 11354
+  },
+  "calls/chinesische-zacken-erdschildkroete.m4a": {
+   "sha256": "a4d6b7677b5d9a6b007f93754c27bf361a82ac7e477b5726944d367b615e3576",
+   "bytes": 7295
   },
   "calls/ouessantschaf.webp": {
    "sha256": "4363e00c9e79ea753a420d6e97054bd0202482a5336d5ada8a828fdd831f6abc",
@@ -452,6 +496,10 @@
    "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
    "bytes": 13390
   },
+  "calls/sumbawadrossel.m4a": {
+   "sha256": "0a6faddf1d78594b3be9b97044b7b3711be96bc6bf76ee957ef9be69e7908b7e",
+   "bytes": 33128
+  },
   "calls/victoria-krontaube.webp": {
    "sha256": "0c1fdc8840957d1044b7d6c418540b74fdc36248f2dc6ff16e933bf122463b38",
    "bytes": 21208
@@ -493,8 +541,8 @@
    "bytes": 20139
   },
   "calls/magellanpinguin.m4a": {
-   "sha256": "145e947dc628c3155670534fbd773ce77fc035db686b6d3cfa1f807a612aa084",
-   "bytes": 24372
+   "sha256": "ec68f7cd41ead819faef00dbb3e4220fa1c078138c081091776866294f41a809",
+   "bytes": 23765
   },
   "calls/coscorobaschwan.webp": {
    "sha256": "b7e46fb2762947bb2d133d65195951dbeccb6157bb66d09ba1274b20e6de861d",
@@ -545,8 +593,8 @@
    "bytes": 25920
   },
   "calls/pfau.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/maskenkiebitz.webp": {
    "sha256": "112b044a4886142e8ec2d234df2c95651fb64f2c6446d1460a509ad09e4c3983",
@@ -559,6 +607,10 @@
   "calls/zwergotter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
    "bytes": 12636
+  },
+  "calls/gestreifter-baumsteiger.webp": {
+   "sha256": "a72c37d8c729a029d5d50e4a1bcff32288443401a1823140e4a2c4f8e740003d",
+   "bytes": 17732
   },
   "calls/sundheimer-huhn.webp": {
    "sha256": "026da0392b097fd3c9d209aca70c79f295e4b8863cd1514e6f86ff27bd015d5a",
@@ -575,6 +627,10 @@
   "calls/wiedehopf.m4a": {
    "sha256": "f696a0ca8fccc3407fb315fd9e0e1cc8c4ecb8e9a4f9421d7590e6faa2b5fd9a",
    "bytes": 25299
+  },
+  "calls/schrecklicher-pfeilgiftfrosch.m4a": {
+   "sha256": "f0c26af0ea8adef29297cca121311c94994879c831a4f40dafc920d55f2811df",
+   "bytes": 35325
   },
   "images/taxon-loriculus-galgulus.jpg": {
    "sha256": "cbce241d860223d29049af541d6634998422964639674a7003a66f9f6c2431ce",
@@ -8257,7 +8313,7 @@
   "features": 243,
   "viewpoints": 87,
   "images": 126,
-  "calls": 66,
+  "calls": 73,
   "animalLocations": 22,
   "catalogueEntries": 155,
   "audio": 1792
@@ -8270,7 +8326,7 @@
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review.",
   "The public A–Z catalogue also lists animals at the separate Tierpark Oberwald; these are flagged in presence records and not assigned to the Stadtgarten map."
  ],
- "updatedAt": "2026-12-31T07:48:30Z",
+ "updatedAt": "2026-12-31T11:30:25Z",
  "website": "https://zoo-karlsruhe.de/",
  "ticketShop": "https://zoo-karlsruhe.ticketfritz.de/"
 }

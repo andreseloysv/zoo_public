@@ -1,6 +1,6 @@
 {
  "id": "newquay",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Newquay Zoo",
   "en": "Newquay Zoo",
@@ -29,8 +29,8 @@
    "bytes": 20890
   },
   "species.json": {
-   "sha256": "ad37be708862a3f7c2b8ea3789c64ce52cd98523cad16283cd4d158959ad1776",
-   "bytes": 475210
+   "sha256": "0b8192e84ca1c265bf332db9b284e739f512fa7fb75469098846063114872646",
+   "bytes": 476920
   },
   "paths.geojson": {
    "sha256": "0b16bd2e80f539458b47c0ebd1fe7fdcfaa4bd2cb9cd8676e967358e978cc995",
@@ -55,6 +55,10 @@
   "calls/green-naped-pheasant-pigeon.webp": {
    "sha256": "311dfa051c772ba4bcbe966a26736b7dd14d135eecb4593d05bd78e3898d0e2c",
    "bytes": 23078
+  },
+  "calls/black-wildebeest.webp": {
+   "sha256": "32b91ca5c0051d989a9e0a067c4412378c5b6d94138045a6fdbacf1006590e0f",
+   "bytes": 25018
   },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
@@ -120,9 +124,13 @@
    "sha256": "ecfa770f6e78bd1d9c4691498808eef99045a1e45679468322d72bb55cf2511e",
    "bytes": 9848
   },
+  "calls/red-footed-tortoise.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
+  },
   "calls/white-cheeked-turaco.m4a": {
-   "sha256": "065b4a0c184a6e10a118818ce2d3ac720adad5d9ed53bd26f3e413c5d113a485",
-   "bytes": 38667
+   "sha256": "eab7fa3b121499f8880336769966dcc2fc9335b342af48f44d5328f3880055f4",
+   "bytes": 37781
   },
   "calls/coppery-titi-monkey.webp": {
    "sha256": "8662b431cd5de7f9491381f7fee803a65d65f4c9cfe94bc2800c20d2d7be6041",
@@ -147,6 +155,10 @@
   "calls/capybara.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
    "bytes": 21980
+  },
+  "calls/chestnut-backed-thrush.webp": {
+   "sha256": "26d22dc3fcef49c928bbd0a71d8f0230b91316559a70f4ae96b30a41e0960dd1",
+   "bytes": 11414
   },
   "calls/vasa-parrot.webp": {
    "sha256": "0435576d8002e76e71a306ee148423232b400b00971ef5e75a1f52d4ef52e891",
@@ -173,8 +185,8 @@
    "bytes": 20702
   },
   "calls/brahminy-starling.m4a": {
-   "sha256": "be15916527fb706476b8f349d1451889b5edaa8bab59ef4c1b0d287ae91db421",
-   "bytes": 12172
+   "sha256": "452be392ea3c5fbf39c5cc35b6af31388a58e1ae1e9cadfb5e53366162a76afe",
+   "bytes": 12275
   },
   "calls/humboldt-penguin.webp": {
    "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
@@ -260,6 +272,10 @@
    "sha256": "566b2e507f148a7d1a9681a8f15d3d126da6366b0127c12bc55df21a94c229bc",
    "bytes": 37844
   },
+  "calls/superb-fruit-dove.webp": {
+   "sha256": "5b5936f073afc1fc36a226b4e5e53c38f327e940cafa6270bbee740369cb666b",
+   "bytes": 13436
+  },
   "calls/hooded-merganser.m4a": {
    "sha256": "bfcfdd6c1e6a2c4a78948a06b0a9813fd6cc5357906bfa106b13bcb42be0a620",
    "bytes": 17094
@@ -280,6 +296,10 @@
    "sha256": "c0eaf2e5dc5fa30636b9bae79762453a52d9781d8a7ef4780f76a8c87b8b1e93",
    "bytes": 11126
   },
+  "calls/superb-fruit-dove.m4a": {
+   "sha256": "cb646977ae034bb7c824ee31ea8407124d65decbeee2b353691d299827e281a3",
+   "bytes": 30542
+  },
   "calls/blue-crowned-hanging-parrot.webp": {
    "sha256": "69bcb1c15e858554158e9972076eea6512923c3afaaf626735c1b6ffa6f431a1",
    "bytes": 11066
@@ -291,6 +311,18 @@
   "calls/red-panda.webp": {
    "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
    "bytes": 14228
+  },
+  "calls/red-footed-tortoise.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
+  },
+  "calls/black-wildebeest.m4a": {
+   "sha256": "f1944f40f262fde95f72872d7948d48b78171cc0797669424f3d4b88dd90dea0",
+   "bytes": 6524
+  },
+  "calls/chestnut-backed-thrush.m4a": {
+   "sha256": "0a6faddf1d78594b3be9b97044b7b3711be96bc6bf76ee957ef9be69e7908b7e",
+   "bytes": 33128
   },
   "calls/green-naped-pheasant-pigeon.m4a": {
    "sha256": "3e81a843f660239edcb33006af6ca5cae37b6af3c84cb8af8758357478ee65cd",
@@ -6077,7 +6109,7 @@
   "features": 59,
   "viewpoints": 52,
   "images": 75,
-  "calls": 31,
+  "calls": 35,
   "catalogueEntries": 105,
   "audio": 1368
  },
@@ -6088,7 +6120,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:47Z",
+ "updatedAt": "2026-12-31T11:30:33Z",
  "website": "https://www.newquayzoo.uk/",
  "ticketShop": "https://www.newquayzoo.uk/tickets"
 }

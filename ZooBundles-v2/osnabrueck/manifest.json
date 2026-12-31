@@ -1,6 +1,6 @@
 {
  "id": "osnabrueck",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Zoo Osnabrück",
   "en": "Zoo Osnabrück",
@@ -29,8 +29,8 @@
    "bytes": 67091
   },
   "species.json": {
-   "sha256": "e1c74e87a02b62b4b411e96acd9c2489a37e33569911ad70c5c5a465d3167d8e",
-   "bytes": 487340
+   "sha256": "58b96ab49a18c0c0c44a67ce5ad2a783281822b8075b9190501635f7098d4b46",
+   "bytes": 489561
   },
   "paths.geojson": {
    "sha256": "62c9d5c8278bb721f1076bf98055c45798c2f9fc553dba2a65bd9a7ff0df9f2e",
@@ -73,8 +73,12 @@
    "bytes": 22512
   },
   "calls/murmeltier.m4a": {
-   "sha256": "61824676e0a27df3386da0940baaa08e1dfcfcbbf6503de3b2c1f9fbcb3274b6",
-   "bytes": 36497
+   "sha256": "6ad0df44fd5d68e5d0e277d86e7b5fca8e44a96f8ebd89aa95bb8eeda39a7233",
+   "bytes": 36597
+  },
+  "calls/seehund.m4a": {
+   "sha256": "5074212bdf9f2062e226d94e1784a289d35ef3b875a03d92b5ae8dc903c8bc17",
+   "bytes": 27546
   },
   "calls/rentier.webp": {
    "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
@@ -83,6 +87,10 @@
   "calls/waldrapp.webp": {
    "sha256": "34c9d524f171daef57a6c86c0fec746d1756a73c4b808b6c5f4b892fc9018ae4",
    "bytes": 10094
+  },
+  "calls/grosser-kudu.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
   },
   "calls/bison.m4a": {
    "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
@@ -180,6 +188,10 @@
    "sha256": "00d1d81881440b5fad7e508926525efbd006fc929eb5c6d90fbaa2649bbbc144",
    "bytes": 14639
   },
+  "calls/ellipsenwasserbock.webp": {
+   "sha256": "2b2482f5289bee0474a552090ce8c776edd2e31bd0ee94ac2dcbd8366ae1aa81",
+   "bytes": 19898
+  },
   "calls/roter-panda-kleiner-panda.m4a": {
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
    "bytes": 26296
@@ -196,6 +208,10 @@
    "sha256": "0a2def9554de9611e48ee139b82d4832a0d829076e439814848a701b61a0ef4e",
    "bytes": 36263
   },
+  "calls/strauss.webp": {
+   "sha256": "a5112613846a0c9cb8428f99158ac57f3f016d050f1effcc9523bbc4ffbd5799",
+   "bytes": 17488
+  },
   "calls/pinguin-humboldt-pinguin.webp": {
    "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
    "bytes": 14144
@@ -205,8 +221,8 @@
    "bytes": 22545
   },
   "calls/chileflamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/capybara-wasserschwein.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
@@ -273,8 +289,8 @@
    "bytes": 37250
   },
   "calls/moenchsgeier.m4a": {
-   "sha256": "404fbf61a72afe161dc81b0e970fd90e34113f3f43fa3ab4f9b6012397399898",
-   "bytes": 20224
+   "sha256": "66ea75aa31cc337eefe3910ee6615860080434f96d8758df1ffcbe7f04a15def",
+   "bytes": 19628
   },
   "calls/asiatischer-elefant.m4a": {
    "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
@@ -319,6 +335,10 @@
   "calls/mona-meerkatze.m4a": {
    "sha256": "6f5063e7eff41cfbcdcfa066eff16e4603197ca2789e4c98ea3b092210f4b90d",
    "bytes": 11132
+  },
+  "calls/seehund.webp": {
+   "sha256": "493a9ffe9a66505e6ad5e4756f8cc3a18f66bdbfd3d03952dec5e66df7dcfa54",
+   "bytes": 14834
   },
   "calls/schimpanse.m4a": {
    "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
@@ -400,6 +420,10 @@
    "sha256": "5ce3ff05d314d38d0cfd4ed98beda58acd3d8accc162f78a85b6e024e1ba350e",
    "bytes": 26094
   },
+  "calls/ellipsenwasserbock.m4a": {
+   "sha256": "3aa40387bdb62f983d9658217a7fe675f3142f4e8bb85a096adc430b9f1cd4bc",
+   "bytes": 12184
+  },
   "calls/wuestenbussard-harris-hawk.m4a": {
    "sha256": "227d86a1c63795ab4cb050d460d600f23aa534497d874f254d163f6b4e45d17c",
    "bytes": 30474
@@ -412,9 +436,17 @@
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
    "bytes": 21528
   },
+  "calls/strauss.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/siamang.m4a": {
    "sha256": "b10c7d39295e3c45fd0f9aacd5219eec0da855dabbe895f8fbdc48857a95b3c3",
    "bytes": 37930
+  },
+  "calls/grosser-kudu.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
   },
   "images/taxon-cercopithecus-diana.jpg": {
    "sha256": "64950fbb0658a7b507b18c92b056665b1706d3f47a0f712d31cddaf3070bbd44",
@@ -5673,7 +5705,7 @@
   "features": 156,
   "viewpoints": 158,
   "images": 76,
-  "calls": 46,
+  "calls": 50,
   "animalLocations": 4,
   "catalogueEntries": 91,
   "audio": 1236
@@ -5685,7 +5717,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review."
  ],
- "updatedAt": "2026-12-31T07:48:23Z",
+ "updatedAt": "2026-12-31T11:30:40Z",
  "website": "https://www.zoo-osnabrueck.de/",
  "ticketShop": "https://shop.zoo-osnabrueck.de/"
 }

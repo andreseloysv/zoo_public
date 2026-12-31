@@ -1,6 +1,6 @@
 {
  "id": "paignton",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Paignton Zoo",
   "en": "Paignton Zoo",
@@ -29,8 +29,8 @@
    "bytes": 60332
   },
   "species.json": {
-   "sha256": "fb2b6093e27b9a86c02b9352339b391affb271c045fd0d4cb090dea44feaa674",
-   "bytes": 619609
+   "sha256": "e5fcb6bfd315dfbcb3d068b0f6f08e5db301df25529311936b1b1fb2fcec74b1",
+   "bytes": 622306
   },
   "paths.geojson": {
    "sha256": "fa1674d2f5d2e0611d61d7a86c11bde33e7548c72c24fbfa86ff020e9c29136d",
@@ -60,6 +60,10 @@
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
    "bytes": 26296
   },
+  "calls/douroucouli.webp": {
+   "sha256": "43a5fe692075726ae4498f480f5946948a947b03404a342778ba29e8cff79fd5",
+   "bytes": 23568
+  },
   "calls/african-lion.m4a": {
    "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
    "bytes": 27411
@@ -67,6 +71,14 @@
   "calls/pileated-gibbon.m4a": {
    "sha256": "bb4678e03c20bc66432868e0dcdfc7afa821f28b9c7357689e1a75ff094002f3",
    "bytes": 37809
+  },
+  "calls/bornean-orangutan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
+  },
+  "calls/sulawesi-crested-macaque.webp": {
+   "sha256": "042e0022ee551b1fde08e50279797d39b8a71f865a1b154c2856fb41109bdb2e",
+   "bytes": 15478
   },
   "calls/grant-s-zebra.m4a": {
    "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
@@ -103,6 +115,10 @@
   "calls/domestic-yak.webp": {
    "sha256": "5cac6fe7525a0ca81f3495dc5f6ce1f651cc5ddf8fda573054985cba9672cb41",
    "bytes": 14624
+  },
+  "calls/douroucouli.m4a": {
+   "sha256": "c72b7548ddf86b6853ecef94ecd4805eb5aa76113fc8561d98f9047455bdd0b2",
+   "bytes": 10989
   },
   "calls/nicobar-pigeon.m4a": {
    "sha256": "d84091f4965e20cc439fe6b1e4d7f327cf03a659956daee1ae32a872022a7c54",
@@ -172,6 +188,14 @@
    "sha256": "477e9bcb06f6248c25487887c8f769a5f7a9795b0179aef72fed179c21da8f08",
    "bytes": 34931
   },
+  "calls/red-footed-tortoise.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
+  },
+  "calls/bornean-orangutan.webp": {
+   "sha256": "c576305e2e00777d9481d0d004871eecef69a88641be317a0442dd9c9046667c",
+   "bytes": 16296
+  },
   "calls/sumatran-tiger.m4a": {
    "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
    "bytes": 18695
@@ -201,12 +225,12 @@
    "bytes": 26582
   },
   "calls/chattering-lory.m4a": {
-   "sha256": "a79b2c36d00e91ce698161076df7de298620c41bf1a88582801e1960af00bab7",
-   "bytes": 13637
+   "sha256": "da03f5ed61e763787acbc298df6768e3c02e6cc66c0860a1ffef5d2abbfea747",
+   "bytes": 13321
   },
   "calls/black-howler-monkey.m4a": {
-   "sha256": "f9317b755fddf19aaaed70e742e3c3698bc1d8fbe2459292d02eb00ff46e96df",
-   "bytes": 22658
+   "sha256": "2da492ccd68c6ca796b552312fd6225c9db6eb5e6d7e03ea390c767eaf01a162",
+   "bytes": 22461
   },
   "calls/pygmy-goat.webp": {
    "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
@@ -219,6 +243,10 @@
   "calls/scarlet-ibis.webp": {
    "sha256": "e22ce58698f6a12d26a6027d8bca5d17ba6a85b8506ef0498fd9051c2f65db94",
    "bytes": 18882
+  },
+  "calls/golden-poison-dart-frog.m4a": {
+   "sha256": "f0c26af0ea8adef29297cca121311c94994879c831a4f40dafc920d55f2811df",
+   "bytes": 35325
   },
   "calls/ring-tailed-lemur.m4a": {
    "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
@@ -235,6 +263,10 @@
   "calls/marabou-stork.m4a": {
    "sha256": "0872f0f0a635de555137bd006faafa7986b9564406f5254f464bcb62c19bafdc",
    "bytes": 29478
+  },
+  "calls/nubian-giraffe.webp": {
+   "sha256": "20dabd4fc286f145954f464f4801c6226cf8994dee65ccbc26d54079af3367a9",
+   "bytes": 23376
   },
   "calls/bactrian-camel.webp": {
    "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
@@ -260,6 +292,10 @@
    "sha256": "c8fa932d0acb34c547a3023f7399298150bd45a5c20dd19b25d58529531023cb",
    "bytes": 28118
   },
+  "calls/nubian-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
+  },
   "calls/emperor-tamarin.m4a": {
    "sha256": "b0fe586fca6eb792810e8636d80abe3ffee255e96158744c0fc572c28bc0c84b",
    "bytes": 29541
@@ -277,8 +313,12 @@
    "bytes": 26510
   },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
+  },
+  "calls/sulawesi-crested-macaque.m4a": {
+   "sha256": "f52e4717830e72431e5bf0fadc3efe657ffab54bc91bd345f0bb50f579bae2f9",
+   "bytes": 11706
   },
   "calls/black-crowned-crane.webp": {
    "sha256": "150a60b050bd3ef663bd302da0d80379084f068de1b806c59c793a924627e431",
@@ -316,6 +356,10 @@
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
    "bytes": 21528
   },
+  "calls/golden-poison-dart-frog.webp": {
+   "sha256": "7d4153d44bff5d91b18033047efd9a90af32924448d509fecf4b1ad5c6cc9437",
+   "bytes": 19802
+  },
   "calls/ring-tailed-lemur.webp": {
    "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
    "bytes": 15080
@@ -335,6 +379,10 @@
   "calls/red-panda.webp": {
    "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
    "bytes": 14228
+  },
+  "calls/red-footed-tortoise.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
   },
   "images/taxon-excidobates-mysteriosus.jpg": {
    "sha256": "af7f1baeb786b514e88aeffa1cab7486fc8e90befd21b3f159361292866acb8c",
@@ -7793,7 +7841,7 @@
   "features": 147,
   "viewpoints": 126,
   "images": 98,
-  "calls": 36,
+  "calls": 42,
   "catalogueEntries": 116,
   "audio": 1764
  },
@@ -7804,7 +7852,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:39Z",
+ "updatedAt": "2026-12-31T11:30:47Z",
  "website": "https://www.paigntonzoo.uk/",
  "ticketShop": "https://www.paigntonzoo.uk/tickets"
 }

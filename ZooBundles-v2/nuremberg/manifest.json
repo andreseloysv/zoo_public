@@ -1,6 +1,6 @@
 {
  "id": "nuremberg",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Tiergarten Nürnberg",
   "en": "Tiergarten Nürnberg",
@@ -29,8 +29,8 @@
    "bytes": 37696
   },
   "species.json": {
-   "sha256": "5002fe729446f34274daeccc5838915b25e56ec739d65bf525079a721468b904",
-   "bytes": 996014
+   "sha256": "6131c1129a24a84a72cf4cb7035cd27891e8dfc71f800e9caf4ef55bd125184b",
+   "bytes": 1001609
   },
   "paths.geojson": {
    "sha256": "a7051cb71e2b33f528a3a543d57c012abd4a78e39b4ec55548fbddc2c66ea0a9",
@@ -56,6 +56,10 @@
    "sha256": "0b2777d764e2f0dc88d10a64a8cedd295c3e297dc0b4584d5584247de2463c66",
    "bytes": 16234
   },
+  "calls/nagelmanati.m4a": {
+   "sha256": "42ad5f6210f7a89d57aab3366866ede56fb13360b1d1a22dbd17390215d88642",
+   "bytes": 12895
+  },
   "calls/tafelente.webp": {
    "sha256": "b79d7df51d40484e3d52296dde423817559db467d2be9be9be12c52d0f4d273d",
    "bytes": 18612
@@ -71,6 +75,10 @@
   "calls/sperbereule.webp": {
    "sha256": "fb4cd3c2ea5a94a9d6c2fcae8b88b7715424d7701ce510f3c4e79ac9a1e0a385",
    "bytes": 12466
+  },
+  "calls/baumhoehlen-kroetenlaubfrosch.webp": {
+   "sha256": "81af08d9b8ad8271775fee0b2e41f9c5dba849a267af3b996db9c7bb57006abf",
+   "bytes": 14218
   },
   "calls/meerschweinchen.webp": {
    "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
@@ -88,9 +96,17 @@
    "sha256": "85650411c0aec611549d2759bcc62dd61dc4733365dbd14cc05ecfcd6b4898e4",
    "bytes": 30496
   },
+  "calls/europaeische-sumpfschildkroete.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
+  "calls/seehund.m4a": {
+   "sha256": "5074212bdf9f2062e226d94e1784a289d35ef3b875a03d92b5ae8dc903c8bc17",
+   "bytes": 27546
+  },
   "calls/grosser-tuemmler.m4a": {
-   "sha256": "2ad069f62812229262228c9c1101b5743668205ee373f73e236148fb46efcd43",
-   "bytes": 11099
+   "sha256": "89bf3cfbc68a461108e42f4078136574cafc9280269e98674a0e3e037a01e668",
+   "bytes": 11088
   },
   "calls/waldrapp.webp": {
    "sha256": "34c9d524f171daef57a6c86c0fec746d1756a73c4b808b6c5f4b892fc9018ae4",
@@ -100,6 +116,10 @@
    "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
    "bytes": 25358
   },
+  "calls/manatee.webp": {
+   "sha256": "04caaed551f6f903dbbfbfa360a903804ab56e1902c15ff4d4bbfdc27eb3ac9b",
+   "bytes": 16266
+  },
   "calls/sperbereule.m4a": {
    "sha256": "1532cc8cd2953159876c028909bacbb897ab1be383c7192905ed44be043a7448",
    "bytes": 21436
@@ -108,13 +128,25 @@
    "sha256": "91cd26a186610805c769f8d23745521a81a597d06a53f22453087ba5d0d6ce2c",
    "bytes": 29019
   },
+  "calls/sibirisches-moschustier.m4a": {
+   "sha256": "bd310d98d15c8afaee16fe8879039ac7ca2433892076bb91203c19d07ad24c09",
+   "bytes": 11687
+  },
   "calls/boehmzebra.webp": {
    "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
    "bytes": 17536
   },
+  "calls/blauhalsstrauss.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/flachlandgorilla.m4a": {
    "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
    "bytes": 10827
+  },
+  "calls/europaeische-sumpfschildkroete.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
   },
   "calls/murmeltier-alpenmurmeltier.webp": {
    "sha256": "6f04be31e7641d2af43f7b19d319e1e31d831321afd11328b1f4266de5ab6032",
@@ -189,16 +221,16 @@
    "bytes": 37083
   },
   "calls/murmeltier-alpenmurmeltier.m4a": {
-   "sha256": "61824676e0a27df3386da0940baaa08e1dfcfcbbf6503de3b2c1f9fbcb3274b6",
-   "bytes": 36497
+   "sha256": "6ad0df44fd5d68e5d0e277d86e7b5fca8e44a96f8ebd89aa95bb8eeda39a7233",
+   "bytes": 36597
   },
   "calls/tafelente.m4a": {
    "sha256": "2d1fff368e40e5a2c309f3590f471e2a0ed3b4ee7c6a833b98dce5bb7fc0f887",
    "bytes": 26983
   },
   "calls/stockente.m4a": {
-   "sha256": "4763b7ff7780720df4009b335334596df91536fa8aa001869bb5add038822036",
-   "bytes": 27563
+   "sha256": "0369e5a3cbd463672c66f881d9d718323476a7589094c313c4fd01d84cd1c735",
+   "bytes": 27629
   },
   "calls/kormoran.webp": {
    "sha256": "6b1440af01854463c1ad2a42b9931fd183d9619d81f28a6cd9da866356c607d3",
@@ -239,6 +271,10 @@
   "calls/rosapelikan.m4a": {
    "sha256": "086c019260616a57abff6eea0a3772a1880909a04bc429f46f5f8ed060b5fef3",
    "bytes": 18956
+  },
+  "calls/manatee.m4a": {
+   "sha256": "42ad5f6210f7a89d57aab3366866ede56fb13360b1d1a22dbd17390215d88642",
+   "bytes": 12895
   },
   "calls/andenkondor.m4a": {
    "sha256": "bfbc405de1dc5ec608163193fe99b089eb395c4d7d760230c63a9820fdfedecc",
@@ -288,6 +324,10 @@
    "sha256": "c2a03207faace6465aaca4b1bc68aea332ccbb372f6fa845fe307112aa18ac07",
    "bytes": 21010
   },
+  "calls/reiherente.webp": {
+   "sha256": "7bf36033377b60891438dcf08832374d3e09f1ac93df20c9557d1daefa3feeb1",
+   "bytes": 15492
+  },
   "calls/alpaka.m4a": {
    "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
    "bytes": 25197
@@ -297,8 +337,12 @@
    "bytes": 22545
   },
   "calls/chileflamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
+  },
+  "calls/schrecklicher-pfeilgiftfrosch.webp": {
+   "sha256": "7d4153d44bff5d91b18033047efd9a90af32924448d509fecf4b1ad5c6cc9437",
+   "bytes": 19802
   },
   "calls/sibirischer-tiger.webp": {
    "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
@@ -324,6 +368,10 @@
    "sha256": "4df5f15e75802a18f01c17a8dc4a1328377784d0560074ea4909606eadd5f4c3",
    "bytes": 26609
   },
+  "calls/baumhoehlen-kroetenlaubfrosch.m4a": {
+   "sha256": "1526b92ad272f75b80009e91d7e10f96cd39b1afdcbda17e0087268171d4a327",
+   "bytes": 33894
+  },
   "calls/erdmaennchen.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
@@ -333,8 +381,8 @@
    "bytes": 26510
   },
   "calls/felsentaube.m4a": {
-   "sha256": "04276c5e3f4e68764e5e24390c57fa8343bc94aa7b6de764c421d947d4e1a4c7",
-   "bytes": 36338
+   "sha256": "c333375e1a6fd59f079f96476e828da419f33563ea84f6ba0627c3b8986a1c55",
+   "bytes": 36542
   },
   "calls/sibirischer-tiger.m4a": {
    "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
@@ -347,6 +395,10 @@
   "calls/mandschurenkranich.m4a": {
    "sha256": "c8fa932d0acb34c547a3023f7399298150bd45a5c20dd19b25d58529531023cb",
    "bytes": 28118
+  },
+  "calls/sibirisches-moschustier.webp": {
+   "sha256": "3e2ac0446d628fc079a2f2967cf6a19f6b2c3b968fa755e9f1882f15dc62f9bf",
+   "bytes": 16166
   },
   "calls/zwergziege.m4a": {
    "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
@@ -361,8 +413,8 @@
    "bytes": 14144
   },
   "calls/kormoran.m4a": {
-   "sha256": "4ab0e9c8c2c6cbd3330f3d519dd9aa7607225d90f7fd0c164b1e8f11bc1f1862",
-   "bytes": 21065
+   "sha256": "e6d62fa082bf569fb3699296b9a1fa871f0853a2823cab540b970c44d4bfb388",
+   "bytes": 20918
   },
   "calls/helmperlhuhn.webp": {
    "sha256": "b6865270ffe903571fd21bdc4004a55f9f1deb047f6db1b1ba38c53959fba758",
@@ -408,6 +460,10 @@
    "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
    "bytes": 37770
   },
+  "calls/seehund.webp": {
+   "sha256": "493a9ffe9a66505e6ad5e4756f8cc3a18f66bdbfd3d03952dec5e66df7dcfa54",
+   "bytes": 14834
+  },
   "calls/oestlicher-kronenkranich.m4a": {
    "sha256": "3aba7d951c9189514dcddcaac9a65ea9ff476e9a874a6f7a3eef93916991e27b",
    "bytes": 34101
@@ -431,6 +487,10 @@
   "calls/naschvogel-tuerkis-naschvogel.webp": {
    "sha256": "29c2d94990ff91c14cc6cd78fa5ab17407c0c5ddc8bfe4fea7a28431071b98d0",
    "bytes": 15020
+  },
+  "calls/blauhalsstrauss.webp": {
+   "sha256": "a5112613846a0c9cb8428f99158ac57f3f016d050f1effcc9523bbc4ffbd5799",
+   "bytes": 17488
   },
   "calls/kaffernbueffel.m4a": {
    "sha256": "4ecefc150f992e4518ff503c82ac240bde8041facdc3570344870382e38cbc78",
@@ -512,6 +572,10 @@
    "sha256": "a778b06f2f455e80e5b6bbe55678b5ddfa13cb66cc7f858435f6d136a403dec2",
    "bytes": 24664
   },
+  "calls/elenantilope.m4a": {
+   "sha256": "c80991521f074185ef3feea35bf7a0a6f46db9648a8f6a9c9afabdce6a103743",
+   "bytes": 21192
+  },
   "calls/europaeischer-biber.webp": {
    "sha256": "539b22d9adc5f65149eed314f0faeda22006c62bc276a93b1fedbd79928297fe",
    "bytes": 13738
@@ -519,6 +583,10 @@
   "calls/roter-flamingo.webp": {
    "sha256": "ea492ab1e4f49775694a8a2fa609e2925b67e7e073f0e9397deb18fa45a31739",
    "bytes": 12432
+  },
+  "calls/reiherente.m4a": {
+   "sha256": "668f354f971a3f216012d70d41229beddc8d3d0671f828b20ee004fc2d37dbff",
+   "bytes": 32212
   },
   "calls/alpensteinbock.m4a": {
    "sha256": "c77680dbeaecd6a920b29eb9855f9c893adeb9c9458131036fac173e105436d3",
@@ -541,24 +609,44 @@
    "bytes": 14034
   },
   "calls/rotohrbuelbuel.m4a": {
-   "sha256": "7d7f22933ec523a5a42511125dfa92628a18715f97776017616d0a5f64ffa52e",
-   "bytes": 33077
+   "sha256": "b5abf7e7519c0c3da4e8223abee0849818c6d52bc5560229e14ac0350425e069",
+   "bytes": 32939
+  },
+  "calls/sphinx-pavian.m4a": {
+   "sha256": "39044f5eb4a9e3840be1e3c1254551462e1c0e507649b698307d159adeb75ae2",
+   "bytes": 13371
+  },
+  "calls/elenantilope.webp": {
+   "sha256": "1207f469560a97da84730097c35255fb2d1d81b061387f498baf23ab9f2d1bb6",
+   "bytes": 18562
   },
   "calls/trampeltier-zweihoeckriges-kamel.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
    "bytes": 21528
+  },
+  "calls/nagelmanati.webp": {
+   "sha256": "04caaed551f6f903dbbfbfa360a903804ab56e1902c15ff4d4bbfdc27eb3ac9b",
+   "bytes": 16266
+  },
+  "calls/sphinx-pavian.webp": {
+   "sha256": "cc3f61dc8d515b0d56233a554e2faa5dc3b4fdf1779e3c84aea48a69ba5875dc",
+   "bytes": 20180
   },
   "calls/przewalski-pferd.m4a": {
    "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
    "bytes": 9698
   },
   "calls/schwarzstorch.m4a": {
-   "sha256": "ad74f9547701ef50be14e0e5822140caf0a698cba7c30a33101f720dd5c8bd8e",
-   "bytes": 21209
+   "sha256": "d125dce0bb98a87a9a080e17c854e7fe62d7ad4eb1e42fbe31f0804c8c086da4",
+   "bytes": 20455
   },
   "calls/guanako.m4a": {
    "sha256": "24d6e517c0aae2950f524cf4a7da96c283d6694bf2a2e6d02963377d27998ed2",
    "bytes": 37065
+  },
+  "calls/schrecklicher-pfeilgiftfrosch.m4a": {
+   "sha256": "f0c26af0ea8adef29297cca121311c94994879c831a4f40dafc920d55f2811df",
+   "bytes": 35325
   },
   "images/taxon-rhinoceros-unicornis.jpg": {
    "sha256": "667e496ace4cb65d6988e453b637b95fe8472c64c1f06ead435fac40f3e379cd",
@@ -10001,7 +10089,7 @@
   "features": 133,
   "viewpoints": 246,
   "images": 152,
-  "calls": 64,
+  "calls": 75,
   "animalLocations": 0,
   "catalogueEntries": 292,
   "audio": 2209
@@ -10014,7 +10102,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:22Z",
+ "updatedAt": "2026-12-31T11:30:46Z",
  "website": "https://tiergarten.nuernberg.de/",
  "ticketShop": "https://tiergarten-nuernberg.ticketfritz.de/"
 }

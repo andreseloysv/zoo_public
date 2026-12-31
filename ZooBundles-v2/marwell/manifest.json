@@ -1,6 +1,6 @@
 {
  "id": "marwell",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Marwell Zoo",
   "en": "Marwell Zoo",
@@ -29,8 +29,8 @@
    "bytes": 72239
   },
   "species.json": {
-   "sha256": "65513bce31a076ea45ff3f42ae70d0eac52361fd8f4ff07c5cf3352a1ffe845e",
-   "bytes": 440074
+   "sha256": "8eb8d40e6104be8152ff5a3ffa541a0fed92e11d84d3b5177af3c616122eadff",
+   "bytes": 441024
   },
   "paths.geojson": {
    "sha256": "fca2091874de299c74c6b43b2bb8cf85acd0477db3e86f7cf05d944673a4ca6b",
@@ -80,6 +80,10 @@
    "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
    "bytes": 9698
   },
+  "calls/sclaters-crowned-pigeon.webp": {
+   "sha256": "4a87ef369f1403a15091381472ffe7a36ada13e03e3106df0db0686244c7bd2d",
+   "bytes": 10348
+  },
   "calls/greater-flamingo.m4a": {
    "sha256": "0eb36888017aba0ce3ada3240ef0cdcaecfbf62d69dfb29d873652bdf445c0b1",
    "bytes": 27913
@@ -107,6 +111,10 @@
   "calls/meerkat.webp": {
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
    "bytes": 18982
+  },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/przewalskis-horse.webp": {
    "sha256": "fc0262d7d71e015b4c2c6a6fb58bf3863cb13863e6f0953ce0b0a3e6a066803e",
@@ -148,6 +156,10 @@
    "sha256": "f4b7ac9543bdd562e1aa5496634d08d973c34637f7c1dddc636756cff55e4b54",
    "bytes": 37165
   },
+  "calls/sclaters-crowned-pigeon.m4a": {
+   "sha256": "bb8ab917db77f82eeed67484bcdec2f6ed26ba55e1838ed72529a0a6156d284f",
+   "bytes": 32729
+  },
   "calls/serval.webp": {
    "sha256": "32eff3e64573f56223491abbdc2a01467c5e6518993a68da687f6413a8ac7c14",
    "bytes": 27714
@@ -175,6 +187,10 @@
   "calls/meerkat.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
+  },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/white-rhino.webp": {
    "sha256": "562d9fc5d2eefd3a245adc17b4775fb71982a72380d20804b98ae27cfd02d54e",
@@ -5561,7 +5577,7 @@
   "features": 155,
   "viewpoints": 49,
   "images": 70,
-  "calls": 23,
+  "calls": 25,
   "catalogueEntries": 92,
   "audio": 1260
  },
@@ -5572,7 +5588,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:39Z",
+ "updatedAt": "2026-12-31T11:30:24Z",
  "website": "https://www.marwell.org.uk/",
  "ticketShop": null
 }

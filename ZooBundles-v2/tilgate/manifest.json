@@ -1,6 +1,6 @@
 {
  "id": "tilgate",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Tilgate Zoo",
   "en": "Tilgate Zoo",
@@ -29,8 +29,8 @@
    "bytes": 34978
   },
   "species.json": {
-   "sha256": "9d2c04ac6975c4acf5106135aa347bdd5ef813cb0d6b45f22a283cd25cdccf6e",
-   "bytes": 134101
+   "sha256": "d41daafaa4baccb54ddf6532f46d363649e09f3d3ce64a5b94f7c7b583842670",
+   "bytes": 134485
   },
   "paths.geojson": {
    "sha256": "32dcaaff119219f3e635567d37fcc224d254c380d15735350a119e2aace45743",
@@ -59,6 +59,10 @@
   "calls/barn-owl.webp": {
    "sha256": "b4a186fc414af26c6468066d6915427df287a88a97c7aa4303289d2c0d2f93c2",
    "bytes": 19210
+  },
+  "calls/little-egret.webp": {
+   "sha256": "26bcaecbee098bacc8e957e2d5799abab19069d9db03049ddcdd014e5e2c57a9",
+   "bytes": 12300
   },
   "calls/naked-mole-rat.webp": {
    "sha256": "ef47e723b34d71175d5aa4bb4ed5b1f765394294720c8c8317f68599093cbbbb",
@@ -163,6 +167,10 @@
   "calls/madagascar-hissing-cockroach.m4a": {
    "sha256": "4df5f15e75802a18f01c17a8dc4a1328377784d0560074ea4909606eadd5f4c3",
    "bytes": 26609
+  },
+  "calls/little-egret.m4a": {
+   "sha256": "21d86fc25a6d0f5af8ca01ae8b812e12fb9eb5546d60c50fda62021cc6936324",
+   "bytes": 29239
   },
   "calls/alpaca.m4a": {
    "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
@@ -1781,7 +1789,7 @@
   "features": 80,
   "viewpoints": 39,
   "images": 21,
-  "calls": 16,
+  "calls": 17,
   "catalogueEntries": 31,
   "audio": 378
  },
@@ -1792,7 +1800,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:46Z",
+ "updatedAt": "2026-12-31T11:30:48Z",
  "website": "https://tilgatezoo.co.uk/",
  "ticketShop": "https://my.crawley.gov.uk/service/tilgate_zoo_entry"
 }

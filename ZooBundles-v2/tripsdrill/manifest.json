@@ -1,6 +1,6 @@
 {
  "id": "tripsdrill",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Wildparadies Tripsdrill",
   "en": "Wildparadies Tripsdrill",
@@ -29,8 +29,8 @@
    "bytes": 19210
   },
   "species.json": {
-   "sha256": "2e78afa1f1d6eca463595c57ae0421bdb1a4461143076f15a4c08a7864b638d1",
-   "bytes": 282157
+   "sha256": "a14ab6680585cfadd4bb9860601c248033ea8c84b72ae2ed772a997934a811a1",
+   "bytes": 282959
   },
   "paths.geojson": {
    "sha256": "4af1917890ad5d2b98bb1641ecb6b048a00e80e235016cdf6d45640aec73c87d",
@@ -72,6 +72,14 @@
    "sha256": "767536ccde073c921c7516637ca95444a664f58a4f4dc08c92bb578575e48374",
    "bytes": 23026
   },
+  "calls/europaeische-sumpfschildkroete.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
+  "calls/europaeischer-dachs.m4a": {
+   "sha256": "61b05fe131f45bcb89dc971594ac480362b1a64ee1c93359760f2b48b03fef42",
+   "bytes": 17483
+  },
   "calls/waldrapp.webp": {
    "sha256": "34c9d524f171daef57a6c86c0fec746d1756a73c4b808b6c5f4b892fc9018ae4",
    "bytes": 10094
@@ -91,6 +99,10 @@
   "calls/europaeischer-wolf.webp": {
    "sha256": "b7116a8b33ae49b2fcc63548a0691705c4bc54cb7dbc823f896b363f55d60f09",
    "bytes": 22378
+  },
+  "calls/europaeische-sumpfschildkroete.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
   },
   "calls/braunbaer.m4a": {
    "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
@@ -181,8 +193,8 @@
    "bytes": 14968
   },
   "calls/honigbiene.m4a": {
-   "sha256": "b506981da037a975498bf3911cb4fd4e16194f34ee0d1970eb83dc5a8feab7f7",
-   "bytes": 34212
+   "sha256": "df747836810e0c9d64ea56e14abdad62764800d233689234ac345f94da810bfe",
+   "bytes": 34324
   },
   "calls/alpaka.webp": {
    "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
@@ -217,8 +229,8 @@
    "bytes": 19998
   },
   "calls/moenchsgeier.m4a": {
-   "sha256": "404fbf61a72afe161dc81b0e970fd90e34113f3f43fa3ab4f9b6012397399898",
-   "bytes": 20224
+   "sha256": "66ea75aa31cc337eefe3910ee6615860080434f96d8758df1ffcbe7f04a15def",
+   "bytes": 19628
   },
   "calls/zwergziege.m4a": {
    "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
@@ -251,6 +263,10 @@
   "calls/schnee-eule.webp": {
    "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
    "bytes": 16132
+  },
+  "calls/europaeischer-dachs.webp": {
+   "sha256": "6716d8f52266c6755552ea2b1865161a64ea7f16bffeaa0a6e24446057074afe",
+   "bytes": 15776
   },
   "calls/nachtreiher.webp": {
    "sha256": "31dd5fd40cfa8a809632c3c757fd9899799bb7491e9fc359206a08ce517bedfd",
@@ -305,8 +321,8 @@
    "bytes": 16936
   },
   "calls/koenigsrauhfussbussard.m4a": {
-   "sha256": "1995025a3426ce8bd4d598b70d3f07a5922786154d88bb84cc57c8e4def97c31",
-   "bytes": 28103
+   "sha256": "3fc614c1edcf70a624a0d3fecb59b905d234ca4fcd784d2c843f101f145defa6",
+   "bytes": 18345
   },
   "calls/wuestenbussard.m4a": {
    "sha256": "227d86a1c63795ab4cb050d460d600f23aa534497d874f254d163f6b4e45d17c",
@@ -317,16 +333,16 @@
    "bytes": 26761
   },
   "calls/schwarzstorch.m4a": {
-   "sha256": "ad74f9547701ef50be14e0e5822140caf0a698cba7c30a33101f720dd5c8bd8e",
-   "bytes": 21209
+   "sha256": "d125dce0bb98a87a9a080e17c854e7fe62d7ad4eb1e42fbe31f0804c8c086da4",
+   "bytes": 20455
   },
   "calls/auerochse-rueckzuechtung.m4a": {
    "sha256": "d65d57afca30b6de892a5158e26b2683c17bf9c53e7836d859afad14aa0ba1f8",
    "bytes": 36892
   },
   "calls/wildschwein.m4a": {
-   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
-   "bytes": 29668
+   "sha256": "48d5742ca767948f15076e831a4ba8a258fe064191fe41c0573faaa3f22a345e",
+   "bytes": 29463
   },
   "images/taxon-lynx-lynx.jpg": {
    "sha256": "0da57a19518d4b3b2661df8f50c618f0f3946148c59d860dc3839a398a84976c",
@@ -3253,7 +3269,7 @@
   "features": 59,
   "viewpoints": 73,
   "images": 43,
-  "calls": 35,
+  "calls": 37,
   "animalLocations": 0,
   "catalogueEntries": 58,
   "audio": 687
@@ -3266,7 +3282,7 @@
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review.",
   "This bundle covers Wildparadies Tripsdrill only. The neighbouring Erlebnispark amusement park is not part of the zoo boundary."
  ],
- "updatedAt": "2026-12-31T07:48:25Z",
+ "updatedAt": "2026-12-31T11:30:53Z",
  "website": "https://tripsdrill.de/de/wildparadies/",
  "ticketShop": "https://tripsdrill.de/de/informationen/tickets-gutscheine/tickets"
 }

@@ -1,6 +1,6 @@
 {
  "id": "monkey-world",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Monkey World",
   "en": "Monkey World",
@@ -29,8 +29,8 @@
    "bytes": 21435
   },
   "species.json": {
-   "sha256": "b4f4ee676e1f2c6bfe4b3b30904907d1916cbd1d9a6ab9ddc2757e03fd039cf4",
-   "bytes": 69524
+   "sha256": "7a8fcabb6933e9b8915129c6caf18d29b7d7456138df26de8455f46957bf3e58",
+   "bytes": 70560
   },
   "paths.geojson": {
    "sha256": "20847822205bdb9da982a8e45ec97b4fae80c128a9a31bdd736a512e190ef84f",
@@ -48,6 +48,10 @@
    "sha256": "bfd6b4a52092e7ddd46beb58e2286fbbbf73d16677e970556bc310cb51b722c7",
    "bytes": 12410
   },
+  "calls/bornean-orangutan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
+  },
   "calls/lar-gibbon.webp": {
    "sha256": "ee784ad453df7edab44222cc2836f538f794f8d24542da9e5200e1b0451acc92",
    "bytes": 11024
@@ -63,6 +67,18 @@
   "calls/chimpanzee.m4a": {
    "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
    "bytes": 37770
+  },
+  "calls/sumatran-orangutan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
+  },
+  "calls/bornean-orangutan.webp": {
+   "sha256": "c576305e2e00777d9481d0d004871eecef69a88641be317a0442dd9c9046667c",
+   "bytes": 16296
+  },
+  "calls/sumatran-orangutan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
   },
   "calls/ring-tailed-lemur.m4a": {
    "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
@@ -933,7 +949,7 @@
   "features": 47,
   "viewpoints": 44,
   "images": 11,
-  "calls": 5,
+  "calls": 7,
   "catalogueEntries": 20,
   "audio": 198
  },
@@ -944,7 +960,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:47Z",
+ "updatedAt": "2026-12-31T11:30:20Z",
  "website": "https://www.monkeyworld.org/",
  "ticketShop": "https://monkeyworld.org/book-tickets/"
 }

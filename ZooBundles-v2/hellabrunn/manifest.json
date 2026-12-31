@@ -1,6 +1,6 @@
 {
  "id": "hellabrunn",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Tierpark Hellabrunn",
   "en": "Hellabrunn Zoo",
@@ -29,8 +29,8 @@
    "bytes": 85248
   },
   "species.json": {
-   "sha256": "416681a6a6cd15be42db8bd3ea0e316eb5ec7379fa4da532e49434672b91d2c1",
-   "bytes": 1081814
+   "sha256": "5710d3972184d11f873c6bd8ce189a657e072e5579fb5c3e5ea30a70e2f8d62a",
+   "bytes": 1085394
   },
   "paths.geojson": {
    "sha256": "393eabf71ceaab25e2fb0b82d999f3ecb41315a64fadfb1fd6546a651ce8da0e",
@@ -49,8 +49,8 @@
    "bytes": 62805
   },
   "calls/black-stork.m4a": {
-   "sha256": "ad74f9547701ef50be14e0e5822140caf0a698cba7c30a33101f720dd5c8bd8e",
-   "bytes": 21209
+   "sha256": "d125dce0bb98a87a9a080e17c854e7fe62d7ad4eb1e42fbe31f0804c8c086da4",
+   "bytes": 20455
   },
   "calls/taxon-bos-primigenius-taurus-murnau-werdenfelser-rind.m4a": {
    "sha256": "d65d57afca30b6de892a5158e26b2683c17bf9c53e7836d859afad14aa0ba1f8",
@@ -73,16 +73,24 @@
    "bytes": 29772
   },
   "calls/taxon-anas-bahamensis.m4a": {
-   "sha256": "58cb11e48fe12fd1eed299e82973a0b045e5a4d04f5f38067daa4eb85bad7ba6",
-   "bytes": 36121
+   "sha256": "92facae2bce88591e5008ed17d3b59a6ff052001b9ab20c794e71ad3111cf9b1",
+   "bytes": 36064
   },
   "calls/taxon-rhyticeros-plicatus.m4a": {
    "sha256": "566b2e507f148a7d1a9681a8f15d3d126da6366b0127c12bc55df21a94c229bc",
    "bytes": 37844
   },
+  "calls/taxon-struthio-camelus-australis.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/taxon-tadorna-tadorna.m4a": {
    "sha256": "de21edd26f8b60af03816ab3261fcd2abb929991133343d30f9305c2bbbd3e9c",
    "bytes": 18781
+  },
+  "calls/taxon-emys-orbicularis.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
   },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
@@ -196,6 +204,10 @@
    "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
    "bytes": 20139
   },
+  "calls/taxon-struthio-camelus-australis.webp": {
+   "sha256": "a5112613846a0c9cb8428f99158ac57f3f016d050f1effcc9523bbc4ffbd5799",
+   "bytes": 17488
+  },
   "calls/taxon-bos-primigenius-taurus-auerochsen-rueckzuechtung.webp": {
    "sha256": "9ef46985a8cf2060ee8d253198d1ade78c53a92d9dfe0149e4f507d558344c29",
    "bytes": 20000
@@ -212,6 +224,10 @@
    "sha256": "6bf78f1e1f207ca457671ab264ca1c834b19f83ecbfb9d8cb8876dc4b391b81a",
    "bytes": 11334
   },
+  "calls/taxon-spatula-clypeata.m4a": {
+   "sha256": "29aeac8519468735f6d7672d29ceb51f4009ac702c232bab746a8db7cb70b187",
+   "bytes": 26385
+  },
   "calls/taxon-aptenodytes-patagonicus.m4a": {
    "sha256": "8ee292f923ec17081475a4f14b549e395edef2dd08d698b8c3eef6f275b68c83",
    "bytes": 32846
@@ -225,8 +241,8 @@
    "bytes": 19073
   },
   "calls/taxon-lorius-garrulus.m4a": {
-   "sha256": "a79b2c36d00e91ce698161076df7de298620c41bf1a88582801e1960af00bab7",
-   "bytes": 13637
+   "sha256": "da03f5ed61e763787acbc298df6768e3c02e6cc66c0860a1ffef5d2abbfea747",
+   "bytes": 13321
   },
   "calls/taxon-ara-ararauna.m4a": {
    "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
@@ -277,8 +293,8 @@
    "bytes": 11114
   },
   "calls/western-honey-bee.m4a": {
-   "sha256": "b506981da037a975498bf3911cb4fd4e16194f34ee0d1970eb83dc5a8feab7f7",
-   "bytes": 34212
+   "sha256": "df747836810e0c9d64ea56e14abdad62764800d233689234ac345f94da810bfe",
+   "bytes": 34324
   },
   "calls/taxon-lophodytes-cucullatus.m4a": {
    "sha256": "bfcfdd6c1e6a2c4a78948a06b0a9813fd6cc5357906bfa106b13bcb42be0a620",
@@ -291,6 +307,10 @@
   "calls/northern-bald-ibis.m4a": {
    "sha256": "605f77055b353a1cab1eba5be26e1883384bc388b65682889462bde644b5b2c1",
    "bytes": 24802
+  },
+  "calls/taxon-bucephala-clangula.m4a": {
+   "sha256": "32aaf3a66926c0bb3ba8af61dac1f17a768ec8972c795517bebe25ce393a7ea0",
+   "bytes": 15887
   },
   "calls/taxon-capra-aegagrus-hircus-girgentanaziege.webp": {
    "sha256": "153815d2dd311fc8ed012308ff5349edbba1efac489662f3aa534d015163413e",
@@ -360,6 +380,14 @@
    "sha256": "e423ec0f22992785d6301fac4e38c1114bc140a2e5435b9e28abe1fb611c0073",
    "bytes": 21750
   },
+  "calls/sumatran-orangutan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
+  },
+  "calls/taxon-geokichla-dohertyi.webp": {
+   "sha256": "26d22dc3fcef49c928bbd0a71d8f0230b91316559a70f4ae96b30a41e0960dd1",
+   "bytes": 11414
+  },
   "calls/asian-elephant.m4a": {
    "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
    "bytes": 17900
@@ -388,6 +416,10 @@
    "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
    "bytes": 37770
   },
+  "calls/taxon-phyllobates-terribilis.m4a": {
+   "sha256": "f0c26af0ea8adef29297cca121311c94994879c831a4f40dafc920d55f2811df",
+   "bytes": 35325
+  },
   "calls/taxon-capra-aegagrus-hircus-bulgarische-langhaarziege.webp": {
    "sha256": "9272f0cbeed6ccadf6bf11bc04149c41c3c87fefac8f0bccf29052b840dfbe94",
    "bytes": 13452
@@ -403,6 +435,14 @@
   "calls/taxon-oryctolagus-cuniculus-dom-marderkaninchen.m4a": {
    "sha256": "b3a6cc7ba98518bd4bf4bd1a4155b50e48eb89020cb4164c32372401ce10cb68",
    "bytes": 23489
+  },
+  "calls/taxon-geokichla-dohertyi.m4a": {
+   "sha256": "0a6faddf1d78594b3be9b97044b7b3711be96bc6bf76ee957ef9be69e7908b7e",
+   "bytes": 33128
+  },
+  "calls/taxon-phyllobates-terribilis.webp": {
+   "sha256": "7d4153d44bff5d91b18033047efd9a90af32924448d509fecf4b1ad5c6cc9437",
+   "bytes": 19802
   },
   "calls/taxon-gallus-gallus-dom-augsburger-huhn.m4a": {
    "sha256": "3428416e79f4f6f143c1711831df4febfe449964eb9ef96c02ef14508720fafd",
@@ -435,6 +475,10 @@
   "calls/taxon-chenonetta-jubata.webp": {
    "sha256": "31002c4837be1cdde4f592d44d349557f63e5b8d42422db60c00fd508dcf9a96",
    "bytes": 17324
+  },
+  "calls/taxon-emys-orbicularis.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
   },
   "calls/taxon-capra-ibex.webp": {
    "sha256": "4706e5dbeb9294d7e284e82e817cec1f909377c94f75fcc776f123ffad06777b",
@@ -472,6 +516,10 @@
    "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
    "bytes": 25358
   },
+  "calls/taxon-spatula-clypeata.webp": {
+   "sha256": "68b2a2f043dd394c3e8b072e0cbfecd3970f30e5dd5a8ede29d73158e7b4d0ec",
+   "bytes": 14894
+  },
   "calls/taxon-lorius-domicella.m4a": {
    "sha256": "195db6ac400da35b967e076da7f0d0f99a3f84b31c17a4776736ceca9df3f224",
    "bytes": 15242
@@ -503,6 +551,10 @@
   "calls/raccoon.webp": {
    "sha256": "7c418b4f676793e464c30c1083a5e1be17706cec6d952e909714f7ad2ba57031",
    "bytes": 18652
+  },
+  "calls/sumatran-orangutan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
   },
   "calls/taxon-oryctolagus-cuniculus-dom-marderkaninchen.webp": {
    "sha256": "684df5475cb796db8106a8f2c1ebd20bdd14042144bcda014cd303db6864c7b2",
@@ -545,8 +597,8 @@
    "bytes": 10094
   },
   "calls/taxon-mareca-penelope.m4a": {
-   "sha256": "4fb61c84ca35a8307c120165d40628fb8697b60073c8336055835284e2c7c186",
-   "bytes": 11127
+   "sha256": "a226ca3f344fe8300772e173e38d033a3e9bf23ab5ef0401ea546d70a65d30a6",
+   "bytes": 11232
   },
   "calls/taxon-rupicapra-rupicapra.m4a": {
    "sha256": "4644def30476c6fd57934aac8d08c30f3b24f4a2f25ec0e5c7611e2397972d9e",
@@ -555,6 +607,10 @@
   "calls/bali-myna.m4a": {
    "sha256": "088f2f42c6e9b1bae0b493c824a398b6937c4ad2fb5e88712ac711864870ee7c",
    "bytes": 11128
+  },
+  "calls/taxon-tragelaphus-strepsiceros.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
   },
   "calls/alpaca.webp": {
    "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
@@ -656,6 +712,10 @@
    "sha256": "bd3e294f93b90e621d1d7a2f5966f439ffb5cf874c5ab1167debb1f17e443b9e",
    "bytes": 18278
   },
+  "calls/taxon-bucephala-clangula.webp": {
+   "sha256": "049381778d7ba60de65a009487a8c33634b2e2d0cade969cec4befafa710af19",
+   "bytes": 16378
+  },
   "calls/taxon-alces-alces-alces.m4a": {
    "sha256": "9906d8c6ea5a063c2869a0dd330ddf219524aadfadc12561c441a95c3e43a1c4",
    "bytes": 14093
@@ -729,8 +789,8 @@
    "bytes": 25197
   },
   "calls/taxon-muntiacus-reevesi.m4a": {
-   "sha256": "68efb7db4093dd6527ef38e87f9e0147460db211ea115804cbecbaa872368767",
-   "bytes": 11681
+   "sha256": "e89a9f8905a3464c66a165b1af1a887aac7476a12c801b846ca9d582998c80a8",
+   "bytes": 11648
   },
   "calls/great-white-pelican.webp": {
    "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
@@ -749,8 +809,8 @@
    "bytes": 21528
   },
   "calls/taxon-sus-scrofa-dom-kunekune.m4a": {
-   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
-   "bytes": 29668
+   "sha256": "48d5742ca767948f15076e831a4ba8a258fe064191fe41c0573faaa3f22a345e",
+   "bytes": 29463
   },
   "calls/taxon-urocissa-erythroryncha.m4a": {
    "sha256": "465c1250c6f0eb4d81c174fc04938eb48e489ac7cf825cccd83ed98a812948df",
@@ -811,6 +871,10 @@
   "calls/taxon-ciconia-ciconia.m4a": {
    "sha256": "7d48bf2bcdb1214b1683006ef6fc2d3d0966b9b9d5e3780e0a02f09f3566ad58",
    "bytes": 26710
+  },
+  "calls/taxon-tragelaphus-strepsiceros.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
   },
   "calls/taxon-bos-mutus-grunniens.webp": {
    "sha256": "5cac6fe7525a0ca81f3495dc5f6ce1f651cc5ddf8fda573054985cba9672cb41",
@@ -12081,7 +12145,7 @@
   "features": 185,
   "viewpoints": 224,
   "images": 174,
-  "calls": 96,
+  "calls": 104,
   "animalLocations": 0,
   "catalogueEntries": 175,
   "audio": 2640
@@ -12095,7 +12159,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:11Z",
+ "updatedAt": "2026-12-31T11:30:18Z",
  "website": "https://www.hellabrunn.de/",
  "ticketShop": "https://hellabrunn.ticketfritz.de/"
 }

@@ -1,6 +1,6 @@
 {
  "id": "blair-drummond",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Blair Drummond Safaripark",
   "en": "Blair Drummond Safari Park",
@@ -29,8 +29,8 @@
    "bytes": 58707
   },
   "species.json": {
-   "sha256": "ab289a08049e961bcb2064bf2a42c391d7403c46ed853269e259649a98052bc5",
-   "bytes": 349808
+   "sha256": "ba31c23569f272a09371fdf2e9cebc056d1b014fa4bcedc5e18ee3c5829c2bc1",
+   "bytes": 351497
   },
   "paths.geojson": {
    "sha256": "43f4215778fb61c5a5319153c5fec0c33c288da241d0f41b5228816f44298931",
@@ -55,6 +55,10 @@
   "calls/burrowing-owl.m4a": {
    "sha256": "2eee14d81dd06f5852505afe02ed832bb0373205838448b78f4c671d9864da13",
    "bytes": 24936
+  },
+  "calls/eland.m4a": {
+   "sha256": "c80991521f074185ef3feea35bf7a0a6f46db9648a8f6a9c9afabdce6a103743",
+   "bytes": 21192
   },
   "calls/guinea-pig.webp": {
    "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
@@ -160,6 +164,14 @@
    "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
    "bytes": 21636
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
+  "calls/greater-kudu.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
+  },
   "calls/axis-deer.m4a": {
    "sha256": "d867fc0868e7dc703e14c3d2ec2fe055aa69ee885eb51d06f224e0e5cd460030",
    "bytes": 18203
@@ -237,12 +249,12 @@
    "bytes": 33811
   },
   "calls/kunekune-pig.m4a": {
-   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
-   "bytes": 29668
+   "sha256": "48d5742ca767948f15076e831a4ba8a258fe064191fe41c0573faaa3f22a345e",
+   "bytes": 29463
   },
   "calls/peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/alpaca.webp": {
    "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
@@ -275,6 +287,10 @@
   "calls/meerkat.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
+  },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/continental-giant-x-french-lop-rabbit.webp": {
    "sha256": "2c01c93836f2f672bbb469cadd06d3a9bb0e7d91cbecd5666af49e1f22c75b96",
@@ -316,6 +332,10 @@
    "sha256": "e6337fb7bcc68a02e2d7b1fcaf60b7bc870ed00bab3caae2667f6762bafea348",
    "bytes": 17906
   },
+  "calls/eland.webp": {
+   "sha256": "6766cc9d0783e5151704f5475c650c6db2e4598eb2def9d829d857e50d96d2c3",
+   "bytes": 17654
+  },
   "calls/bactrian-camel.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
    "bytes": 21528
@@ -343,6 +363,10 @@
   "calls/continental-giant-x-french-lop-rabbit.m4a": {
    "sha256": "b3a6cc7ba98518bd4bf4bd1a4155b50e48eb89020cb4164c32372401ce10cb68",
    "bytes": 23489
+  },
+  "calls/greater-kudu.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -4381,7 +4405,7 @@
   "features": 134,
   "viewpoints": 22,
   "images": 53,
-  "calls": 37,
+  "calls": 40,
   "catalogueEntries": 64,
   "audio": 954
  },
@@ -4392,7 +4416,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:44Z",
+ "updatedAt": "2026-12-31T11:29:42Z",
  "website": "https://www.blairdrummond.com/",
  "ticketShop": "https://blairdrummond.com/tickets-and-more/entry-tickets/"
 }

@@ -1,6 +1,6 @@
 {
  "id": "duisburg",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Zoo Duisburg",
   "en": "Zoo Duisburg",
@@ -29,8 +29,8 @@
    "bytes": 39906
   },
   "species.json": {
-   "sha256": "ebe5bc9e9036debd5e2ffc0da008ba0acd1481eef0cd7c3ed41b7bf70696e69b",
-   "bytes": 614000
+   "sha256": "a5ff35f78d7a9a82fa7329dde627703c8a4d0afd8a3097889afbfedad0d619e8",
+   "bytes": 615987
   },
   "paths.geojson": {
    "sha256": "4ca0f5db362a4a6b788aa428384d7b7ac37656e6a31e1f19352382350ae38413",
@@ -57,8 +57,8 @@
    "bytes": 37250
   },
   "calls/blauer-pfau.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
@@ -76,6 +76,10 @@
    "sha256": "edda17e62f428fdb202c73b96055f9d350b32afa540b32b56f756299b6dc304c",
    "bytes": 35209
   },
+  "calls/borneo-orang-utan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
+  },
   "calls/rentier.webp": {
    "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
    "bytes": 21636
@@ -83,6 +87,10 @@
   "calls/schleiereule.webp": {
    "sha256": "b4a186fc414af26c6468066d6915427df287a88a97c7aa4303289d2c0d2f93c2",
    "bytes": 19210
+  },
+  "calls/brillenbaer.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/siamang.webp": {
    "sha256": "3b7ad6c0b3c7700b374fab7d22a5cbca2347e28193626690195a81202a402b61",
@@ -111,6 +119,10 @@
   "calls/eurasischer-luchs.webp": {
    "sha256": "d6658a895ea18e5c1ad937d119dcb43dd9872e4690a01478022e026a83ee3a64",
    "bytes": 22490
+  },
+  "calls/sumbawadrossel.webp": {
+   "sha256": "26d22dc3fcef49c928bbd0a71d8f0230b91316559a70f4ae96b30a41e0960dd1",
+   "bytes": 11414
   },
   "calls/kamerunschaf.webp": {
    "sha256": "6c9f611be3f82b70d046b602c2003ecb86754bcd85117d27cab0e418fc4bdb6a",
@@ -161,8 +173,8 @@
    "bytes": 37693
   },
   "calls/grosser-tuemmler-delfin.m4a": {
-   "sha256": "2ad069f62812229262228c9c1101b5743668205ee373f73e236148fb46efcd43",
-   "bytes": 11099
+   "sha256": "89bf3cfbc68a461108e42f4078136574cafc9280269e98674a0e3e037a01e668",
+   "bytes": 11088
   },
   "calls/loewe.webp": {
    "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
@@ -308,6 +320,14 @@
    "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
    "bytes": 24960
   },
+  "calls/sumbawadrossel.m4a": {
+   "sha256": "0a6faddf1d78594b3be9b97044b7b3711be96bc6bf76ee957ef9be69e7908b7e",
+   "bytes": 33128
+  },
+  "calls/karibischer-nagelmanati.m4a": {
+   "sha256": "42ad5f6210f7a89d57aab3366866ede56fb13360b1d1a22dbd17390215d88642",
+   "bytes": 12895
+  },
   "calls/koala.webp": {
    "sha256": "00bd5a90c73aa89765b9644a49c8ad9fe94ef014b983adc4b81ff615c6d043be",
    "bytes": 26520
@@ -324,13 +344,17 @@
    "sha256": "1669ce41fb8d716a1d20f0dcc6db79a314c236665fa3f5b5903d1661319ba822",
    "bytes": 16054
   },
+  "calls/borneo-orang-utan.webp": {
+   "sha256": "eae4688e6552813da771c5607fad5cb9ef7f85aa3b5809be25f5df383c5449ca",
+   "bytes": 13786
+  },
   "calls/schleiereule.m4a": {
    "sha256": "94a730746da9e5986aa5d922be499cae2ea445c1c9e17e38970606439c0fad85",
    "bytes": 25608
   },
   "calls/koala.m4a": {
-   "sha256": "8a40eb10de07b1a963d54e3f7325a08692b3dfa6fa71ed8fda7bf8d88ca35686",
-   "bytes": 31039
+   "sha256": "c2d45413eede5d0c50d030a8acd2da2d048aef4d35fd3e16e007fdc42a0a6c8d",
+   "bytes": 30949
   },
   "calls/blauer-pfau.webp": {
    "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
@@ -364,9 +388,17 @@
    "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
    "bytes": 20642
   },
+  "calls/karibischer-nagelmanati.webp": {
+   "sha256": "04caaed551f6f903dbbfbfa360a903804ab56e1902c15ff4d4bbfdc27eb3ac9b",
+   "bytes": 16266
+  },
   "calls/gelbwangenkakadu.m4a": {
-   "sha256": "3a0dbf73d0df7c1b06560ff9f62da10d85b7c717ba0f86ee0f47cb01e3e42dce",
-   "bytes": 37170
+   "sha256": "19b480157001dcb1696c2df0ff9c830e05bea00cd873c65b2f6178174208fcd5",
+   "bytes": 37196
+  },
+  "calls/brillenbaer.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
   },
   "calls/gelbschulteramazone.m4a": {
    "sha256": "25acaaa5af8e04ed0e201eea340cc1a38f3c1e5b19126eebfb9b27984c08eede",
@@ -6321,7 +6353,7 @@
   "features": 105,
   "viewpoints": 118,
   "images": 91,
-  "calls": 44,
+  "calls": 48,
   "animalLocations": 0,
   "catalogueEntries": 119,
   "audio": 1387
@@ -6333,7 +6365,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review."
  ],
- "updatedAt": "2026-12-31T07:48:20Z",
+ "updatedAt": "2026-12-31T11:29:55Z",
  "website": "https://zoo-duisburg.de/",
  "ticketShop": "https://shop.zoo-duisburg.de"
 }

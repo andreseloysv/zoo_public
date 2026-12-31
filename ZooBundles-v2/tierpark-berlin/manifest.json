@@ -1,6 +1,6 @@
 {
  "id": "tierpark-berlin",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Tierpark Berlin",
   "en": "Tierpark Berlin",
@@ -29,8 +29,8 @@
    "bytes": 191157
   },
   "species.json": {
-   "sha256": "bfc8bd3f1c93be0331d5c2db7b9ef6651b1544c9aac9dbf4815dc383e95c0ca2",
-   "bytes": 299336
+   "sha256": "c1fb22d069c380b687e000a645b456b0a73733779c5959324e6aec72cf6f30ff",
+   "bytes": 300943
   },
   "paths.geojson": {
    "sha256": "18b5d519994712b260ef354aa33c96cfb6b8c936e4793e5f612699966e69df0d",
@@ -52,6 +52,10 @@
    "sha256": "8df58e6ab0d48ff980a91ea2534fd6611850a3e517115e303fa13d76cee3428b",
    "bytes": 13340
   },
+  "calls/rothschild-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
+  },
   "calls/kubaflamingo.webp": {
    "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
    "bytes": 22512
@@ -59,6 +63,10 @@
   "calls/nordamerikanischer-baumstachler.m4a": {
    "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
    "bytes": 11174
+  },
+  "calls/rothschild-giraffe.webp": {
+   "sha256": "416527ede5bfb6827698fcb6881df79af72b4a7ae8069371dbe03e368cc9a524",
+   "bytes": 14962
   },
   "calls/afrikanischer-wildhund.webp": {
    "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
@@ -80,13 +88,25 @@
    "sha256": "ef47e723b34d71175d5aa4bb4ed5b1f765394294720c8c8317f68599093cbbbb",
    "bytes": 22580
   },
+  "calls/schopfmakak.m4a": {
+   "sha256": "f52e4717830e72431e5bf0fadc3efe657ffab54bc91bd345f0bb50f579bae2f9",
+   "bytes": 11706
+  },
   "calls/waldbison.webp": {
    "sha256": "11d4242b91cb544589f1fbde1fb6b34db91d84ac162fdac495d11abe2f85e472",
    "bytes": 21422
   },
+  "calls/nordafrikanischer-rothalsstrauss.webp": {
+   "sha256": "d847dd4ff6f560456d7b049330192f907f1bbaee24a438c8366ba484f5243797",
+   "bytes": 18896
+  },
   "calls/sudan-gepard.webp": {
    "sha256": "a98ece3e7f598aa293f6d342283b96d1a78f43bdda7c0e04d13f804bbf157802",
    "bytes": 20910
+  },
+  "calls/nordafrikanischer-rothalsstrauss.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/kleiner-panda.m4a": {
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
@@ -179,6 +199,10 @@
   "calls/kleiner-panda.webp": {
    "sha256": "61df3f8e9c3c1ebbe42212a154da03f4fb83814a9c9a2005ad4d3b32c195bcb2",
    "bytes": 14282
+  },
+  "calls/schopfmakak.webp": {
+   "sha256": "042e0022ee551b1fde08e50279797d39b8a71f865a1b154c2856fb41109bdb2e",
+   "bytes": 15478
   },
   "calls/harpyie.m4a": {
    "sha256": "a778b06f2f455e80e5b6bbe55678b5ddfa13cb66cc7f858435f6d136a403dec2",
@@ -3285,7 +3309,7 @@
   "features": 505,
   "viewpoints": 138,
   "images": 47,
-  "calls": 18,
+  "calls": 21,
   "animalLocations": 0,
   "catalogueEntries": 55,
   "audio": 724
@@ -3298,7 +3322,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:03Z",
+ "updatedAt": "2026-12-31T11:30:50Z",
  "website": "https://www.tierpark-berlin.de/",
  "ticketShop": "https://shop.tierpark-berlin.de/"
 }

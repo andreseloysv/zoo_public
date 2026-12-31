@@ -1,6 +1,6 @@
 {
  "id": "dudley",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Dudley Zoo & Castle",
   "en": "Dudley Zoo & Castle",
@@ -29,8 +29,8 @@
    "bytes": 101182
   },
   "species.json": {
-   "sha256": "73258ed5bc0e5ebb2eea5a6115e4f6360505c2c031270f1684505e07134a4281",
-   "bytes": 155863
+   "sha256": "5231bbe198eadb05f90aa0aee7fa1a6f544c3bb3003b2a3f29dfbf555efb40aa",
+   "bytes": 156369
   },
   "paths.geojson": {
    "sha256": "4b7f4a025f39e199f0943af71eac7d480060c4ac16857d661c7990c2c31acfd3",
@@ -51,6 +51,10 @@
   "calls/red-panda.m4a": {
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
    "bytes": 26296
+  },
+  "calls/bornean-orangutan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
   },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
@@ -95,6 +99,10 @@
   "calls/asiatic-lion.m4a": {
    "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
    "bytes": 37909
+  },
+  "calls/bornean-orangutan.webp": {
+   "sha256": "c576305e2e00777d9481d0d004871eecef69a88641be317a0442dd9c9046667c",
+   "bytes": 16296
   },
   "calls/sumatran-tiger.m4a": {
    "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
@@ -1985,7 +1993,7 @@
   "features": 222,
   "viewpoints": 49,
   "images": 24,
-  "calls": 13,
+  "calls": 14,
   "catalogueEntries": 24,
   "audio": 432
  },
@@ -1996,7 +2004,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:39Z",
+ "updatedAt": "2026-12-31T11:29:44Z",
  "website": "https://www.dudleyzoo.org.uk/",
  "ticketShop": null
 }

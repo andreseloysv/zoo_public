@@ -1,6 +1,6 @@
 {
  "id": "edinburgh",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Zoo Edinburgh",
   "en": "Edinburgh Zoo",
@@ -29,8 +29,8 @@
    "bytes": 99162
   },
   "species.json": {
-   "sha256": "6943606b95f97fface2ab086b8f895142dcc544e195078017e8141d41f33b449",
-   "bytes": 421082
+   "sha256": "5835eb82f4b4bae15a1354df5fe354cefd422132d864a810b4d5b323a3a2d005",
+   "bytes": 421669
   },
   "paths.geojson": {
    "sha256": "859f6bc1b720ba50ac58c1f794b65b527a0302ecbd369325cc7211e3349ec5cd",
@@ -192,6 +192,10 @@
    "sha256": "97232657b400e86c61f23dbdb1ceea0e689b8c8d6b1ff2ba56d2185c70d883fc",
    "bytes": 18988
   },
+  "calls/nubian-giraffe.webp": {
+   "sha256": "20dabd4fc286f145954f464f4801c6226cf8994dee65ccbc26d54079af3367a9",
+   "bytes": 23376
+  },
   "calls/wildcat.m4a": {
    "sha256": "36b000d4ae7720e40bcff6aedb3cde994bd33f266e76b1b38c1f29fd83ba94e1",
    "bytes": 14255
@@ -201,8 +205,8 @@
    "bytes": 25196
   },
   "calls/red-fronted-macaw.m4a": {
-   "sha256": "23c61f07d0aede88dd161c7a2c9fa6ebb90c2290bdb453e42cac645c85e45305",
-   "bytes": 13401
+   "sha256": "bc8bc23a432765069e4c7856e054ab57c0747f631ab1efa51b4c63d04d792ac1",
+   "bytes": 12779
   },
   "calls/eastern-white-pelican.webp": {
    "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
@@ -212,9 +216,13 @@
    "sha256": "36c8653c9fa06ccf56f4d137bfc9dd36078e41068aa520ef42f372912df1f4ee",
    "bytes": 18908
   },
+  "calls/nubian-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
+  },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/madagascan-hissing-cockroach.webp": {
    "sha256": "0d96a3390ae36065b99dd9b1d970b68941250876ccf33b4f2c5a3dbcd322eabe",
@@ -5297,7 +5305,7 @@
   "features": 240,
   "viewpoints": 158,
   "images": 66,
-  "calls": 28,
+  "calls": 29,
   "catalogueEntries": 69,
   "audio": 1188
  },
@@ -5308,7 +5316,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:32Z",
+ "updatedAt": "2026-12-31T11:29:53Z",
  "website": "https://www.edinburghzoo.org.uk/",
  "ticketShop": "https://www.edinburghzoo.org.uk/tickets"
 }

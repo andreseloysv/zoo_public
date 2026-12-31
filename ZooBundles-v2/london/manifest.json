@@ -1,6 +1,6 @@
 {
  "id": "london",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Londoner Zoo",
   "en": "London Zoo",
@@ -29,8 +29,8 @@
    "bytes": 84873
   },
   "species.json": {
-   "sha256": "3da6ac7255c10b0aa41a4a95c82bdc61d5082c1a4830d3311b1a8c8952f54335",
-   "bytes": 321622
+   "sha256": "d9b1afccc2fa8a775222c9e6951a3c2dc49078558a6280b55675191a4d61675b",
+   "bytes": 322608
   },
   "paths.geojson": {
    "sha256": "2b724b1b38be81dc51102be5b07eaf74803cf416f067bd65d0a6f0360b0dee12",
@@ -128,6 +128,10 @@
    "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
    "bytes": 10827
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/hyacinth-macaw.webp": {
    "sha256": "8df58e6ab0d48ff980a91ea2534fd6611850a3e517115e303fa13d76cee3428b",
    "bytes": 13340
@@ -167,6 +171,10 @@
   "calls/asiatic-lion.webp": {
    "sha256": "24386ef042ed56ce1a861d671ee9be18a0b97998a229f80b7b9c73014113e575",
    "bytes": 18002
+  },
+  "calls/celebes-crested-macaque.m4a": {
+   "sha256": "f52e4717830e72431e5bf0fadc3efe657ffab54bc91bd345f0bb50f579bae2f9",
+   "bytes": 11706
   },
   "calls/pygmy-goat.webp": {
    "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
@@ -208,6 +216,10 @@
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
   },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
   "calls/eastern-white-pelican.webp": {
    "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
    "bytes": 23304
@@ -235,6 +247,10 @@
   "calls/ring-tailed-lemur.webp": {
    "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
    "bytes": 15080
+  },
+  "calls/celebes-crested-macaque.webp": {
+   "sha256": "042e0022ee551b1fde08e50279797d39b8a71f865a1b154c2856fb41109bdb2e",
+   "bytes": 15478
   },
   "calls/giraffe.m4a": {
    "sha256": "2013f4c523f162674a85e804baeef51adfdddecc1e877d12acc5c62c4ea78a90",
@@ -4049,7 +4065,7 @@
   "features": 177,
   "viewpoints": 129,
   "images": 50,
-  "calls": 24,
+  "calls": 26,
   "catalogueEntries": 53,
   "audio": 900
  },
@@ -4060,7 +4076,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:30Z",
+ "updatedAt": "2026-12-31T11:30:21Z",
  "website": "https://www.londonzoo.org/",
  "ticketShop": null
 }

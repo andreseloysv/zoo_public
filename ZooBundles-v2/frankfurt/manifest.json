@@ -1,6 +1,6 @@
 {
  "id": "frankfurt",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Zoo Frankfurt",
   "en": "Frankfurt Zoo",
@@ -29,8 +29,8 @@
    "bytes": 37302
   },
   "species.json": {
-   "sha256": "83b51e04b3e747981286ba93f229cb859e8963a36445a2adc2bb7a2bbf755d54",
-   "bytes": 898932
+   "sha256": "bdf0e62cba7edfffa9a44de76387ade78c9e401322dcef53ae1b3bb12408b02c",
+   "bytes": 902223
   },
   "paths.geojson": {
    "sha256": "6016a6cdd198a4051911dac3cead72bc0524f4f461f473671088562320b7a47e",
@@ -84,6 +84,10 @@
    "sha256": "4fb961776c77365e0d492df3e2f6ad0a3bce0757582a8c33fcbf0d9b3e6503dc",
    "bytes": 21968
   },
+  "calls/spectacled-bear.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
+  },
   "calls/pygmy-goat.m4a": {
    "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
    "bytes": 21513
@@ -125,8 +129,8 @@
    "bytes": 15218
   },
   "calls/indian-peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/emden-goose.webp": {
    "sha256": "0c7b91f5c647365b4d0ca5c460f6b5759be2f9a98849947bcc9978a6251796ca",
@@ -148,9 +152,17 @@
    "sha256": "4fd9a6422f836cb48de34d3e0259ffbf3544f9656ce8ba4cdd2def08c5d56adb",
    "bytes": 21016
   },
+  "calls/rusty-spotted-cat.m4a": {
+   "sha256": "592c403cc89068d9e9565aacf130ae0877f30769d1b34b48c30011e2189d1bc3",
+   "bytes": 21569
+  },
   "calls/north-island-brown-kiwi.m4a": {
    "sha256": "860cbbaa85dba883be7823a8038c9b4dcb15ab7181735bf2ec256feed57d7015",
    "bytes": 37932
+  },
+  "calls/spectacled-bear.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/hamerkop.m4a": {
    "sha256": "479f8f0c16b877dd2997e8f3815d515bb3a37a9f2a00ea2591e4b959d15bf0a3",
@@ -161,12 +173,16 @@
    "bytes": 21682
   },
   "calls/western-honey-bee.m4a": {
-   "sha256": "b506981da037a975498bf3911cb4fd4e16194f34ee0d1970eb83dc5a8feab7f7",
-   "bytes": 34212
+   "sha256": "df747836810e0c9d64ea56e14abdad62764800d233689234ac345f94da810bfe",
+   "bytes": 34324
   },
   "calls/pied-avocet.m4a": {
    "sha256": "478ca1907deb087eae7a7312e3fe61d3d88557c466f6e799e9f08d0474c399c3",
    "bytes": 33818
+  },
+  "calls/harbour-seal.m4a": {
+   "sha256": "5074212bdf9f2062e226d94e1784a289d35ef3b875a03d92b5ae8dc903c8bc17",
+   "bytes": 27546
   },
   "calls/meerkat.webp": {
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
@@ -183,6 +199,10 @@
   "calls/bonobo.m4a": {
    "sha256": "3b0fde91dae7878f1ab8113bb1ebf97f03b4eed09bf00291a11e544cbd278aef",
    "bytes": 31391
+  },
+  "calls/sumatran-orangutan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
   },
   "calls/asiatic-lion.m4a": {
    "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
@@ -232,6 +252,10 @@
    "sha256": "b59dea23dde328c9d6283684151bcd1b5b6deb115c72b4f6366f85bc02988f48",
    "bytes": 23998
   },
+  "calls/sumatran-orangutan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
+  },
   "calls/pygmy-goat.webp": {
    "sha256": "b2c67c770304850707ee33467c1b2bb8a62300d9ed7c6e0db7b600ef9a65e92f",
    "bytes": 17994
@@ -239,6 +263,10 @@
   "calls/hippopotamus.m4a": {
    "sha256": "e19b17df978a1e453350f25e8729c823cd9a2750c46729c95d35a0b7b5d91cd9",
    "bytes": 11533
+  },
+  "calls/rusty-spotted-cat.webp": {
+   "sha256": "8826e605e09d525751f1a026d238c05115d3f6d5dfaf5ee524d51abf4ffb11d1",
+   "bytes": 19324
   },
   "calls/victoria-crowned-pigeon.webp": {
    "sha256": "0c1fdc8840957d1044b7d6c418540b74fdc36248f2dc6ff16e933bf122463b38",
@@ -271,6 +299,14 @@
   "calls/sugar-glider.webp": {
    "sha256": "064285d28807ae0b63bbf450faa65990a62cad018a08c20bbcdb4b384389e019",
    "bytes": 24502
+  },
+  "calls/south-african-fur-seal.m4a": {
+   "sha256": "f5401b96fb6a0690b6107ece026325c8a27f51fe9eafb87677b08d4d0a6ecd2a",
+   "bytes": 31559
+  },
+  "calls/harbour-seal.webp": {
+   "sha256": "493a9ffe9a66505e6ad5e4756f8cc3a18f66bdbfd3d03952dec5e66df7dcfa54",
+   "bytes": 14834
   },
   "calls/hippopotamus.webp": {
    "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
@@ -313,8 +349,8 @@
    "bytes": 26510
   },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/sugar-glider.m4a": {
    "sha256": "3b8b705e6b4133663d0f131df8d46ccf865e0056df126158d0020eb5fc45a441",
@@ -335,6 +371,10 @@
   "calls/bateleur.webp": {
    "sha256": "c438386321c3c00a30467ebe55add5205940a38c5062d4380617358f86df756a",
    "bytes": 18402
+  },
+  "calls/snapping-turtle.webp": {
+   "sha256": "c63ab48a6cc0a2d0e80ff1028d7ce173e3afde1e6ac4499ea150212bc63de4ed",
+   "bytes": 20904
   },
   "calls/north-island-brown-kiwi.webp": {
    "sha256": "2ecf6c59156db128914255920ce4f23a9e2afb545c2c8d1e2eb5b919006f71b8",
@@ -360,6 +400,10 @@
    "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
    "bytes": 15428
   },
+  "calls/european-bee-eater.m4a": {
+   "sha256": "b5036cdf2a59391f827c6273d883bc281ae34e4b14c57ea1e13e36a07a007916",
+   "bytes": 19539
+  },
   "calls/bali-myna.webp": {
    "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
    "bytes": 13390
@@ -367,6 +411,18 @@
   "calls/blue-crowned-hanging-parrot.webp": {
    "sha256": "69bcb1c15e858554158e9972076eea6512923c3afaaf626735c1b6ffa6f431a1",
    "bytes": 11066
+  },
+  "calls/snapping-turtle.m4a": {
+   "sha256": "dcf54f0c46225cf4e7ee7e2cbbf82ce62988296109c9fa9abbbdec60aeeb8413",
+   "bytes": 33491
+  },
+  "calls/european-bee-eater.webp": {
+   "sha256": "de17acee788304a2e9844bfe837c9c1124a7a97ce1561a53cb2d3b05b7db9c32",
+   "bytes": 12364
+  },
+  "calls/south-african-fur-seal.webp": {
+   "sha256": "1a84e32cb18971a9c71a2ec158c5e17a87050f5151bb11511106fef798090555",
+   "bytes": 18258
   },
   "images/kowari.jpg": {
    "sha256": "3e1f2ab8447e7829ec75b8437f723cdde5c45019e725d6bdbe18c5ed29e4cdd0",
@@ -8625,7 +8681,7 @@
   "features": 77,
   "viewpoints": 114,
   "images": 118,
-  "calls": 40,
+  "calls": 47,
   "audio": 1944
  },
  "attribution": [
@@ -8633,7 +8689,7 @@
   "Enclosure and species information based on zoo-frankfurt.de; texts written for this guide",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:21Z",
+ "updatedAt": "2026-12-31T11:30:05Z",
  "website": "https://www.zoo-frankfurt.de",
  "ticketShop": null
 }

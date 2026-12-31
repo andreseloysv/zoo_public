@@ -1,6 +1,6 @@
 {
  "id": "hannover",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Erlebnis-Zoo Hannover",
   "en": "Erlebnis-Zoo Hannover",
@@ -29,8 +29,8 @@
    "bytes": 60812
   },
   "species.json": {
-   "sha256": "cb248de4738a75d43518b2c40a765762df9b9aa72ef7b4f160ffb417d407acf5",
-   "bytes": 605064
+   "sha256": "252e5de3e5946b9d50e4a0ad55ae3d919f1049bf667f41ca22e810a1bd96f45c",
+   "bytes": 606668
   },
   "paths.geojson": {
    "sha256": "6470f349afd97571f42a8234592d7ef6d019110531025de86e4c1b7ea72a96a6",
@@ -129,8 +129,8 @@
    "bytes": 18190
   },
   "calls/westliche-honigbiene.m4a": {
-   "sha256": "b506981da037a975498bf3911cb4fd4e16194f34ee0d1970eb83dc5a8feab7f7",
-   "bytes": 34212
+   "sha256": "df747836810e0c9d64ea56e14abdad62764800d233689234ac345f94da810bfe",
+   "bytes": 34324
   },
   "calls/schimpanse.webp": {
    "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
@@ -160,6 +160,10 @@
    "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
    "bytes": 22545
   },
+  "calls/pfeilgiftfrosch.m4a": {
+   "sha256": "f0c26af0ea8adef29297cca121311c94994879c831a4f40dafc920d55f2811df",
+   "bytes": 35325
+  },
   "calls/kronenkranich.m4a": {
    "sha256": "3aba7d951c9189514dcddcaac9a65ea9ff476e9a874a6f7a3eef93916991e27b",
    "bytes": 34101
@@ -167,6 +171,10 @@
   "calls/grant-steppenzebra.m4a": {
    "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
    "bytes": 23309
+  },
+  "calls/nordafrikanischer-rothalsstrauss.webp": {
+   "sha256": "d847dd4ff6f560456d7b049330192f907f1bbaee24a438c8366ba484f5243797",
+   "bytes": 18896
   },
   "calls/russkoepfchen.m4a": {
    "sha256": "20a15a3c4010902b58048f59c460f77e6d99fddf9cb3e27aa76ae10e345c61c9",
@@ -187,6 +195,10 @@
   "calls/westlicher-Flachlandgorilla.webp": {
    "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
    "bytes": 26510
+  },
+  "calls/nordafrikanischer-rothalsstrauss.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/aldabra-riesenschildkroete.webp": {
    "sha256": "2c2918c316e152b6b2a86f9aee795e3bfeeb506dc798d72328f45f9933c689ba",
@@ -268,6 +280,14 @@
    "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
    "bytes": 11174
   },
+  "calls/springbock.m4a": {
+   "sha256": "b62daa497ac6223b13e9c9b0390bcee8af6d397da1ce67eff3ae2a878f4b8e22",
+   "bytes": 17654
+  },
+  "calls/pfeilgiftfrosch.webp": {
+   "sha256": "7d4153d44bff5d91b18033047efd9a90af32924448d509fecf4b1ad5c6cc9437",
+   "bytes": 19802
+  },
   "calls/sibirischer-tiger.m4a": {
    "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
    "bytes": 18695
@@ -293,8 +313,8 @@
    "bytes": 15080
   },
   "calls/kormoran.m4a": {
-   "sha256": "4ab0e9c8c2c6cbd3330f3d519dd9aa7607225d90f7fd0c164b1e8f11bc1f1862",
-   "bytes": 21065
+   "sha256": "e6d62fa082bf569fb3699296b9a1fa871f0853a2823cab540b970c44d4bfb388",
+   "bytes": 20918
   },
   "calls/westliche-honigbiene.webp": {
    "sha256": "d342a467b1c7b65564c3efe3e895ae1c13dab860a57c43cdffc03b7d7be9c73d",
@@ -385,8 +405,8 @@
    "bytes": 25792
   },
   "calls/kegelrobbe.m4a": {
-   "sha256": "dc86d61a98a8016dccc7b46bfdcf4190dad68841a58b5fd2ccab178cf2ef4296",
-   "bytes": 11184
+   "sha256": "1d5ee493ce5f26efa5deff68d6e29d9afc7e36fbfb87fe7d8b269e2f3d93b6db",
+   "bytes": 13620
   },
   "calls/hausmeerschweinchen.m4a": {
    "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
@@ -447,6 +467,10 @@
   "calls/kookaburra.m4a": {
    "sha256": "7f95ec5559d8953214cfef32b83d2d7c5605781965ebdda5fe030b5b15f2313b",
    "bytes": 24366
+  },
+  "calls/springbock.webp": {
+   "sha256": "79f38d765f6d93b805365fe4d44ecc276e00f26031db6ac0f254df60821c0bac",
+   "bytes": 18574
   },
   "calls/grant-steppenzebra.webp": {
    "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
@@ -6733,7 +6757,7 @@
   "features": 162,
   "viewpoints": 100,
   "images": 93,
-  "calls": 52,
+  "calls": 55,
   "animalLocations": 14,
   "catalogueEntries": 127,
   "audio": 1471
@@ -6746,7 +6770,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:11Z",
+ "updatedAt": "2026-12-31T11:30:09Z",
  "website": "https://www.zoo-hannover.de/",
  "ticketShop": "https://shop.erlebnis-zoo.de/"
 }

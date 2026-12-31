@@ -1,6 +1,6 @@
 {
  "id": "san-diego",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "San Diego Zoo",
   "en": "San Diego Zoo",
@@ -29,8 +29,8 @@
    "bytes": 79799
   },
   "species.json": {
-   "sha256": "592defdd1cb89ecf91a3e73dfd9aa615240160d17664aa1c15babb399152fc57",
-   "bytes": 395789
+   "sha256": "f1f1c1f7dd56bbe23c29d0a610bd2701d25363308fe8ebaa2482664e3c7e30dd",
+   "bytes": 396940
   },
   "paths.geojson": {
    "sha256": "a5f19178ca803942cc41baf22f478ee36fb33fe144800b509dfee86b975b5109",
@@ -79,6 +79,10 @@
   "calls/grizzly-bear.m4a": {
    "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
    "bytes": 36582
+  },
+  "calls/giant-panda.webp": {
+   "sha256": "2b48b80d3961fe7f3049ba595a9095dcfc391502627b43fa083c17dff5266859",
+   "bytes": 14562
   },
   "calls/bonobo.webp": {
    "sha256": "14972799cd95a2699a35bb63b6dd873a12f3ac81e3d47cf9cd94e8b9bb6cb041",
@@ -143,6 +147,10 @@
   "calls/meerkat.webp": {
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
    "bytes": 18982
+  },
+  "calls/masai-giraffe.webp": {
+   "sha256": "c831aed2514c881799bcfb29d0ba469b688def9d9f3434746dff716a2af86351",
+   "bytes": 17812
   },
   "calls/western-lowland-gorilla.m4a": {
    "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
@@ -216,6 +224,10 @@
    "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
    "bytes": 24428
   },
+  "calls/masai-giraffe.m4a": {
+   "sha256": "51929724e38d7168b8943cfda9cba1974a448c2afdc64aa6e67931e968316ba4",
+   "bytes": 9439
+  },
   "calls/african-penguin.m4a": {
    "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
    "bytes": 34021
@@ -265,12 +277,12 @@
    "bytes": 18266
   },
   "calls/koala.m4a": {
-   "sha256": "8a40eb10de07b1a963d54e3f7325a08692b3dfa6fa71ed8fda7bf8d88ca35686",
-   "bytes": 31039
+   "sha256": "c2d45413eede5d0c50d030a8acd2da2d048aef4d35fd3e16e007fdc42a0a6c8d",
+   "bytes": 30949
   },
   "calls/dromedary.m4a": {
-   "sha256": "f0bcf9e76cd2c4225ecaddbb0f8880910dea4615c971cba1a499a8e5ccc15071",
-   "bytes": 37864
+   "sha256": "e4d04055fcb16b7907c48878ba3995fdffea14585ba858209c658f2a02d6ddf9",
+   "bytes": 37922
   },
   "calls/bateleur.webp": {
    "sha256": "c438386321c3c00a30467ebe55add5205940a38c5062d4380617358f86df756a",
@@ -279,6 +291,10 @@
   "calls/rock-hyrax.m4a": {
    "sha256": "8c01cf576ef1350fc7b576437dbffa67b5a8f888f35c304427193c2aca002cc6",
    "bytes": 35823
+  },
+  "calls/giant-panda.m4a": {
+   "sha256": "fb494863287bd29972ac0f09c04f5f4aaf6cc55ef61f2b639e7c843e40b9ae78",
+   "bytes": 8660
   },
   "calls/red-ruffed-lemur.m4a": {
    "sha256": "a224d352ad4b0767b3357320066ef927ac5f45fef30b5c7fbc591c516cd00be2",
@@ -5025,7 +5041,7 @@
   "features": 156,
   "viewpoints": 154,
   "images": 62,
-  "calls": 32,
+  "calls": 34,
   "catalogueEntries": 85,
   "audio": 1116
  },
@@ -5036,7 +5052,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:49:00Z",
+ "updatedAt": "2026-12-31T11:30:47Z",
  "website": "https://zoo.sandiegozoo.org/",
  "ticketShop": "https://zoo.sandiegozoo.org/tickets"
 }

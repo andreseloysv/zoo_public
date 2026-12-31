@@ -1,6 +1,6 @@
 {
  "id": "five-sisters",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Five Sisters Zoo",
   "en": "Five Sisters Zoo",
@@ -29,8 +29,8 @@
    "bytes": 13753
   },
   "species.json": {
-   "sha256": "392f5c935615936e227f6916d2868e3e06329d49a9285db5da2d9bb2eac9a16d",
-   "bytes": 479312
+   "sha256": "c89f25be84f3e6ac444ca1dc275c3d066488f56f64eb117343a2276b920d275e",
+   "bytes": 480519
   },
   "paths.geojson": {
    "sha256": "8b55878af9f15d1d4d2cfb1780db9e567df963b0e4d643cafbe525267b4f0613",
@@ -87,6 +87,10 @@
   "calls/african-spurred-tortoise.m4a": {
    "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
    "bytes": 29810
+  },
+  "calls/little-egret.webp": {
+   "sha256": "26bcaecbee098bacc8e957e2d5799abab19069d9db03049ddcdd014e5e2c57a9",
+   "bytes": 12300
   },
   "calls/white-belted-ruffed-lemur.m4a": {
    "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
@@ -208,13 +212,17 @@
    "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
    "bytes": 27162
   },
+  "calls/red-footed-tortoise.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
+  },
   "calls/harris-hawk.webp": {
    "sha256": "9a9e9d16c909e945078c560d6fad57cc5bd2ad59a48734bf56dd011e5631f58e",
    "bytes": 20106
   },
   "calls/white-cheeked-turaco.m4a": {
-   "sha256": "065b4a0c184a6e10a118818ce2d3ac720adad5d9ed53bd26f3e413c5d113a485",
-   "bytes": 38667
+   "sha256": "eab7fa3b121499f8880336769966dcc2fc9335b342af48f44d5328f3880055f4",
+   "bytes": 37781
   },
   "calls/asian-small-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
@@ -304,9 +312,17 @@
    "sha256": "2c1e1444e4af9f344770e7bc0c8fcbdefe2f2c202c1d4c59dd191013a18de9d0",
    "bytes": 10468
   },
+  "calls/eurasian-badger.webp": {
+   "sha256": "6716d8f52266c6755552ea2b1865161a64ea7f16bffeaa0a6e24446057074afe",
+   "bytes": 15776
+  },
   "calls/black-and-white-ruffed-lemur.webp": {
    "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
    "bytes": 20642
+  },
+  "calls/eurasian-badger.m4a": {
+   "sha256": "61b05fe131f45bcb89dc971594ac480362b1a64ee1c93359760f2b48b03fef42",
+   "bytes": 17483
   },
   "calls/great-grey-owl.m4a": {
    "sha256": "c7228210e270787790f6bf3249a6af1eed66edf387dd344cb1f3fa2837c4e1d6",
@@ -340,6 +356,10 @@
    "sha256": "9c50acfe37b725b0bb614817c668b6b6abc2204bbae733fe6d23056ee66879da",
    "bytes": 19578
   },
+  "calls/little-egret.m4a": {
+   "sha256": "21d86fc25a6d0f5af8ca01ae8b812e12fb9eb5546d60c50fda62021cc6936324",
+   "bytes": 29239
+  },
   "calls/cape-teal.webp": {
    "sha256": "c4934d8fc893784837908aac72cdfeb5f3f7b1c6d926594bc599dcf84bcf6190",
    "bytes": 13044
@@ -359,6 +379,10 @@
   "calls/red-panda.webp": {
    "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
    "bytes": 14228
+  },
+  "calls/red-footed-tortoise.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -6069,7 +6093,7 @@
   "features": 39,
   "viewpoints": 54,
   "images": 75,
-  "calls": 39,
+  "calls": 42,
   "catalogueEntries": 114,
   "audio": 1350
  },
@@ -6080,7 +6104,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:47Z",
+ "updatedAt": "2026-12-31T11:29:55Z",
  "website": "https://www.fivesisterszoo.co.uk/",
  "ticketShop": "https://fivesisterszoo.co.uk/our-zoo/opening-times-prices/"
 }

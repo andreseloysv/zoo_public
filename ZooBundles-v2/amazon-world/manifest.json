@@ -1,6 +1,6 @@
 {
  "id": "amazon-world",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Amazon World Zoo Park",
   "en": "Amazon World Zoo Park",
@@ -29,8 +29,8 @@
    "bytes": 3374
   },
   "species.json": {
-   "sha256": "b6d6acc5cacb226509444f7f570a71f56f3994834be21cb75c6b0bd93008724d",
-   "bytes": 306548
+   "sha256": "b4a2aa099f232dd421cc0eae62ddb35d17de5d9b598fd24a79999cfc174c5dbf",
+   "bytes": 307263
   },
   "paths.geojson": {
    "sha256": "54a1da0b75745248df980e40ac8e8b89fa518c482b1189733fd562af98503e99",
@@ -136,6 +136,14 @@
    "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
    "bytes": 27162
   },
+  "calls/red-footed-tortoise.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
+  },
+  "calls/amazon-matamata-turtle.m4a": {
+   "sha256": "3494043bc97f5cd4a06d8c5058b9c13d9be19964cca9f1f6d288fe2eafd4d94c",
+   "bytes": 8920
+  },
   "calls/coppery-titi-monkey.webp": {
    "sha256": "8662b431cd5de7f9491381f7fee803a65d65f4c9cfe94bc2800c20d2d7be6041",
    "bytes": 28796
@@ -201,8 +209,8 @@
    "bytes": 15916
   },
   "calls/red-whiskered-bulbul.m4a": {
-   "sha256": "7d7f22933ec523a5a42511125dfa92628a18715f97776017616d0a5f64ffa52e",
-   "bytes": 33077
+   "sha256": "b5abf7e7519c0c3da4e8223abee0849818c6d52bc5560229e14ac0350425e069",
+   "bytes": 32939
   },
   "calls/sunbittern.m4a": {
    "sha256": "6b13063b9ec4e03dcb0573aabc0c18a69549133c5ca0b7e2440ae7408533fae5",
@@ -211,6 +219,10 @@
   "calls/meerkat.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
+  },
+  "calls/amazon-matamata-turtle.webp": {
+   "sha256": "acf00c86e6760af884703463255a2995afc89dd1a3e463bb5075bc7db92cb104",
+   "bytes": 16684
   },
   "calls/crested-wood-partridge.webp": {
    "sha256": "aa54c7f39d2081b2895c9aa40aca3415b58d767ec61c8d4960ef3dd5f52407bd",
@@ -235,6 +247,10 @@
   "calls/red-panda.webp": {
    "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
    "bytes": 14228
+  },
+  "calls/red-footed-tortoise.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
   },
   "calls/sunbittern.webp": {
    "sha256": "cff82915ef257031af5a1e2c32cb2a20e7afff240a6c4137500acd161cb12d6b",
@@ -3973,7 +3989,7 @@
   "features": 13,
   "viewpoints": 13,
   "images": 49,
-  "calls": 24,
+  "calls": 26,
   "catalogueEntries": 89,
   "audio": 882
  },
@@ -3984,7 +4000,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:55Z",
+ "updatedAt": "2026-12-31T11:29:32Z",
  "website": "https://amazonworld.co.uk/",
  "ticketShop": "https://amazonworld.co.uk/prices-opening-times"
 }

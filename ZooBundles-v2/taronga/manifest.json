@@ -1,6 +1,6 @@
 {
  "id": "taronga",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Taronga Zoo Sydney",
   "en": "Taronga Zoo Sydney",
@@ -29,8 +29,8 @@
    "bytes": 93776
   },
   "species.json": {
-   "sha256": "69ae4c3dfe6606884312cb333834bce3821017e0355f1dc7288088c50ced7b20",
-   "bytes": 264803
+   "sha256": "3b0f4585970f88008dcab40e4a7deccee6f2f8bfeb3a2b32ef2499a9c56c7531",
+   "bytes": 265329
   },
   "paths.geojson": {
    "sha256": "ff1d1121965a918f5dc9d06479e04784120ebfd8c43ccbd8c082934cf65ea0a4",
@@ -120,6 +120,10 @@
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
    "bytes": 18982
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/asian-small-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
    "bytes": 12636
@@ -176,6 +180,10 @@
    "sha256": "bfbc405de1dc5ec608163193fe99b089eb395c4d7d760230c63a9820fdfedecc",
    "bytes": 18524
   },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
   "calls/koala.webp": {
    "sha256": "00bd5a90c73aa89765b9644a49c8ad9fe94ef014b983adc4b81ff615c6d043be",
    "bytes": 26520
@@ -201,8 +209,8 @@
    "bytes": 26418
   },
   "calls/koala.m4a": {
-   "sha256": "8a40eb10de07b1a963d54e3f7325a08692b3dfa6fa71ed8fda7bf8d88ca35686",
-   "bytes": 31039
+   "sha256": "c2d45413eede5d0c50d030a8acd2da2d048aef4d35fd3e16e007fdc42a0a6c8d",
+   "bytes": 30949
   },
   "calls/southern-cassowary.m4a": {
    "sha256": "2aa08ec9e39ab2e182390dc27784805895cde83821fe7142f0281cfdbaf161eb",
@@ -3365,7 +3373,7 @@
   "features": 206,
   "viewpoints": 131,
   "images": 41,
-  "calls": 24,
+  "calls": 25,
   "catalogueEntries": 66,
   "audio": 738
  },
@@ -3376,7 +3384,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:59Z",
+ "updatedAt": "2026-12-31T11:30:48Z",
  "website": "https://taronga.org.au/sydney-zoo",
  "ticketShop": "https://www.taronga.org.au/sydney-zoo/plan/visitor-information/ticket-prices"
 }

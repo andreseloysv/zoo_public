@@ -1,6 +1,6 @@
 {
  "id": "knowsley",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Knowsley Safari",
   "en": "Knowsley Safari",
@@ -29,8 +29,8 @@
    "bytes": 55969
   },
   "species.json": {
-   "sha256": "0fc58beb01ed9e3e4ca07339f033e9119d37a58797094c5618b572981bd236fc",
-   "bytes": 251271
+   "sha256": "8ca2f97722ef4785869890a40cd65ea3b993ae7bf650c7d6ef6f8f7e8fd6113d",
+   "bytes": 253855
   },
   "paths.geojson": {
    "sha256": "d00ba7242e237e470a0555997a430acdf7e9901bb4600a04df7042026fe36a13",
@@ -47,6 +47,10 @@
   "enclosures.geojson": {
    "sha256": "98dbdff08462f77c87d1d2a98943db5108621000f0901c5eeee3c6c39ced9606",
    "bytes": 19216
+  },
+  "calls/andean-bear.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
   },
   "calls/southern-white-rhino.webp": {
    "sha256": "562d9fc5d2eefd3a245adc17b4775fb71982a72380d20804b98ae27cfd02d54e",
@@ -96,9 +100,17 @@
    "sha256": "822be0c61381cdcedc38f48719cd6c2ceae6f811575b898414a2b69628ba517c",
    "bytes": 11114
   },
+  "calls/waterbuck.webp": {
+   "sha256": "2b2482f5289bee0474a552090ce8c776edd2e31bd0ee94ac2dcbd8366ae1aa81",
+   "bytes": 19898
+  },
   "calls/meerkat.webp": {
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
    "bytes": 18982
+  },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/axis-deer.m4a": {
    "sha256": "d867fc0868e7dc703e14c3d2ec2fe055aa69ee885eb51d06f224e0e5cd460030",
@@ -120,6 +132,14 @@
    "sha256": "81425faad04d2e8ba7f406f1b74b9268bfc071388426af00e617963bce8ed8b9",
    "bytes": 16936
   },
+  "calls/olive-baboon.webp": {
+   "sha256": "2c0004c3e3daa858e4732260988bdc4650ccd85b6bef56314077e481fdbe3d51",
+   "bytes": 21470
+  },
+  "calls/andean-bear.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
+  },
   "calls/bateleur-eagle.m4a": {
    "sha256": "83527ce30f327e804e27f007fe11cfa43718c5e89672dbdd3ae095bb883e7a83",
    "bytes": 18556
@@ -131,6 +151,10 @@
   "calls/wildebeest.webp": {
    "sha256": "207e32f341d1533949d6da8a3f31b47ed2318b50bf87b92428b96cc43071c790",
    "bytes": 23222
+  },
+  "calls/common-eland.webp": {
+   "sha256": "1207f469560a97da84730097c35255fb2d1d81b061387f498baf23ab9f2d1bb6",
+   "bytes": 18562
   },
   "calls/fallow-deer.webp": {
    "sha256": "6371dd39c703d85bff138f00831cbf363aa001296a51c74157894fcf8ce2afc2",
@@ -152,6 +176,18 @@
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
   },
+  "calls/waterbuck.m4a": {
+   "sha256": "3aa40387bdb62f983d9658217a7fe675f3142f4e8bb85a096adc430b9f1cd4bc",
+   "bytes": 12184
+  },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
+  "calls/olive-baboon.m4a": {
+   "sha256": "16990713f3f0dfb6302d9bc1e81b5b40de68e5839123df735e548bcf8e5f77ba",
+   "bytes": 14812
+  },
   "calls/fallow-deer.m4a": {
    "sha256": "767536ccde073c921c7516637ca95444a664f58a4f4dc08c92bb578575e48374",
    "bytes": 23026
@@ -171,6 +207,10 @@
   "calls/cameroon-dwarf-sheep.webp": {
    "sha256": "6c9f611be3f82b70d046b602c2003ecb86754bcd85117d27cab0e418fc4bdb6a",
    "bytes": 20714
+  },
+  "calls/common-eland.m4a": {
+   "sha256": "c80991521f074185ef3feea35bf7a0a6f46db9648a8f6a9c9afabdce6a103743",
+   "bytes": 21192
   },
   "calls/bactrian-camel.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
@@ -3165,7 +3205,7 @@
   "features": 131,
   "viewpoints": 53,
   "images": 39,
-  "calls": 18,
+  "calls": 23,
   "catalogueEntries": 41,
   "audio": 702
  },
@@ -3176,7 +3216,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:43Z",
+ "updatedAt": "2026-12-31T11:30:15Z",
  "website": "https://www.knowsleysafariexperience.co.uk/",
  "ticketShop": "https://tickets.knowsleysafariexperience.co.uk/tickets"
 }

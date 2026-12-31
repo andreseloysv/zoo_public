@@ -1,6 +1,6 @@
 {
  "id": "rostock",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Zoo Rostock",
   "en": "Zoo Rostock",
@@ -29,8 +29,8 @@
    "bytes": 62240
   },
   "species.json": {
-   "sha256": "e207ab6d76c90bc1d9c5024aba5dfe5c66f10c0b9e999375ee0ab6e3b7a759f9",
-   "bytes": 386366
+   "sha256": "3e3e369254cb8f21e8d7e80a6b02c49da65cc0cf4c0e0df278da52224f505a5d",
+   "bytes": 388449
   },
   "paths.geojson": {
    "sha256": "41ea9b6e7a124b6fc78e4673556610ffc3e4cbf20fc8d1769bc56d01ec98924b",
@@ -71,6 +71,14 @@
   "calls/kubaflamingo.webp": {
    "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
    "bytes": 22512
+  },
+  "calls/seehund.m4a": {
+   "sha256": "5074212bdf9f2062e226d94e1784a289d35ef3b875a03d92b5ae8dc903c8bc17",
+   "bytes": 27546
+  },
+  "calls/borneo-orang-utan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
   },
   "calls/rentier.webp": {
    "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
@@ -132,13 +140,17 @@
    "sha256": "e5ffe8fca9daad92c598be56e761571f668a50d0cd875657ea69c42bba6b2f8b",
    "bytes": 4506
   },
+  "calls/suedafrikanischer-seebaer.webp": {
+   "sha256": "1a84e32cb18971a9c71a2ec158c5e17a87050f5151bb11511106fef798090555",
+   "bytes": 18258
+  },
   "calls/eurasischer-luchs.m4a": {
    "sha256": "78e844734c2170630ed8e0f0b07023416fb540dc976949892c898739fd977904",
    "bytes": 37379
   },
   "calls/wapiti.m4a": {
-   "sha256": "af3c70ecb6eb57d6b05a4dc4b6e1663e9ebcd4913ae1a062b4a5ab6230965d66",
-   "bytes": 25515
+   "sha256": "b6656d75cee21aca61b82416dcaf687e82170b431b2ea49ade5d0dc8c14e376d",
+   "bytes": 25616
   },
   "calls/weisshandgibbons.webp": {
    "sha256": "ee784ad453df7edab44222cc2836f538f794f8d24542da9e5200e1b0451acc92",
@@ -216,21 +228,33 @@
    "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
    "bytes": 37770
   },
+  "calls/seehund.webp": {
+   "sha256": "493a9ffe9a66505e6ad5e4756f8cc3a18f66bdbfd3d03952dec5e66df7dcfa54",
+   "bytes": 14834
+  },
   "calls/roter-sichler.webp": {
    "sha256": "e22ce58698f6a12d26a6027d8bca5d17ba6a85b8506ef0498fd9051c2f65db94",
    "bytes": 18882
+  },
+  "calls/auerhuhn.m4a": {
+   "sha256": "eaaf2e76f1cedaf0ddf9c8640a372f130ead02129130e6723a5f73e76fa47c9b",
+   "bytes": 36965
   },
   "calls/hausyak.m4a": {
    "sha256": "47abb928f3ec0c0c239649f341c5fbf6d50b1a8f32c2afa7ffd534f5974bdf56",
    "bytes": 27559
   },
   "calls/inkaseeschwalbe.m4a": {
-   "sha256": "0200dee7ef97b143c7c31707f72754414df030519fba2b2a50f503bd6f4dd0b3",
-   "bytes": 19770
+   "sha256": "6c454050fe9313025cd5d89070b57f9b8cb06fc6109e01a4e63f0dff42fb1e2e",
+   "bytes": 18958
   },
   "calls/balistar.webp": {
    "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
    "bytes": 13390
+  },
+  "calls/suedafrikanischer-seebaer.m4a": {
+   "sha256": "f5401b96fb6a0690b6107ece026325c8a27f51fe9eafb87677b08d4d0a6ecd2a",
+   "bytes": 31559
   },
   "calls/nandu.webp": {
    "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
@@ -239,6 +263,14 @@
   "calls/eurasischer-fischotter.m4a": {
    "sha256": "cbe312b35e08bd878e33b1688b2a92fe559b5c547909add91b75cd8692a7e0ef",
    "bytes": 25614
+  },
+  "calls/auerhuhn.webp": {
+   "sha256": "57fec1a2861026dcd6b27d7a9bba146ad5aab9ae825a534d6b137372acf291eb",
+   "bytes": 16038
+  },
+  "calls/borneo-orang-utan.webp": {
+   "sha256": "c576305e2e00777d9481d0d004871eecef69a88641be317a0442dd9c9046667c",
+   "bytes": 16296
   },
   "calls/inkaseeschwalbe.webp": {
    "sha256": "7351ae109ae7451a57dcf88d133011011de90db4962188ce9aa86dbc675cf697",
@@ -4453,7 +4485,7 @@
   "features": 165,
   "viewpoints": 191,
   "images": 61,
-  "calls": 27,
+  "calls": 31,
   "animalLocations": 1,
   "catalogueEntries": 66,
   "audio": 984
@@ -4465,7 +4497,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review."
  ],
- "updatedAt": "2026-12-31T07:48:16Z",
+ "updatedAt": "2026-12-31T11:30:42Z",
  "website": "https://www.zoo-rostock.de/",
  "ticketShop": "https://zoorostock.ticketfritz.de/Home/Index"
 }

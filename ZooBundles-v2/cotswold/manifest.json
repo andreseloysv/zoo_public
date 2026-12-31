@@ -1,6 +1,6 @@
 {
  "id": "cotswold",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Cotswold Wildlife Park",
   "en": "Cotswold Wildlife Park and Gardens",
@@ -29,8 +29,8 @@
    "bytes": 39328
   },
   "species.json": {
-   "sha256": "6e2963f16809b33ff6759d39750d50be09ee8110e6e7e0a0fa65035ec1ec8b2e",
-   "bytes": 442288
+   "sha256": "2e3d84ad4372cacd86a5c2fe7580e15b2c2412bd9420a65aaa631de61cf5a0aa",
+   "bytes": 443164
   },
   "paths.geojson": {
    "sha256": "a34f2c6eb650d06ac652a225de145ae624e9f2d51326cbb028c9d19e57414391",
@@ -49,8 +49,8 @@
    "bytes": 26585
   },
   "calls/black-stork.m4a": {
-   "sha256": "ad74f9547701ef50be14e0e5822140caf0a698cba7c30a33101f720dd5c8bd8e",
-   "bytes": 21209
+   "sha256": "d125dce0bb98a87a9a080e17c854e7fe62d7ad4eb1e42fbe31f0804c8c086da4",
+   "bytes": 20455
   },
   "calls/southern-white-rhino.webp": {
    "sha256": "562d9fc5d2eefd3a245adc17b4775fb71982a72380d20804b98ae27cfd02d54e",
@@ -172,13 +172,17 @@
    "sha256": "e24faa0921c3b2940bf701e98511cb12f13b4125ced85aaa206859569a96152f",
    "bytes": 25240
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/miniature-donkey.m4a": {
    "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
    "bytes": 37921
   },
   "calls/tawny-frogmouth.m4a": {
-   "sha256": "505237268602088d1a5a3aaea38e802573cf140361a8eaa974ae3422d8b50542",
-   "bytes": 37519
+   "sha256": "a5094f9b28bf97f4f6d0e2f84cf1789096f7bb84347f772d3a3f2266cf8bc38a",
+   "bytes": 38137
   },
   "calls/asiatic-lion.m4a": {
    "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
@@ -191,6 +195,10 @@
   "calls/humboldt-penguin.m4a": {
    "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
    "bytes": 37770
+  },
+  "calls/yellow-margined-box-turtle.webp": {
+   "sha256": "abd1162e651e00c21ddcdfa258713b5b33da0bd77a9cd3ed5e54ea9212a5e5c2",
+   "bytes": 18236
   },
   "calls/aldabra-giant-tortoise.webp": {
    "sha256": "2c2918c316e152b6b2a86f9aee795e3bfeeb506dc798d72328f45f9933c689ba",
@@ -284,6 +292,10 @@
    "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
    "bytes": 20642
   },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
   "calls/asian-short-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
    "bytes": 12636
@@ -297,8 +309,8 @@
    "bytes": 29541
   },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/asian-short-clawed-otter.m4a": {
    "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
@@ -319,6 +331,10 @@
   "calls/striated-caracara.webp": {
    "sha256": "ac48ffc444487ef99b19a80717536a540f4b2d9facd0e33a34203f424ab152f2",
    "bytes": 25792
+  },
+  "calls/yellow-margined-box-turtle.m4a": {
+   "sha256": "36d41e092cad9ba427d51de197eced1351542f4f50c285b5c5659a087ce495f7",
+   "bytes": 9002
   },
   "calls/bactrian-camel.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
@@ -5597,7 +5613,7 @@
   "features": 97,
   "viewpoints": 112,
   "images": 69,
-  "calls": 37,
+  "calls": 39,
   "catalogueEntries": 91,
   "audio": 1242
  },
@@ -5608,7 +5624,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:40Z",
+ "updatedAt": "2026-12-31T11:29:47Z",
  "website": "https://www.cotswoldwildlifepark.co.uk/",
  "ticketShop": null
 }

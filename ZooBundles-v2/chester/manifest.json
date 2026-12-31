@@ -1,6 +1,6 @@
 {
  "id": "chester",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Chester Zoo",
   "en": "Chester Zoo",
@@ -29,8 +29,8 @@
    "bytes": 271544
   },
   "species.json": {
-   "sha256": "641c90da64a4b87f4c8da7d20f88e1c8e1c94347313f9e9d55bd5ae33bca5af2",
-   "bytes": 539386
+   "sha256": "b8e90ad207e05015e1f38be9a723b5867a0e2f3054f55d6365e6f5310eab5889",
+   "bytes": 542840
   },
   "paths.geojson": {
    "sha256": "e832be86605eafc2f278b1ab474643e790b794a7db1117721f4b91afae82fe23",
@@ -48,13 +48,33 @@
    "sha256": "0306f5c2b446ee6f1696f7d8daa680b028124e86241f6a9938db139b640556f5",
    "bytes": 57343
   },
+  "calls/andean-bear.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
+  },
   "calls/red-panda.m4a": {
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
    "bytes": 26296
   },
+  "calls/northern-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
+  },
+  "calls/bornean-orangutan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
+  },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
    "bytes": 12261
+  },
+  "calls/sulawesi-crested-macaque.webp": {
+   "sha256": "042e0022ee551b1fde08e50279797d39b8a71f865a1b154c2856fb41109bdb2e",
+   "bytes": 15478
+  },
+  "calls/northern-giraffe.webp": {
+   "sha256": "416527ede5bfb6827698fcb6881df79af72b4a7ae8069371dbe03e368cc9a524",
+   "bytes": 14962
   },
   "calls/giant-otter.webp": {
    "sha256": "a0beeb3d0c2da7df49f577b1090cdb7a99d5d423cd596d5f05c633245b36f15d",
@@ -104,6 +124,10 @@
    "sha256": "9084e241512c220f5904fa16d2a31bf05f5402c1e953e9dd9b78e2219583003b",
    "bytes": 25028
   },
+  "calls/common-ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/cheetah.m4a": {
    "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
    "bytes": 37083
@@ -128,6 +152,10 @@
    "sha256": "edda17e62f428fdb202c73b96055f9d350b32afa540b32b56f756299b6dc304c",
    "bytes": 35209
   },
+  "calls/sumatran-orangutan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
+  },
   "calls/asian-elephant.m4a": {
    "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
    "bytes": 17900
@@ -144,6 +172,10 @@
    "sha256": "3aba7d951c9189514dcddcaac9a65ea9ff476e9a874a6f7a3eef93916991e27b",
    "bytes": 34101
   },
+  "calls/bornean-orangutan.webp": {
+   "sha256": "c576305e2e00777d9481d0d004871eecef69a88641be317a0442dd9c9046667c",
+   "bytes": 16296
+  },
   "calls/caribbean-flamingo.webp": {
    "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
    "bytes": 22512
@@ -159,6 +191,10 @@
   "calls/eurasian-black-vulture.webp": {
    "sha256": "d308717f6e005309d9052ba36df7bff3acfe8d4bfdd421841fa7db9529d5ec6a",
    "bytes": 23330
+  },
+  "calls/andean-bear.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/capybara.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
@@ -177,12 +213,16 @@
    "bytes": 19884
   },
   "calls/eurasian-black-vulture.m4a": {
-   "sha256": "404fbf61a72afe161dc81b0e970fd90e34113f3f43fa3ab4f9b6012397399898",
-   "bytes": 20224
+   "sha256": "66ea75aa31cc337eefe3910ee6615860080434f96d8758df1ffcbe7f04a15def",
+   "bytes": 19628
   },
   "calls/caribbean-flamingo.m4a": {
    "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
    "bytes": 24960
+  },
+  "calls/sumatran-orangutan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
   },
   "calls/cheetah.webp": {
    "sha256": "9f869c9ab2b38bc2a5c075c983982e237ad66f460357c9048e82f0eb43f345b1",
@@ -191,6 +231,10 @@
   "calls/scarlet-ibis.webp": {
    "sha256": "e22ce58698f6a12d26a6027d8bca5d17ba6a85b8506ef0498fd9051c2f65db94",
    "bytes": 18882
+  },
+  "calls/golden-poison-dart-frog.m4a": {
+   "sha256": "f0c26af0ea8adef29297cca121311c94994879c831a4f40dafc920d55f2811df",
+   "bytes": 35325
   },
   "calls/ring-tailed-lemur.m4a": {
    "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
@@ -212,6 +256,10 @@
    "sha256": "d53ef2477994957e4f0a31b0cc40b405be34c393102a7257506652823af395a6",
    "bytes": 18040
   },
+  "calls/common-ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
   "calls/meerkat.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
@@ -227,6 +275,10 @@
   "calls/asian-short-clawed-otter.m4a": {
    "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
    "bytes": 15218
+  },
+  "calls/sulawesi-crested-macaque.m4a": {
+   "sha256": "f52e4717830e72431e5bf0fadc3efe657ffab54bc91bd345f0bb50f579bae2f9",
+   "bytes": 11706
   },
   "calls/african-wild-dog.webp": {
    "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
@@ -263,6 +315,10 @@
   "calls/rhinoceros-hornbill.webp": {
    "sha256": "481a95e4576448cc71d46253a9df74b761e07c880f245474de7106cdc6128854",
    "bytes": 14070
+  },
+  "calls/golden-poison-dart-frog.webp": {
+   "sha256": "7d4153d44bff5d91b18033047efd9a90af32924448d509fecf4b1ad5c6cc9437",
+   "bytes": 19802
   },
   "calls/ring-tailed-lemur.webp": {
    "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
@@ -6737,7 +6793,7 @@
   "features": 568,
   "viewpoints": 210,
   "images": 84,
-  "calls": 28,
+  "calls": 35,
   "catalogueEntries": 89,
   "audio": 1530
  },
@@ -6748,7 +6804,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:33Z",
+ "updatedAt": "2026-12-31T11:29:48Z",
  "website": "https://www.chesterzoo.org/",
  "ticketShop": "https://www.chesterzoo.org/tickets-membership-experiences/"
 }

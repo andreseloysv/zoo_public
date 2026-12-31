@@ -1,6 +1,6 @@
 {
  "id": "wilhelma",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Wilhelma",
   "en": "Wilhelma",
@@ -29,8 +29,8 @@
    "bytes": 58514
   },
   "species.json": {
-   "sha256": "acb430e2ff5e646e6e8965a9b938c5c6b51eb77f62d2d9490f62703f28023d30",
-   "bytes": 1013981
+   "sha256": "683f34298c09bc38d7c0b2c9ccf7c9256dc42e63efc4dd88fae6d1e3bd0ea3e6",
+   "bytes": 1015372
   },
   "paths.geojson": {
    "sha256": "565314b0180bd98e2185b5d7090cc141f56130409b3a5895f5c637a09111cb08",
@@ -57,12 +57,12 @@
    "bytes": 11097
   },
   "calls/eulenschwalm.m4a": {
-   "sha256": "505237268602088d1a5a3aaea38e802573cf140361a8eaa974ae3422d8b50542",
-   "bytes": 37519
+   "sha256": "a5094f9b28bf97f4f6d0e2f84cf1789096f7bb84347f772d3a3f2266cf8bc38a",
+   "bytes": 38137
   },
   "calls/blauer-pfau.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/triel.webp": {
    "sha256": "6ed33825e9e30d9bf468816e2ffbd8d806575e9e36082b37d5a18da52764b1e2",
@@ -84,9 +84,17 @@
    "sha256": "440650a7d9da73690d9825809341fbc6c6bea498b3290f6fdee98153192f6cce",
    "bytes": 36370
   },
+  "calls/europaeische-sumpfschildkroete.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
   "calls/eulenschwalm.webp": {
    "sha256": "306ee940daa81a4593f650dfb4fe55dc4149c3cde7d8a02ef4c95d60205c8e4e",
    "bytes": 16130
+  },
+  "calls/brillenbaer.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/bonobo.webp": {
    "sha256": "14972799cd95a2699a35bb63b6dd873a12f3ac81e3d47cf9cd94e8b9bb6cb041",
@@ -97,8 +105,8 @@
    "bytes": 10094
   },
   "calls/schwarzer-bruellaffe.m4a": {
-   "sha256": "f9317b755fddf19aaaed70e742e3c3698bc1d8fbe2459292d02eb00ff46e96df",
-   "bytes": 22658
+   "sha256": "2da492ccd68c6ca796b552312fd6225c9db6eb5e6d7e03ea390c767eaf01a162",
+   "bytes": 22461
   },
   "calls/hausyak.webp": {
    "sha256": "5cac6fe7525a0ca81f3495dc5f6ce1f651cc5ddf8fda573054985cba9672cb41",
@@ -119,6 +127,10 @@
   "calls/kanadischer-biber.m4a": {
    "sha256": "4e98158bd20564ba2ff422b2c933fb47fc48a6f7ad041cfe3512f737a0c6cda9",
    "bytes": 34387
+  },
+  "calls/europaeische-sumpfschildkroete.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
   },
   "calls/dreifarbglanzstar.m4a": {
    "sha256": "1d569f4a86107a5343deaa1413088c2913cc4a9cda7ab9c72bf2b749b3113d58",
@@ -204,6 +216,10 @@
    "sha256": "15d47a561e0175d901dc8f360ee4f327082faa72874d595ac23b9f34ea5a97ce",
    "bytes": 10978
   },
+  "calls/bienenfresser.m4a": {
+   "sha256": "b5036cdf2a59391f827c6273d883bc281ae34e4b14c57ea1e13e36a07a007916",
+   "bytes": 19539
+  },
   "calls/asiatischer-loewe.m4a": {
    "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
    "bytes": 37909
@@ -227,6 +243,10 @@
   "calls/serval.m4a": {
    "sha256": "54c8d6842c358656089730efff1d41eaa0f5201fa9271ceb44f45b6e97598aa4",
    "bytes": 15034
+  },
+  "calls/prachtfruchttaube.m4a": {
+   "sha256": "cb646977ae034bb7c824ee31ea8407124d65decbeee2b353691d299827e281a3",
+   "bytes": 30542
   },
   "calls/korallenfinger-laubfrosch.m4a": {
    "sha256": "931c29c2fcb7f4de1c1c39ee1d23fddc514ce4e632a78fc5ea6a0569439e3ed7",
@@ -313,8 +333,8 @@
    "bytes": 14066
   },
   "calls/vietnamesisches-haengebauchschwein.m4a": {
-   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
-   "bytes": 29668
+   "sha256": "48d5742ca767948f15076e831a4ba8a258fe064191fe41c0573faaa3f22a345e",
+   "bytes": 29463
   },
   "calls/nacktmull.m4a": {
    "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
@@ -477,8 +497,8 @@
    "bytes": 17628
   },
   "calls/augenring-sperlingspapagei.m4a": {
-   "sha256": "0a2bd58c2866d7bbf90d2188819ff3feee2d7f6b818220ec2b26c3f66180cf48",
-   "bytes": 15376
+   "sha256": "8fb68f3f4ce273f025a6757035968c5f419afb2bdca756a67e713a5b6bdf2389",
+   "bytes": 15514
   },
   "calls/falklandkarakara.webp": {
    "sha256": "ac48ffc444487ef99b19a80717536a540f4b2d9facd0e33a34203f424ab152f2",
@@ -509,8 +529,8 @@
    "bytes": 32660
   },
   "calls/koala.m4a": {
-   "sha256": "8a40eb10de07b1a963d54e3f7325a08692b3dfa6fa71ed8fda7bf8d88ca35686",
-   "bytes": 31039
+   "sha256": "c2d45413eede5d0c50d030a8acd2da2d048aef4d35fd3e16e007fdc42a0a6c8d",
+   "bytes": 30949
   },
   "calls/blauer-pfau.webp": {
    "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
@@ -556,6 +576,10 @@
    "sha256": "aa2e589a11cfc2a6626c2464ca4d1576c3441229f07e37ff1e7391e74321a035",
    "bytes": 15310
   },
+  "calls/prachtfruchttaube.webp": {
+   "sha256": "5b5936f073afc1fc36a226b4e5e53c38f327e940cafa6270bbee740369cb666b",
+   "bytes": 13436
+  },
   "calls/alpensteinbock.m4a": {
    "sha256": "c77680dbeaecd6a920b29eb9855f9c893adeb9c9458131036fac173e105436d3",
    "bytes": 13415
@@ -577,8 +601,8 @@
    "bytes": 20988
   },
   "calls/gelbwangenkakadu.m4a": {
-   "sha256": "3a0dbf73d0df7c1b06560ff9f62da10d85b7c717ba0f86ee0f47cb01e3e42dce",
-   "bytes": 37170
+   "sha256": "19b480157001dcb1696c2df0ff9c830e05bea00cd873c65b2f6178174208fcd5",
+   "bytes": 37196
   },
   "calls/gruenschopfstirnvogel.webp": {
    "sha256": "040f331b305041df98883c8bbe0838d39763e39797feb7b9067d115c60d479d9",
@@ -592,9 +616,17 @@
    "sha256": "0406cfd1bd3bcada47b338886b525aa994191b249def3e262fa5283516f5f725",
    "bytes": 12946
   },
+  "calls/brillenbaer.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
+  },
   "calls/seefrosch.webp": {
    "sha256": "f061d5b3980187d7cc130903bf57dc3b46d65ed1cb37b1b22222c18b209f7b53",
    "bytes": 21950
+  },
+  "calls/bienenfresser.webp": {
+   "sha256": "a8a70c344a04bc8bb0084f95329186082aa5904604c1e378daf4d8d89bfdf068",
+   "bytes": 19090
   },
   "calls/kea.webp": {
    "sha256": "b62340a3b22716b3618f23a5ede7c946cad9b22858e6f46ca3e8fbe4153fb551",
@@ -10601,7 +10633,7 @@
   "features": 157,
   "viewpoints": 192,
   "images": 158,
-  "calls": 69,
+  "calls": 73,
   "animalLocations": 0,
   "catalogueEntries": 211,
   "audio": 2340
@@ -10614,7 +10646,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:10Z",
+ "updatedAt": "2026-12-31T11:31:09Z",
  "website": "https://www.wilhelma.de/",
  "ticketShop": "https://www.onlineticket.wilhelma.de/de/"
 }

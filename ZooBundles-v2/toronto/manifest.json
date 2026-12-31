@@ -1,6 +1,6 @@
 {
  "id": "toronto",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Zoo Toronto",
   "en": "Toronto Zoo",
@@ -29,8 +29,8 @@
    "bytes": 53825
   },
   "species.json": {
-   "sha256": "6671bc87ba42309afcd40149af6e27c58eba2b488617a7cf94fc048da519e3ca",
-   "bytes": 745917
+   "sha256": "6fdb3051603af3e3a4b49e8f14998b10e8c7be8e933916e11da1f92b57d02898",
+   "bytes": 749957
   },
   "paths.geojson": {
    "sha256": "b60ecbda132da83ddff0e4b35d308c3f56636fd376a9444385e405b5a18f0b2b",
@@ -141,8 +141,8 @@
    "bytes": 14624
   },
   "calls/indian-peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/white-handed-gibbon.m4a": {
    "sha256": "9e0fc717ac555aab351b2cc2aa4752a5e08a5b58451933e98407ad26582def6d",
@@ -240,6 +240,10 @@
    "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
    "bytes": 37083
   },
+  "calls/masai-giraffe.webp": {
+   "sha256": "c831aed2514c881799bcfb29d0ba469b688def9d9f3434746dff716a2af86351",
+   "bytes": 17812
+  },
   "calls/western-lowland-gorilla.m4a": {
    "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
    "bytes": 10827
@@ -256,13 +260,29 @@
    "sha256": "1a4fb4abaccb30e873551c1858bebb42f6c26f95352e97e7423ece726437f6d3",
    "bytes": 22846
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
+  "calls/sumatran-orangutan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
+  },
+  "calls/greater-kudu.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
+  },
   "calls/tawny-frogmouth.m4a": {
-   "sha256": "505237268602088d1a5a3aaea38e802573cf140361a8eaa974ae3422d8b50542",
-   "bytes": 37519
+   "sha256": "a5094f9b28bf97f4f6d0e2f84cf1789096f7bb84347f772d3a3f2266cf8bc38a",
+   "bytes": 38137
   },
   "calls/blue-and-yellow-macaw.m4a": {
    "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
    "bytes": 27162
+  },
+  "calls/red-footed-tortoise.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
   },
   "calls/whites-tree-frog.webp": {
    "sha256": "5ad2959376b429423cf6ecbba23529814dde4c93932fa1a4ad903b761d6d819d",
@@ -292,6 +312,10 @@
    "sha256": "8c0b2468f38b01c38f162de44f79dd1d0bd75e1662001645bd025f2971b7ad03",
    "bytes": 14716
   },
+  "calls/black-breasted-leaf-turtle.webp": {
+   "sha256": "b350d765d9be99138bc91142950ef33269baa0119871fb01d4711d88ff3097c9",
+   "bytes": 19860
+  },
   "calls/edwardss-pheasant.m4a": {
    "sha256": "4da8e5e41fbe6a2d68c68be69c972a10e86728168a218f1fd95452c3aeb2f121",
    "bytes": 29772
@@ -303,6 +327,10 @@
   "calls/golden-lion-tamarin.webp": {
    "sha256": "e3607220a1d98a7ce3dc5e824bfdc558106793bc474d8baf4d2fc0cf5f7dd897",
    "bytes": 14104
+  },
+  "calls/olive-baboon.webp": {
+   "sha256": "2c0004c3e3daa858e4732260988bdc4650ccd85b6bef56314077e481fdbe3d51",
+   "bytes": 21470
   },
   "calls/red-legged-seriema.m4a": {
    "sha256": "39dc1af6a0b7c5e2d588e4eb60bc72b96579daff10e7568f1bdf1a5b74622e3c",
@@ -332,6 +360,10 @@
    "sha256": "bf628e3e2b04615a76530efe137f5fbc5ef6f5bbd2cf6d2c9d6a52cfa9e31d99",
    "bytes": 25186
   },
+  "calls/common-eland.webp": {
+   "sha256": "6766cc9d0783e5151704f5475c650c6db2e4598eb2def9d829d857e50d96d2c3",
+   "bytes": 17654
+  },
   "calls/arctic-wolf.m4a": {
    "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
    "bytes": 37250
@@ -343,6 +375,10 @@
   "calls/raccoon.webp": {
    "sha256": "7c418b4f676793e464c30c1083a5e1be17706cec6d952e909714f7ad2ba57031",
    "bytes": 18652
+  },
+  "calls/sumatran-orangutan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
   },
   "calls/victoria-crowned-pigeon.webp": {
    "sha256": "0c1fdc8840957d1044b7d6c418540b74fdc36248f2dc6ff16e933bf122463b38",
@@ -367,6 +403,10 @@
   "calls/naked-mole-rat.m4a": {
    "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
    "bytes": 24428
+  },
+  "calls/masai-giraffe.m4a": {
+   "sha256": "51929724e38d7168b8943cfda9cba1974a448c2afdc64aa6e67931e968316ba4",
+   "bytes": 9439
   },
   "calls/african-penguin.m4a": {
    "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
@@ -412,9 +452,17 @@
    "sha256": "227d86a1c63795ab4cb050d460d600f23aa534497d874f254d163f6b4e45d17c",
    "bytes": 30474
   },
+  "calls/ostrich.webp": {
+   "sha256": "a5112613846a0c9cb8428f99158ac57f3f016d050f1effcc9523bbc4ffbd5799",
+   "bytes": 17488
+  },
   "calls/asian-wild-horse.webp": {
    "sha256": "fc0262d7d71e015b4c2c6a6fb58bf3863cb13863e6f0953ce0b0a3e6a066803e",
    "bytes": 17222
+  },
+  "calls/olive-baboon.m4a": {
+   "sha256": "16990713f3f0dfb6302d9bc1e81b5b40de68e5839123df735e548bcf8e5f77ba",
+   "bytes": 14812
   },
   "calls/asian-wild-horse.m4a": {
    "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
@@ -429,8 +477,8 @@
    "bytes": 21794
   },
   "calls/trumpeter-swan.m4a": {
-   "sha256": "470bce8ad86dc84a89ad76e44ec7cebdcd7f364968c22c4dcdc5b16bf23158ee",
-   "bytes": 11197
+   "sha256": "1127107a168ef079019df4be0cbc0ff96e5c4ab4a9b52c9a1c71a55a3d8e0a9d",
+   "bytes": 13256
   },
   "calls/western-lowland-gorilla.webp": {
    "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
@@ -476,6 +524,10 @@
    "sha256": "51f1b49883b54b07875a53906219d78596a7915cc9180204b84f5a978482b8b8",
    "bytes": 21756
   },
+  "calls/common-eland.m4a": {
+   "sha256": "c80991521f074185ef3feea35bf7a0a6f46db9648a8f6a9c9afabdce6a103743",
+   "bytes": 21192
+  },
   "calls/bactrian-camel.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
    "bytes": 21528
@@ -511,6 +563,18 @@
   "calls/red-panda.webp": {
    "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
    "bytes": 14228
+  },
+  "calls/greater-kudu.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
+  },
+  "calls/red-footed-tortoise.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
+  },
+  "calls/black-breasted-leaf-turtle.m4a": {
+   "sha256": "a4d6b7677b5d9a6b007f93754c27bf361a82ac7e477b5726944d367b615e3576",
+   "bytes": 7295
   },
   "images/taxon-rhinoceros-unicornis.jpg": {
    "sha256": "667e496ace4cb65d6988e453b637b95fe8472c64c1f06ead435fac40f3e379cd",
@@ -9261,7 +9325,7 @@
   "features": 123,
   "viewpoints": 153,
   "images": 115,
-  "calls": 58,
+  "calls": 66,
   "catalogueEntries": 207,
   "audio": 2070
  },
@@ -9272,7 +9336,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:49:02Z",
+ "updatedAt": "2026-12-31T11:31:04Z",
  "website": "https://www.torontozoo.com/",
  "ticketShop": "https://www.torontozoo.com/plan#tickets"
 }

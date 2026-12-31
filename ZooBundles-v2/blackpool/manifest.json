@@ -1,6 +1,6 @@
 {
  "id": "blackpool",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Blackpool Zoo",
   "en": "Blackpool Zoo",
@@ -29,8 +29,8 @@
    "bytes": 84398
   },
   "species.json": {
-   "sha256": "fc20b81e486e43b5bb04e112d8ee31e0b6b66036877d66a391d20bb66779f30b",
-   "bytes": 259486
+   "sha256": "1690e9c937cbdff2c93778608bbcf1c3b4843e4d0cb8984c155ab94c0fffabc1",
+   "bytes": 260518
   },
   "paths.geojson": {
    "sha256": "557055882e2723068ce92f0b8ecc21596426463d43afeee55413934e45ab6874",
@@ -60,6 +60,10 @@
    "sha256": "bb4678e03c20bc66432868e0dcdfc7afa821f28b9c7357689e1a75ff094002f3",
    "bytes": 37809
   },
+  "calls/bornean-orangutan.m4a": {
+   "sha256": "cacf843d78e97317be8b95244f8402b162883559bcf4f936b4fba3ab7df804b2",
+   "bytes": 18746
+  },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
    "bytes": 12261
@@ -85,8 +89,8 @@
    "bytes": 16922
   },
   "calls/magellanic-penguin.m4a": {
-   "sha256": "145e947dc628c3155670534fbd773ce77fc035db686b6d3cfa1f807a612aa084",
-   "bytes": 24372
+   "sha256": "ec68f7cd41ead819faef00dbb3e4220fa1c078138c081091776866294f41a809",
+   "bytes": 23765
   },
   "calls/iberian-wolf.webp": {
    "sha256": "7a56a0ea5657bcbe3b3ada6b75d6fcb3608b71c61f03c257a11f39a97da2c0b7",
@@ -132,6 +136,10 @@
    "sha256": "2e67445af57b4937bcbde9c8cb56aacec648bd792d8f2f2a31754f4af31a2518",
    "bytes": 14344
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/miniature-donkey.m4a": {
    "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
    "bytes": 37921
@@ -139,6 +147,10 @@
   "calls/asian-elephant.m4a": {
    "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
    "bytes": 17900
+  },
+  "calls/bornean-orangutan.webp": {
+   "sha256": "c576305e2e00777d9481d0d004871eecef69a88641be317a0442dd9c9046667c",
+   "bytes": 16296
   },
   "calls/asian-small-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
@@ -199,6 +211,10 @@
   "calls/meerkat.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
+  },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/eastern-white-pelican.webp": {
    "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
@@ -3313,7 +3329,7 @@
   "features": 178,
   "viewpoints": 26,
   "images": 40,
-  "calls": 27,
+  "calls": 29,
   "catalogueEntries": 41,
   "audio": 720
  },
@@ -3324,7 +3340,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:36Z",
+ "updatedAt": "2026-12-31T11:29:32Z",
  "website": "https://www.blackpoolzoo.org.uk/",
  "ticketShop": "https://www.blackpoolzoo.org.uk/buy/tickets"
 }

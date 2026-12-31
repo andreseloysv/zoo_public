@@ -1,6 +1,6 @@
 {
  "id": "chapultepec",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Zoo Chapultepec",
   "en": "Chapultepec Zoo",
@@ -29,8 +29,8 @@
    "bytes": 13194
   },
   "species.json": {
-   "sha256": "08a676051afa496201a32cd9d389a5feff096af17169624cb34fe32e1e509263",
-   "bytes": 362271
+   "sha256": "ba6f3cd19b81ab6c7290364d3c057cd8a324a361ac8288bc7088aac9cc55b021",
+   "bytes": 365256
   },
   "paths.geojson": {
    "sha256": "ba90d4e6e0856121515d08cdfcf96d3365c0f92263c5828565d7d265e4a57249",
@@ -55,6 +55,10 @@
   "calls/lobo-canadiense.webp": {
    "sha256": "b7116a8b33ae49b2fcc63548a0691705c4bc54cb7dbc823f896b363f55d60f09",
    "bytes": 22378
+  },
+  "calls/antilope-acuatico.webp": {
+   "sha256": "2b2482f5289bee0474a552090ce8c776edd2e31bd0ee94ac2dcbd8366ae1aa81",
+   "bytes": 19898
   },
   "calls/lobo-de-crin.m4a": {
    "sha256": "1d02379a1418b95bb2b1b47b277440652bd24a35f42c4643f661ea02cccb65e8",
@@ -124,13 +128,25 @@
    "sha256": "822be0c61381cdcedc38f48719cd6c2ceae6f811575b898414a2b69628ba517c",
    "bytes": 11114
   },
+  "calls/cisne-blanco.m4a": {
+   "sha256": "5a7ae74245660b35b87ca1f7f3bf5f48b0ff15f1e1dab4077c099991b3c98559",
+   "bytes": 10852
+  },
   "calls/oso-pardo.m4a": {
    "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
    "bytes": 36582
   },
+  "calls/cisne-blanco.webp": {
+   "sha256": "a434aebe8d8fee7d9bbe4f42673217e140db2393c0e41ad79085c2c2775d1ba6",
+   "bytes": 15980
+  },
   "calls/jirafa.webp": {
    "sha256": "8e0e4472e94c2dee50104516d4ffc141696965bee5be7e365305a7f8d8ea042a",
    "bytes": 16922
+  },
+  "calls/oso-de-anteojos.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/tigre-de-bengala.m4a": {
    "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
@@ -145,16 +161,16 @@
    "bytes": 16286
   },
   "calls/lince-rojo.m4a": {
-   "sha256": "e9ab4284050bdc6f843936b3a86d0c6ad96e2f7df051876578d69c003b287d7e",
-   "bytes": 29270
+   "sha256": "51ce26fc5caabdaacb5a37fdb7d7b1226bcc67709f972d7e5d69a99466fb571e",
+   "bytes": 29297
   },
   "calls/oso-pardo.webp": {
    "sha256": "9bd1858587114055d9c1792e46318ea904325bcbf7be41a5bda27c068f9e3ab1",
    "bytes": 19998
   },
   "calls/wapiti.m4a": {
-   "sha256": "af3c70ecb6eb57d6b05a4dc4b6e1663e9ebcd4913ae1a062b4a5ab6230965d66",
-   "bytes": 25515
+   "sha256": "b6656d75cee21aca61b82416dcaf687e82170b431b2ea49ade5d0dc8c14e376d",
+   "bytes": 25616
   },
   "calls/flamenco-americano.webp": {
    "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
@@ -180,6 +196,10 @@
    "sha256": "a872633412e27b565e93a6129203b42ec29148fd1bac918123453da5128945d2",
    "bytes": 20050
   },
+  "calls/antilope-acuatico.m4a": {
+   "sha256": "3aa40387bdb62f983d9658217a7fe675f3142f4e8bb85a096adc430b9f1cd4bc",
+   "bytes": 12184
+  },
   "calls/venado-axis.webp": {
    "sha256": "c5867d0885025b3c57da202a5a24a92a0152c679b23f9087c4fd541a07189521",
    "bytes": 16676
@@ -203,6 +223,14 @@
   "calls/jirafa.m4a": {
    "sha256": "2013f4c523f162674a85e804baeef51adfdddecc1e877d12acc5c62c4ea78a90",
    "bytes": 11042
+  },
+  "calls/nu-negro.m4a": {
+   "sha256": "f1944f40f262fde95f72872d7948d48b78171cc0797669424f3d4b88dd90dea0",
+   "bytes": 6524
+  },
+  "calls/oso-de-anteojos.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
   },
   "calls/impala.m4a": {
    "sha256": "8248eb598b442fdb6ea77887c8af7c2d3ebbdbf2f20a923aeafd3437f12056bd",
@@ -228,6 +256,10 @@
    "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
    "bytes": 37693
   },
+  "calls/nu-negro.webp": {
+   "sha256": "32b91ca5c0051d989a9e0a067c4412378c5b6d94138045a6fdbacf1006590e0f",
+   "bytes": 25018
+  },
   "calls/antilope-nu.webp": {
    "sha256": "207e32f341d1533949d6da8a3f31b47ed2318b50bf87b92428b96cc43071c790",
    "bytes": 23222
@@ -236,17 +268,25 @@
    "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
    "bytes": 25358
   },
+  "calls/panda-gigante.webp": {
+   "sha256": "2b48b80d3961fe7f3049ba595a9095dcfc391502627b43fa083c17dff5266859",
+   "bytes": 14562
+  },
   "calls/nandu.webp": {
    "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
    "bytes": 17628
   },
   "calls/dromedario.m4a": {
-   "sha256": "f0bcf9e76cd2c4225ecaddbb0f8880910dea4615c971cba1a499a8e5ccc15071",
-   "bytes": 37864
+   "sha256": "e4d04055fcb16b7907c48878ba3995fdffea14585ba858209c658f2a02d6ddf9",
+   "bytes": 37922
   },
   "calls/leon.webp": {
    "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
    "bytes": 16112
+  },
+  "calls/avestruz.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/gamo.m4a": {
    "sha256": "767536ccde073c921c7516637ca95444a664f58a4f4dc08c92bb578575e48374",
@@ -259,6 +299,10 @@
   "calls/pinguino-humboldt.m4a": {
    "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
    "bytes": 37770
+  },
+  "calls/panda-gigante.m4a": {
+   "sha256": "fb494863287bd29972ac0f09c04f5f4aaf6cc55ef61f2b639e7c843e40b9ae78",
+   "bytes": 8660
   },
   "calls/cebra-grant.webp": {
    "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
@@ -287,6 +331,10 @@
   "calls/pinguino-humboldt.webp": {
    "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
    "bytes": 14144
+  },
+  "calls/avestruz.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/gamo.webp": {
    "sha256": "6371dd39c703d85bff138f00831cbf363aa001296a51c74157894fcf8ce2afc2",
@@ -4577,7 +4625,7 @@
   "features": 38,
   "viewpoints": 58,
   "images": 56,
-  "calls": 33,
+  "calls": 39,
   "catalogueEntries": 75,
   "audio": 1008
  },
@@ -4588,7 +4636,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:49:00Z",
+ "updatedAt": "2026-12-31T11:29:43Z",
  "website": "http://data.sedema.cdmx.gob.mx/zoo_chapultepec/",
  "ticketShop": null
 }

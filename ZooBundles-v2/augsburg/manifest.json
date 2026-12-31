@@ -1,6 +1,6 @@
 {
  "id": "augsburg",
- "version": 6,
+ "version": 7,
  "name": {
   "de": "Zoo Augsburg",
   "en": "Zoo Augsburg",
@@ -29,8 +29,8 @@
    "bytes": 85944
   },
   "species.json": {
-   "sha256": "baf884f88082b9638b32b54caafb5f437c1d32bd9fbaec2174db5319b335ef71",
-   "bytes": 875577
+   "sha256": "b5e9c7b4d56a3746c74373a18bf4dd2ffd15a54d4ef1952d55209df4a1c09e24",
+   "bytes": 881382
   },
   "paths.geojson": {
    "sha256": "ff027e388cee9dfbffcf55e925e4b97e0f1ab2a4a346e714bf622176fad48cef",
@@ -73,12 +73,24 @@
    "bytes": 33755
   },
   "calls/blauer-pfau.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/meerschweinchen.webp": {
    "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
    "bytes": 13680
+  },
+  "calls/eiderente.m4a": {
+   "sha256": "ebbfb312eb271d7faa2ccae195a7d958bf3cb68eccdc8b53baf1c19426422656",
+   "bytes": 34012
+  },
+  "calls/europ-loeffelente.m4a": {
+   "sha256": "29aeac8519468735f6d7672d29ceb51f4009ac702c232bab746a8db7cb70b187",
+   "bytes": 26385
+  },
+  "calls/schwarzhalstaucher.webp": {
+   "sha256": "7dc8196ffd77c574a414cf48878fef9305e08131e0da818ce4e184693d16c041",
+   "bytes": 14028
   },
   "calls/brandgans.webp": {
    "sha256": "48e4823f9410300c03a573fa514c6c2819671d5976ebaff6b404b668f90c081d",
@@ -93,8 +105,8 @@
    "bytes": 21832
   },
   "calls/grosser-brachvogel.m4a": {
-   "sha256": "827627b30161653a7dfab580ce4a58d16d3604d03a06e7eb70cdac9e2bd324f9",
-   "bytes": 32989
+   "sha256": "048cabd28b882903d3c6acb2f44a6fc9ea2fa6337d7a9f6c02655dd3ca714592",
+   "bytes": 21276
   },
   "calls/rothalsgans.webp": {
    "sha256": "4c878086d04a39081028a545c2034a2b562538b6eaeff359ae231ad51d75a3ee",
@@ -103,6 +115,14 @@
   "calls/suedamerikanischer-nasenbaer.m4a": {
    "sha256": "2c3cd16937c6aff1f8274ff257af2d77d20c1604b526065e1d65c6cec123cf07",
    "bytes": 13387
+  },
+  "calls/europaeische-sumpfschildkroete.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
+  "calls/seehund.m4a": {
+   "sha256": "5074212bdf9f2062e226d94e1784a289d35ef3b875a03d92b5ae8dc903c8bc17",
+   "bytes": 27546
   },
   "calls/mandschuren-kranich.m4a": {
    "sha256": "c8fa932d0acb34c547a3023f7399298150bd45a5c20dd19b25d58529531023cb",
@@ -140,6 +160,18 @@
    "sha256": "7670fff92b2372038767cf4465815dbc4f1850814fdf5f1661d48c59349c375d",
    "bytes": 12254
   },
+  "calls/europ-loeffelente.webp": {
+   "sha256": "68b2a2f043dd394c3e8b072e0cbfecd3970f30e5dd5a8ede29d73158e7b4d0ec",
+   "bytes": 14894
+  },
+  "calls/europaeische-sumpfschildkroete.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
+  },
+  "calls/sumbawadrossel.webp": {
+   "sha256": "26d22dc3fcef49c928bbd0a71d8f0230b91316559a70f4ae96b30a41e0960dd1",
+   "bytes": 11414
+  },
   "calls/hirschziegenantilope.m4a": {
    "sha256": "822be0c61381cdcedc38f48719cd6c2ceae6f811575b898414a2b69628ba517c",
    "bytes": 11114
@@ -159,6 +191,10 @@
   "calls/chilepfeifente.m4a": {
    "sha256": "87e2f412990eb0dc124e84dc1f5ccb8aa76ea072941e07478e207a690f1466c4",
    "bytes": 16532
+  },
+  "calls/nubische-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
   },
   "calls/stelzenlaeufer.m4a": {
    "sha256": "42f690d08f126dd48085ff33fa7ba988e4ad8eefa5fecb54e998b22e6539369b",
@@ -268,9 +304,21 @@
    "sha256": "32416f377692f1d80ae4a5234c459ce701574f661a582189af5449fb387b517b",
    "bytes": 11854
   },
+  "calls/suedafrik-seebaer.webp": {
+   "sha256": "1a84e32cb18971a9c71a2ec158c5e17a87050f5151bb11511106fef798090555",
+   "bytes": 18258
+  },
   "calls/meerschweinchen.m4a": {
    "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
    "bytes": 20139
+  },
+  "calls/afrikanischer-strauss.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
+  "calls/rueckenstreifen-kapuziner.m4a": {
+   "sha256": "3c195c12bc22dc1c33aa78c7721c07522ebfd0f029c58b0b9f7348ccfcb4da34",
+   "bytes": 28651
   },
   "calls/eurasischer-fischotter.webp": {
    "sha256": "e5ffe8fca9daad92c598be56e761571f668a50d0cd875657ea69c42bba6b2f8b",
@@ -288,6 +336,10 @@
    "sha256": "509f4a857dcb97cba5a2721931b916bd138037f7d6f9a43d376c389b0284d370",
    "bytes": 13610
   },
+  "calls/reiherente.webp": {
+   "sha256": "7bf36033377b60891438dcf08832374d3e09f1ac93df20c9557d1daefa3feeb1",
+   "bytes": 15492
+  },
   "calls/alpaka.m4a": {
    "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
    "bytes": 25197
@@ -300,13 +352,17 @@
    "sha256": "8a38f4155e0e4a721e644743d5b66d78d5e7093a5b3c6f85e0564135b2bb032b",
    "bytes": 13238
   },
+  "calls/seidenreiher.webp": {
+   "sha256": "26bcaecbee098bacc8e957e2d5799abab19069d9db03049ddcdd014e5e2c57a9",
+   "bytes": 12300
+  },
   "calls/temminck-tragopan.m4a": {
    "sha256": "97e5d3d587b64f9f038b874290eedd42865d2143026997ca52f8e175b4d9a18f",
    "bytes": 30793
   },
   "calls/chin-bambushuhn.m4a": {
-   "sha256": "da6652d3a624b68c57605f4406646874da0cd95e85b5011a2401615a243a8b0c",
-   "bytes": 30916
+   "sha256": "20f2132b20c3df0bd0ec45b65580507e9fd1bf9c92fc191830abd6b6852e2447",
+   "bytes": 30853
   },
   "calls/rotschenkel.webp": {
    "sha256": "7df30144a93fb1741ad61a25ff5d3a03b5a74ea14987a4334595a805e845a053",
@@ -332,17 +388,21 @@
    "sha256": "726da0b985c617cbe05642042c41b058b311d3ab19667dfa530f1534341596fe",
    "bytes": 21851
   },
+  "calls/suedafrik-seebaer.m4a": {
+   "sha256": "f5401b96fb6a0690b6107ece026325c8a27f51fe9eafb87677b08d4d0a6ecd2a",
+   "bytes": 31559
+  },
   "calls/bartkauz.webp": {
    "sha256": "a8ea0d1d5e8168d2ae9e955788e4cb0dc02a90ddd5b7c877aa791a0c65b97363",
    "bytes": 17224
   },
   "calls/brautente.m4a": {
-   "sha256": "068d0612f9666d65d5c3b183fc4620195c15ea50259f0828e41f156691c02497",
-   "bytes": 15973
+   "sha256": "128c49f87ad31ae4ad3dc2486ef293567b5d94da745eb18395cd69b0e5baaa6f",
+   "bytes": 16035
   },
   "calls/europ-pfeifente.m4a": {
-   "sha256": "4fb61c84ca35a8307c120165d40628fb8697b60073c8336055835284e2c7c186",
-   "bytes": 11127
+   "sha256": "a226ca3f344fe8300772e173e38d033a3e9bf23ab5ef0401ea546d70a65d30a6",
+   "bytes": 11232
   },
   "calls/wasserschwein.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
@@ -368,6 +428,18 @@
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
   },
+  "calls/eiderente.webp": {
+   "sha256": "e6e9b1f5ae4622271293a19b2cf7ca75eb093ab9a28df5703fcf8ecba2c5f4e5",
+   "bytes": 11354
+  },
+  "calls/seidenreiher.m4a": {
+   "sha256": "21d86fc25a6d0f5af8ca01ae8b812e12fb9eb5546d60c50fda62021cc6936324",
+   "bytes": 29239
+  },
+  "calls/schellente.webp": {
+   "sha256": "049381778d7ba60de65a009487a8c33634b2e2d0cade969cec4befafa710af19",
+   "bytes": 16378
+  },
   "calls/zwergziege.m4a": {
    "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
    "bytes": 21513
@@ -389,8 +461,12 @@
    "bytes": 22710
   },
   "calls/kormoran.m4a": {
-   "sha256": "4ab0e9c8c2c6cbd3330f3d519dd9aa7607225d90f7fd0c164b1e8f11bc1f1862",
-   "bytes": 21065
+   "sha256": "e6d62fa082bf569fb3699296b9a1fa871f0853a2823cab540b970c44d4bfb388",
+   "bytes": 20918
+  },
+  "calls/schwarzhalstaucher.m4a": {
+   "sha256": "abc42dcda03815145f10d7f3108322fa27ed0087af71b133db1655f4e943eb3e",
+   "bytes": 9864
   },
   "calls/maehnengans.m4a": {
    "sha256": "ab06dc29562259519d2ca41f17051459f1e7455f84404d44499f656fbcf80d86",
@@ -427,6 +503,14 @@
   "calls/balistar.m4a": {
    "sha256": "088f2f42c6e9b1bae0b493c824a398b6937c4ad2fb5e88712ac711864870ee7c",
    "bytes": 11128
+  },
+  "calls/nubische-giraffe.webp": {
+   "sha256": "20dabd4fc286f145954f464f4801c6226cf8994dee65ccbc26d54079af3367a9",
+   "bytes": 23376
+  },
+  "calls/seehund.webp": {
+   "sha256": "493a9ffe9a66505e6ad5e4756f8cc3a18f66bdbfd3d03952dec5e66df7dcfa54",
+   "bytes": 14834
   },
   "calls/schimpanse.m4a": {
    "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
@@ -481,16 +565,24 @@
    "bytes": 28218
   },
   "calls/inkaseeschwalbe.m4a": {
-   "sha256": "0200dee7ef97b143c7c31707f72754414df030519fba2b2a50f503bd6f4dd0b3",
-   "bytes": 19770
+   "sha256": "6c454050fe9313025cd5d89070b57f9b8cb06fc6109e01a4e63f0dff42fb1e2e",
+   "bytes": 18958
   },
   "calls/rothalsgans.m4a": {
    "sha256": "e24faa0921c3b2940bf701e98511cb12f13b4125ced85aaa206859569a96152f",
    "bytes": 25240
   },
+  "calls/rueckenstreifen-kapuziner.webp": {
+   "sha256": "5142000f6169c5c2a4a0b2e6cc775295f6fec1a94561febe1a6f030417902c5e",
+   "bytes": 15026
+  },
   "calls/balistar.webp": {
    "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
    "bytes": 13390
+  },
+  "calls/sumbawadrossel.m4a": {
+   "sha256": "0a6faddf1d78594b3be9b97044b7b3711be96bc6bf76ee957ef9be69e7908b7e",
+   "bytes": 33128
   },
   "calls/kahnschnabel.m4a": {
    "sha256": "a8ce40ab3072466cc3849c1350d139514b5fbfa0981c7bfb19f4dafeb4820d18",
@@ -561,8 +653,8 @@
    "bytes": 12486
   },
   "calls/magellanpinguin.m4a": {
-   "sha256": "145e947dc628c3155670534fbd773ce77fc035db686b6d3cfa1f807a612aa084",
-   "bytes": 24372
+   "sha256": "ec68f7cd41ead819faef00dbb3e4220fa1c078138c081091776866294f41a809",
+   "bytes": 23765
   },
   "calls/blauer-pfau.webp": {
    "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
@@ -571,6 +663,10 @@
   "calls/zwergziege.webp": {
    "sha256": "b2c67c770304850707ee33467c1b2bb8a62300d9ed7c6e0db7b600ef9a65e92f",
    "bytes": 17994
+  },
+  "calls/afrikanischer-strauss.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/coscorobaschwan.webp": {
    "sha256": "b7e46fb2762947bb2d133d65195951dbeccb6157bb66d09ba1274b20e6de861d",
@@ -592,21 +688,33 @@
    "sha256": "e814396dbf4751c11a5fc4e02eb0c5f13323702e48ad1e6ff569cc636ca6ad40",
    "bytes": 36035
   },
+  "calls/schellente.m4a": {
+   "sha256": "32aaf3a66926c0bb3ba8af61dac1f17a768ec8972c795517bebe25ce393a7ea0",
+   "bytes": 15887
+  },
   "calls/europaeischer-biber.webp": {
    "sha256": "539b22d9adc5f65149eed314f0faeda22006c62bc276a93b1fedbd79928297fe",
    "bytes": 13738
   },
+  "calls/reiherente.m4a": {
+   "sha256": "668f354f971a3f216012d70d41229beddc8d3d0671f828b20ee004fc2d37dbff",
+   "bytes": 32212
+  },
   "calls/streifengans.webp": {
    "sha256": "4a81582c787287168b055f7720bfb53644e9a7cc5d35498e9b901b734b03da8a",
    "bytes": 11520
+  },
+  "calls/hoeckerschwan.m4a": {
+   "sha256": "5a7ae74245660b35b87ca1f7f3bf5f48b0ff15f1e1dab4077c099991b3c98559",
+   "bytes": 10852
   },
   "calls/kurzkopfgleitbeutler.m4a": {
    "sha256": "3b8b705e6b4133663d0f131df8d46ccf865e0056df126158d0020eb5fc45a441",
    "bytes": 30341
   },
   "calls/graukranich.m4a": {
-   "sha256": "062cb10731293d09be4c420e114f18c2488ed1f1f156158279ab6f5895cd5e39",
-   "bytes": 30576
+   "sha256": "c1005cddce5566ab0a9aab50b46a275422253151cace08ac0086ee048a532bee",
+   "bytes": 30793
   },
   "calls/kahnschnabel.webp": {
    "sha256": "09a2ab80e8f72f53dfd127009cd73b46732ae8755c2d7ee783a9464e71f82e3e",
@@ -624,9 +732,13 @@
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
    "bytes": 12261
   },
+  "calls/hoeckerschwan.webp": {
+   "sha256": "a434aebe8d8fee7d9bbe4f42673217e140db2393c0e41ad79085c2c2775d1ba6",
+   "bytes": 15980
+  },
   "calls/bahamaente.m4a": {
-   "sha256": "58cb11e48fe12fd1eed299e82973a0b045e5a4d04f5f38067daa4eb85bad7ba6",
-   "bytes": 36121
+   "sha256": "92facae2bce88591e5008ed17d3b59a6ff052001b9ab20c794e71ad3111cf9b1",
+   "bytes": 36064
   },
   "calls/trauerschwan.webp": {
    "sha256": "bd870f3570a1e986211f99e952044e4b0c7d2200a17101d62eab6d9628b90434",
@@ -9557,7 +9669,7 @@
   "features": 154,
   "viewpoints": 141,
   "images": 134,
-  "calls": 74,
+  "calls": 88,
   "animalLocations": 0,
   "catalogueEntries": 190,
   "audio": 2093
@@ -9569,7 +9681,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review."
  ],
- "updatedAt": "2026-12-31T07:48:34Z",
+ "updatedAt": "2026-12-31T11:29:43Z",
  "website": "https://www.zoo-augsburg.de/",
  "ticketShop": "https://tickets.zoo-augsburg.de/"
 }

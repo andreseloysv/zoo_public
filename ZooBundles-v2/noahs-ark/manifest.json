@@ -1,6 +1,6 @@
 {
  "id": "noahs-ark",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Noah's Ark Zoo Farm",
   "en": "Noah's Ark Zoo Farm",
@@ -29,8 +29,8 @@
    "bytes": 41069
   },
   "species.json": {
-   "sha256": "902d00c5514bc72f2ae4dd2fc80771b7fa43ba084ca2862d2d06c1ee0dea5852",
-   "bytes": 324292
+   "sha256": "7e21d23fe51baef402ffbcf26d2d28463ea36142a0c55c10741dd3a1b9b657ab",
+   "bytes": 325212
   },
   "paths.geojson": {
    "sha256": "947a9750bc0445783f5eb568e72d731757a7264e5807c602d79665ed02712a47",
@@ -47,6 +47,10 @@
   "enclosures.geojson": {
    "sha256": "79012adbe2c72bd92af6392b75170b3488a8f09f6b772fdc4e285b892ec3db0c",
    "bytes": 25620
+  },
+  "calls/andean-bear.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
   },
   "calls/burrowing-owl.m4a": {
    "sha256": "2eee14d81dd06f5852505afe02ed832bb0373205838448b78f4c671d9864da13",
@@ -156,6 +160,10 @@
    "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
    "bytes": 24491
   },
+  "calls/nile-crocodile.m4a": {
+   "sha256": "ff963feb17946cc39323b395aabbee91626e66ecab60063b7d23dd582a7a0957",
+   "bytes": 13380
+  },
   "calls/reindeer.webp": {
    "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
    "bytes": 21636
@@ -164,6 +172,10 @@
    "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
    "bytes": 16286
   },
+  "calls/nile-crocodile.webp": {
+   "sha256": "41421e93d26c1528b7a08e981ea2320736c7986b5ca4347fb74fb3200bc6414d",
+   "bytes": 11916
+  },
   "calls/grey-crowned-crane.m4a": {
    "sha256": "3aba7d951c9189514dcddcaac9a65ea9ff476e9a874a6f7a3eef93916991e27b",
    "bytes": 34101
@@ -171,6 +183,10 @@
   "calls/asian-small-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
    "bytes": 12636
+  },
+  "calls/andean-bear.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/capybara.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
@@ -225,8 +241,8 @@
    "bytes": 37857
   },
   "calls/peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/alpaca.webp": {
    "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
@@ -4045,7 +4061,7 @@
   "features": 100,
   "viewpoints": 119,
   "images": 49,
-  "calls": 33,
+  "calls": 35,
   "catalogueEntries": 68,
   "audio": 882
  },
@@ -4056,7 +4072,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:48Z",
+ "updatedAt": "2026-12-31T11:30:28Z",
  "website": "https://www.noahsarkzoofarm.co.uk/",
  "ticketShop": "https://noahsarkzoofarm.digitickets.co.uk/tickets"
 }

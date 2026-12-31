@@ -1,6 +1,6 @@
 {
  "id": "belfast",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Zoo Belfast",
   "en": "Belfast Zoo",
@@ -29,8 +29,8 @@
    "bytes": 9750
   },
   "species.json": {
-   "sha256": "45366cc98b476cae6de35f08d667bc304340adbfc79cb4d2dece9dd76e2f158f",
-   "bytes": 408375
+   "sha256": "d8bea63d1abed7d59bbb52eca3dbe445c402b68ffd3e1f666c0ee041d5d3f786",
+   "bytes": 410698
   },
   "paths.geojson": {
    "sha256": "dacf6ade99dc9c10d4f4eae5cba8f3c022ed1bed7a24df7efbb435229087d360",
@@ -47,6 +47,10 @@
   "enclosures.geojson": {
    "sha256": "33ec98db2505a52530177a328b2c1bcc0a382f473a7df7be82637a560975620c",
    "bytes": 16822
+  },
+  "calls/andean-bear.m4a": {
+   "sha256": "bd91c499471494422bde3904a9d4e57892e730560e6ac35c89438ec4b58380c6",
+   "bytes": 29601
   },
   "calls/red-panda.m4a": {
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
@@ -128,13 +132,29 @@
    "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
    "bytes": 10827
   },
+  "calls/rothschild-s-giraffe.webp": {
+   "sha256": "416527ede5bfb6827698fcb6881df79af72b4a7ae8069371dbe03e368cc9a524",
+   "bytes": 14962
+  },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/tawny-frogmouth.m4a": {
-   "sha256": "505237268602088d1a5a3aaea38e802573cf140361a8eaa974ae3422d8b50542",
-   "bytes": 37519
+   "sha256": "a5094f9b28bf97f4f6d0e2f84cf1789096f7bb84347f772d3a3f2266cf8bc38a",
+   "bytes": 38137
+  },
+  "calls/scheepmaker-s-crowned-pigeon.m4a": {
+   "sha256": "bb8ab917db77f82eeed67484bcdec2f6ed26ba55e1838ed72529a0a6156d284f",
+   "bytes": 32729
   },
   "calls/white-belted-ruffed-lemurs.m4a": {
    "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
    "bytes": 36588
+  },
+  "calls/red-footed-tortoise.webp": {
+   "sha256": "e8ff081ccabbe8cc4216a48e570158b30f68bccfaf4e27bd6a4ba4b070b800be",
+   "bytes": 20398
   },
   "calls/whites-tree-frog.webp": {
    "sha256": "5ad2959376b429423cf6ecbba23529814dde4c93932fa1a4ad903b761d6d819d",
@@ -163,6 +183,10 @@
   "calls/white-tailed-sea-eagle.webp": {
    "sha256": "497c9e93a9fbca1ede919428b2dba9b6d6779ba36175804e8508d87ff33dfe59",
    "bytes": 11200
+  },
+  "calls/andean-bear.webp": {
+   "sha256": "d11cb0104ffcb298f2249ada6d79b82c4dde99f6b77ddc50a0d214038178b225",
+   "bytes": 23602
   },
   "calls/capybara.webp": {
    "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
@@ -201,8 +225,8 @@
    "bytes": 26582
   },
   "calls/common-peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/emu.m4a": {
    "sha256": "3f03301c33bd8efeb7e81b4dd877cdb1cd6c3ec806dc306e97c8466909096710",
@@ -228,6 +252,10 @@
    "sha256": "97232657b400e86c61f23dbdb1ceea0e689b8c8d6b1ff2ba56d2185c70d883fc",
    "bytes": 18988
   },
+  "calls/rothschild-s-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
+  },
   "calls/common-peafowl.webp": {
    "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
    "bytes": 17366
@@ -252,9 +280,17 @@
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
   },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
   "calls/von-der-decken-s-hornbill.m4a": {
    "sha256": "9567a6693c0f98eebd1d7e8950876ea6021218579f757a1077ecf4ff8527e883",
    "bytes": 31608
+  },
+  "calls/scheepmaker-s-crowned-pigeon.webp": {
+   "sha256": "4a87ef369f1403a15091381472ffe7a36ada13e03e3106df0db0686244c7bd2d",
+   "bytes": 10348
   },
   "calls/maned-wolf.webp": {
    "sha256": "b46f14e5a94801e7be064b9649806085575f82fced6af4f6b601ee9ca5877984",
@@ -265,8 +301,8 @@
    "bytes": 26510
   },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/moloch-gibbon.webp": {
    "sha256": "d53ef2477994957e4f0a31b0cc40b405be34c393102a7257506652823af395a6",
@@ -299,6 +335,10 @@
   "calls/red-panda.webp": {
    "sha256": "61df3f8e9c3c1ebbe42212a154da03f4fb83814a9c9a2005ad4d3b32c195bcb2",
    "bytes": 14282
+  },
+  "calls/red-footed-tortoise.m4a": {
+   "sha256": "4dfd1e6da6fcaf2540958ada424fb2f1b49275157444d036b20116c3de0bfe87",
+   "bytes": 33947
   },
   "calls/sunbittern.webp": {
    "sha256": "cff82915ef257031af5a1e2c32cb2a20e7afff240a6c4137500acd161cb12d6b",
@@ -5097,7 +5137,7 @@
   "features": 28,
   "viewpoints": 25,
   "images": 62,
-  "calls": 32,
+  "calls": 37,
   "catalogueEntries": 81,
   "audio": 1134
  },
@@ -5108,7 +5148,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:43Z",
+ "updatedAt": "2026-12-31T11:29:35Z",
  "website": "https://www.belfastzoo.co.uk/",
  "ticketShop": "https://online.belfastcity.gov.uk/zootickets/default.aspx"
 }

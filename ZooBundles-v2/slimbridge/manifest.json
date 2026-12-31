@@ -1,6 +1,6 @@
 {
  "id": "slimbridge",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "WWT Slimbridge Wetland Centre",
   "en": "WWT Slimbridge Wetland Centre",
@@ -29,8 +29,8 @@
    "bytes": 206667
   },
   "species.json": {
-   "sha256": "2011ef8edc918aeae98d3e647cb4917c86322076b30484a8b402f04670e18cf4",
-   "bytes": 132512
+   "sha256": "597c0792cd7b01d01fd74075fc811358599971f085cba31912eb771b9450c6af",
+   "bytes": 133468
   },
   "paths.geojson": {
    "sha256": "c53782447749f27a1481078350402b721714ddcc300159e1f5c6b33915d5081d",
@@ -48,6 +48,10 @@
    "sha256": "0f759d82185c26511ab56898934f535bc4a7ef9cc1b5f96782e506a850d85203",
    "bytes": 11150
   },
+  "calls/common-eider.m4a": {
+   "sha256": "ebbfb312eb271d7faa2ccae195a7d958bf3cb68eccdc8b53baf1c19426422656",
+   "bytes": 34012
+  },
   "calls/crested-screamer.m4a": {
    "sha256": "f18462094d5bea6f4ebebd1c7d9a15af3cddff215a8ed838944092ccfd423c63",
    "bytes": 11073
@@ -60,9 +64,13 @@
    "sha256": "f38b621cbf332264ff1685d384ada69021090e07cc8e2abf782ff44a1b90c40c",
    "bytes": 21634
   },
+  "calls/black-necked-grebe.webp": {
+   "sha256": "7dc8196ffd77c574a414cf48878fef9305e08131e0da818ce4e184693d16c041",
+   "bytes": 14028
+  },
   "calls/nene.m4a": {
-   "sha256": "1e24c23c4c5c1617cb80a4b6b8f93d09047115f780c88332545314d76c5e0815",
-   "bytes": 14130
+   "sha256": "db0fcd134295d42616efda4a6f72a7faa5814bf6f221f8e9469a48221656e488",
+   "bytes": 14276
   },
   "calls/asian-small-clawed-otter.m4a": {
    "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
@@ -79,6 +87,14 @@
   "calls/inca-tern.webp": {
    "sha256": "7351ae109ae7451a57dcf88d133011011de90db4962188ce9aa86dbc675cf697",
    "bytes": 21214
+  },
+  "calls/amazon-milk-frog.webp": {
+   "sha256": "81af08d9b8ad8271775fee0b2e41f9c5dba849a267af3b996db9c7bb57006abf",
+   "bytes": 14218
+  },
+  "calls/amazon-milk-frog.m4a": {
+   "sha256": "1526b92ad272f75b80009e91d7e10f96cd39b1afdcbda17e0087268171d4a327",
+   "bytes": 33894
   },
   "calls/asian-small-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
@@ -129,12 +145,12 @@
    "bytes": 37347
   },
   "calls/inca-tern.m4a": {
-   "sha256": "0200dee7ef97b143c7c31707f72754414df030519fba2b2a50f503bd6f4dd0b3",
-   "bytes": 19770
+   "sha256": "6c454050fe9313025cd5d89070b57f9b8cb06fc6109e01a4e63f0dff42fb1e2e",
+   "bytes": 18958
   },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/turtle-dove.m4a": {
    "sha256": "840b6a2919ff64162aa8169986e83118afb91446d1cc34c8d63028fe0eaaf77a",
@@ -143,6 +159,14 @@
   "calls/redshank.webp": {
    "sha256": "7df30144a93fb1741ad61a25ff5d3a03b5a74ea14987a4334595a805e845a053",
    "bytes": 13838
+  },
+  "calls/common-eider.webp": {
+   "sha256": "e6e9b1f5ae4622271293a19b2cf7ca75eb093ab9a28df5703fcf8ecba2c5f4e5",
+   "bytes": 11354
+  },
+  "calls/black-necked-grebe.m4a": {
+   "sha256": "abc42dcda03815145f10d7f3108322fa27ed0087af71b133db1655f4e943eb3e",
+   "bytes": 9864
   },
   "images/taxon-mantella-aurantiaca.jpg": {
    "sha256": "63e7a78a850fa4d484caaaca6747fb324fb451c07917be1721b369b4ca125ee7",
@@ -1749,7 +1773,7 @@
   "features": 245,
   "viewpoints": 25,
   "images": 21,
-  "calls": 12,
+  "calls": 15,
   "catalogueEntries": 26,
   "audio": 378
  },
@@ -1760,7 +1784,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:49Z",
+ "updatedAt": "2026-12-31T11:30:45Z",
  "website": "https://www.wwt.org.uk/wetland-centres/slimbridge/",
  "ticketShop": "https://www.wwt.org.uk/wetland-centres/slimbridge/plan-your-visit/tickets"
 }

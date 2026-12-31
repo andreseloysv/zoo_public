@@ -1,6 +1,6 @@
 {
  "id": "monkey-haven",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Monkey Haven",
   "en": "Monkey Haven",
@@ -29,8 +29,8 @@
    "bytes": 10307
   },
   "species.json": {
-   "sha256": "62eebf066dd1133f447d10d7ceebec990e70f005999f09e2c06e3bc833b66003",
-   "bytes": 107729
+   "sha256": "5c02c9d0d805b111db3e29bf94f523bc5af1476e08d5f779fdbc83db10136f32",
+   "bytes": 108254
   },
   "paths.geojson": {
    "sha256": "56af584804f609b36f2cb134fa914cac4d6e8a58c8fe5e6bd2ab2aa216a2ce84",
@@ -88,9 +88,17 @@
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
    "bytes": 18982
   },
+  "calls/rhesus-macaque.m4a": {
+   "sha256": "0b61f0031c79484368263993c50d258fafc852b563a0670f5c8cefa9c2e6e3cd",
+   "bytes": 11506
+  },
   "calls/laughing-kookaburra.webp": {
    "sha256": "8c0b2468f38b01c38f162de44f79dd1d0bd75e1662001645bd025f2971b7ad03",
    "bytes": 14716
+  },
+  "calls/rhesus-macaque.webp": {
+   "sha256": "744b302dd4ac82e64c3caa7c633c3df148b0b77e7b07b28df16fa8d886a84975",
+   "bytes": 15436
   },
   "calls/laughing-kookaburra.m4a": {
    "sha256": "7f95ec5559d8953214cfef32b83d2d7c5605781965ebdda5fe030b5b15f2313b",
@@ -1405,7 +1413,7 @@
   "features": 35,
   "viewpoints": 24,
   "images": 17,
-  "calls": 7,
+  "calls": 8,
   "catalogueEntries": 25,
   "audio": 306
  },
@@ -1416,7 +1424,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:52Z",
+ "updatedAt": "2026-12-31T11:30:18Z",
  "website": "https://www.monkeyhaven.org/",
  "ticketShop": "https://monkeyhaven.digitickets.co.uk/tickets"
 }

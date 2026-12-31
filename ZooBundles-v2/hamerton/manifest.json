@@ -1,6 +1,6 @@
 {
  "id": "hamerton",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Hamerton Zoo Park",
   "en": "Hamerton Zoo Park",
@@ -29,8 +29,8 @@
    "bytes": 10808
   },
   "species.json": {
-   "sha256": "9f4c9210472485075498e0cf04796e5b7f5ced516fb4838ecaf2732719ced304",
-   "bytes": 401108
+   "sha256": "a29bd712b0bab960d20d641a6cb32d783fa19756a5accc1d6c1974ff28cd2eca",
+   "bytes": 401452
   },
   "paths.geojson": {
    "sha256": "4f4b309079983addfb0eee4b65359b6317fd71e8e68fd864f860abfa7c4b3d13",
@@ -144,6 +144,10 @@
    "sha256": "d56fba8db6bb121886e5965e20872baa999213ddc8ba72f73e6b6cae315f2c1e",
    "bytes": 17402
   },
+  "calls/european-pond-turtle.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
   "calls/white-stork.webp": {
    "sha256": "e2dcbe50c51823c5494eeb72390cf6549a3f5145eb1481994ca8fb06a6ba5fdf",
    "bytes": 16964
@@ -157,8 +161,8 @@
    "bytes": 25548
   },
   "calls/tawny-frogmouth.m4a": {
-   "sha256": "505237268602088d1a5a3aaea38e802573cf140361a8eaa974ae3422d8b50542",
-   "bytes": 37519
+   "sha256": "a5094f9b28bf97f4f6d0e2f84cf1789096f7bb84347f772d3a3f2266cf8bc38a",
+   "bytes": 38137
   },
   "calls/miniature-mediterranean-donkey.m4a": {
    "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
@@ -245,8 +249,8 @@
    "bytes": 37803
   },
   "calls/brahminy-myna.m4a": {
-   "sha256": "be15916527fb706476b8f349d1451889b5edaa8bab59ef4c1b0d287ae91db421",
-   "bytes": 12172
+   "sha256": "452be392ea3c5fbf39c5cc35b6af31388a58e1ae1e9cadfb5e53366162a76afe",
+   "bytes": 12275
   },
   "calls/alpaca.webp": {
    "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
@@ -319,6 +323,10 @@
   "calls/saurus-crane.webp": {
    "sha256": "e471b2c5caf1c8dac83e309aad993cd6993268d7329f828bfa31a6cc9adad914",
    "bytes": 16494
+  },
+  "calls/european-pond-turtle.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
   },
   "calls/bush-budgerigar.m4a": {
    "sha256": "d9091d26e499f5ea35c2b0137d803a9a8bcc99a8e3d7f1051012b2e7684e8565",
@@ -5141,7 +5149,7 @@
   "features": 33,
   "viewpoints": 54,
   "images": 63,
-  "calls": 37,
+  "calls": 38,
   "catalogueEntries": 105,
   "audio": 1134
  },
@@ -5152,7 +5160,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:48Z",
+ "updatedAt": "2026-12-31T11:30:04Z",
  "website": "https://www.hamertonzoopark.com/",
  "ticketShop": "https://hamertonzoopark.digitickets.co.uk/tickets"
 }

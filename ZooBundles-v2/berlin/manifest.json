@@ -1,6 +1,6 @@
 {
  "id": "berlin",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Zoo Berlin",
   "en": "Berlin Zoo",
@@ -29,8 +29,8 @@
    "bytes": 152757
   },
   "species.json": {
-   "sha256": "b6871f72daa19a9165f982ed8f8c691d9ccf8688d10879cc75fe758d91c2b49b",
-   "bytes": 357172
+   "sha256": "c018ef5620e23a1114959c9d23803da9a0dea173da037acf05be2cb31b3ca2bd",
+   "bytes": 358709
   },
   "paths.geojson": {
    "sha256": "ae886bf6bb1dc5a3a9f354818c5a6716412c15d8458917030f34ff2213ede8f3",
@@ -68,9 +68,17 @@
    "sha256": "9eb36c068fbd6b5fe68b507376755787339359af563076f7f44abbaf3e688518",
    "bytes": 19194
   },
+  "calls/seehund.m4a": {
+   "sha256": "5074212bdf9f2062e226d94e1784a289d35ef3b875a03d92b5ae8dc903c8bc17",
+   "bytes": 27546
+  },
   "calls/bonobo.webp": {
    "sha256": "14972799cd95a2699a35bb63b6dd873a12f3ac81e3d47cf9cd94e8b9bb6cb041",
    "bytes": 17466
+  },
+  "calls/grosser-panda.m4a": {
+   "sha256": "fb494863287bd29972ac0f09c04f5f4aaf6cc55ef61f2b639e7c843e40b9ae78",
+   "bytes": 8660
   },
   "calls/europaeischer-wolf.webp": {
    "sha256": "66d7982c69dd97521f2cbb45583047d144478715dbf5188b9bc664f998725456",
@@ -96,6 +104,10 @@
    "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
    "bytes": 14738
   },
+  "calls/sumatra-orang-utan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
+  },
   "calls/kalifornischer-seeloewe.m4a": {
    "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
    "bytes": 37693
@@ -111,6 +123,10 @@
   "calls/afrikanischer-loewe.m4a": {
    "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
    "bytes": 27411
+  },
+  "calls/sumatra-orang-utan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
   },
   "calls/noerdlicher-streifenkiwi.m4a": {
    "sha256": "860cbbaa85dba883be7823a8038c9b4dcb15ab7181735bf2ec256feed57d7015",
@@ -133,8 +149,8 @@
    "bytes": 15218
   },
   "calls/chileflamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/bonobo.m4a": {
    "sha256": "3b0fde91dae7878f1ab8113bb1ebf97f03b4eed09bf00291a11e544cbd278aef",
@@ -193,8 +209,8 @@
    "bytes": 17900
   },
   "calls/dromedar.m4a": {
-   "sha256": "f0bcf9e76cd2c4225ecaddbb0f8880910dea4615c971cba1a499a8e5ccc15071",
-   "bytes": 37864
+   "sha256": "e4d04055fcb16b7907c48878ba3995fdffea14585ba858209c658f2a02d6ddf9",
+   "bytes": 37922
   },
   "calls/flusspferd.webp": {
    "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
@@ -216,6 +232,10 @@
    "sha256": "22eadc0a0605f3fada32edb4da31686b9f197f608bd1e97d386afc844fe3fd4c",
    "bytes": 21898
   },
+  "calls/seehund.webp": {
+   "sha256": "493a9ffe9a66505e6ad5e4756f8cc3a18f66bdbfd3d03952dec5e66df7dcfa54",
+   "bytes": 14834
+  },
   "calls/flusspferd.m4a": {
    "sha256": "e19b17df978a1e453350f25e8729c823cd9a2750c46729c95d35a0b7b5d91cd9",
    "bytes": 11533
@@ -227,6 +247,10 @@
   "calls/sardischer-zwergesel.m4a": {
    "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
    "bytes": 37921
+  },
+  "calls/grosser-panda.webp": {
+   "sha256": "2b48b80d3961fe7f3049ba595a9095dcfc391502627b43fa083c17dff5266859",
+   "bytes": 14562
   },
   "calls/asiatischer-elefant.webp": {
    "sha256": "18879ac4ea9e55f1fb615ddf4bce0714d2d365f5150b9666027d65fcd34a7baa",
@@ -301,8 +325,8 @@
    "bytes": 12636
   },
   "calls/indische-laufente.m4a": {
-   "sha256": "4763b7ff7780720df4009b335334596df91536fa8aa001869bb5add038822036",
-   "bytes": 27563
+   "sha256": "0369e5a3cbd463672c66f881d9d718323476a7589094c313c4fd01d84cd1c735",
+   "bytes": 27629
   },
   "images/taxon-rhinoceros-unicornis.jpg": {
    "sha256": "667e496ace4cb65d6988e453b637b95fe8472c64c1f06ead435fac40f3e379cd",
@@ -4345,7 +4369,7 @@
   "features": 273,
   "viewpoints": 181,
   "images": 54,
-  "calls": 32,
+  "calls": 35,
   "animalLocations": 1,
   "catalogueEntries": 55,
   "audio": 954
@@ -4358,7 +4382,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:05Z",
+ "updatedAt": "2026-12-31T11:29:35Z",
  "website": "https://www.zoo-berlin.de/",
  "ticketShop": "https://shop.zoo-berlin.de/"
 }

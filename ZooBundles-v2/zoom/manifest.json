@@ -1,6 +1,6 @@
 {
  "id": "zoom",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "ZOOM Erlebniswelt",
   "en": "ZOOM Erlebniswelt",
@@ -29,8 +29,8 @@
    "bytes": 84135
   },
   "species.json": {
-   "sha256": "8e80dbfec70f983f28548da9782a150dfde51b61634e3b7d0c1d3337711a78bc",
-   "bytes": 447028
+   "sha256": "8d5c39c184655f27371ffe69a1376513bec9b88da66a05ecb669a8c1663c95d5",
+   "bytes": 450965
   },
   "paths.geojson": {
    "sha256": "48bc3497b0642791b86769afe5231bc70be528a8ff5d9338c59f3271f85c8742",
@@ -80,6 +80,10 @@
    "sha256": "68592c2d9d1ea3f3e9f2894e6e9ee1fc1b71be6c4ee5fcf7c4d8a0003c06e207",
    "bytes": 20268
   },
+  "calls/grosser-kudu.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
+  },
   "calls/katta.m4a": {
    "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
    "bytes": 33811
@@ -103,6 +107,10 @@
   "calls/kanadischer-biber.webp": {
    "sha256": "d6f6c190c198a75bb6138059f90977cc24a8c6e6812201138aee2c4a3af787f6",
    "bytes": 15696
+  },
+  "calls/nubische-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
   },
   "calls/klippschliefer.m4a": {
    "sha256": "8c01cf576ef1350fc7b576437dbffa67b5a8f888f35c304427193c2aca002cc6",
@@ -128,6 +136,10 @@
    "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
    "bytes": 15218
   },
+  "calls/sumatra-orang-utan.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
+  },
   "calls/kalifornischer-seeloewe.m4a": {
    "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
    "bytes": 37693
@@ -151,6 +163,10 @@
   "calls/loewe.webp": {
    "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
    "bytes": 16112
+  },
+  "calls/sumatra-orang-utan.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
   },
   "calls/meerschweinchen.m4a": {
    "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
@@ -199,6 +215,10 @@
   "calls/erdmaennchen.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
+  },
+  "calls/springbock.m4a": {
+   "sha256": "b62daa497ac6223b13e9c9b0390bcee8af6d397da1ce67eff3ae2a878f4b8e22",
+   "bytes": 17654
   },
   "calls/elch.webp": {
    "sha256": "2498fc7c48badba67dce868fa7a9b43a1b1dec664427830e86d67671bd12c2b1",
@@ -264,6 +284,10 @@
    "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
    "bytes": 16286
   },
+  "calls/nubische-giraffe.webp": {
+   "sha256": "20dabd4fc286f145954f464f4801c6226cf8994dee65ccbc26d54079af3367a9",
+   "bytes": 23376
+  },
   "calls/elch.m4a": {
    "sha256": "9906d8c6ea5a063c2869a0dd330ddf219524aadfadc12561c441a95c3e43a1c4",
    "bytes": 14093
@@ -288,6 +312,10 @@
    "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
    "bytes": 16132
   },
+  "calls/anubispavian.webp": {
+   "sha256": "2c0004c3e3daa858e4732260988bdc4650ccd85b6bef56314077e481fdbe3d51",
+   "bytes": 21470
+  },
   "calls/kamtschatkabaer.webp": {
    "sha256": "9bd1858587114055d9c1792e46318ea904325bcbf7be41a5bda27c068f9e3ab1",
    "bytes": 19998
@@ -307,6 +335,14 @@
   "calls/rothalsgans.m4a": {
    "sha256": "e24faa0921c3b2940bf701e98511cb12f13b4125ced85aaa206859569a96152f",
    "bytes": 25240
+  },
+  "calls/anubispavian.m4a": {
+   "sha256": "16990713f3f0dfb6302d9bc1e81b5b40de68e5839123df735e548bcf8e5f77ba",
+   "bytes": 14812
+  },
+  "calls/rothalsstrauss.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/hausesel.webp": {
    "sha256": "5fb7a4caa4b29c107e34997bfdb303535f2f5d44e0b6ad3d28fbfb21a5c43348",
@@ -364,9 +400,29 @@
    "sha256": "887c32a1bcef9ac6010f78c1dda79333e7c4252cf0af3b3e15a1753c07d90879",
    "bytes": 20030
   },
+  "calls/elenantilope.m4a": {
+   "sha256": "c80991521f074185ef3feea35bf7a0a6f46db9648a8f6a9c9afabdce6a103743",
+   "bytes": 21192
+  },
   "calls/klippschliefer.webp": {
    "sha256": "aa2e589a11cfc2a6626c2464ca4d1576c3441229f07e37ff1e7391e74321a035",
    "bytes": 15310
+  },
+  "calls/rothalsstrauss.webp": {
+   "sha256": "d847dd4ff6f560456d7b049330192f907f1bbaee24a438c8366ba484f5243797",
+   "bytes": 18896
+  },
+  "calls/elenantilope.webp": {
+   "sha256": "1207f469560a97da84730097c35255fb2d1d81b061387f498baf23ab9f2d1bb6",
+   "bytes": 18562
+  },
+  "calls/springbock.webp": {
+   "sha256": "79f38d765f6d93b805365fe4d44ecc276e00f26031db6ac0f254df60821c0bac",
+   "bytes": 18574
+  },
+  "calls/grosser-kudu.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
   },
   "images/taxon-lynx-lynx.jpg": {
    "sha256": "0da57a19518d4b3b2661df8f50c618f0f3946148c59d860dc3839a398a84976c",
@@ -4997,7 +5053,7 @@
   "features": 189,
   "viewpoints": 134,
   "images": 68,
-  "calls": 40,
+  "calls": 47,
   "animalLocations": 0,
   "catalogueEntries": 77,
   "audio": 1087
@@ -5010,7 +5066,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:11Z",
+ "updatedAt": "2026-12-31T11:31:08Z",
  "website": "https://www.zoom-erlebniswelt.de/",
  "ticketShop": "https://shop.zoom-erlebniswelt.de/"
 }

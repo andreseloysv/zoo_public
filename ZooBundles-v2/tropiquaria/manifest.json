@@ -1,6 +1,6 @@
 {
  "id": "tropiquaria",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Tropiquaria",
   "en": "Tropiquaria",
@@ -29,8 +29,8 @@
    "bytes": 6347
   },
   "species.json": {
-   "sha256": "faaf695b50b854232ee2875c1d5e9de17655ef230a8b67dd1514f8d5dc22366a",
-   "bytes": 250632
+   "sha256": "e46e3432cc8cb72dd934a04f137e12e478d93feb125f954824e3ec95a3becc66",
+   "bytes": 250957
   },
   "paths.geojson": {
    "sha256": "e0f998fc3c426202e6e39d3a9da6391b5c57f456c301bbb9ecec2918e43683b8",
@@ -81,8 +81,8 @@
    "bytes": 15080
   },
   "calls/indian-peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/black-and-white-ruffed-lemur.m4a": {
    "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
@@ -129,8 +129,8 @@
    "bytes": 21548
   },
   "calls/white-cheeked-turaco.m4a": {
-   "sha256": "065b4a0c184a6e10a118818ce2d3ac720adad5d9ed53bd26f3e413c5d113a485",
-   "bytes": 38667
+   "sha256": "eab7fa3b121499f8880336769966dcc2fc9335b342af48f44d5328f3880055f4",
+   "bytes": 37781
   },
   "calls/ring-tailed-coati.m4a": {
    "sha256": "2c3cd16937c6aff1f8274ff257af2d77d20c1604b526065e1d65c6cec123cf07",
@@ -149,8 +149,8 @@
    "bytes": 17628
   },
   "calls/bobcat.m4a": {
-   "sha256": "e9ab4284050bdc6f843936b3a86d0c6ad96e2f7df051876578d69c003b287d7e",
-   "bytes": 29270
+   "sha256": "51ce26fc5caabdaacb5a37fdb7d7b1226bcc67709f972d7e5d69a99466fb571e",
+   "bytes": 29297
   },
   "calls/serval.webp": {
    "sha256": "32eff3e64573f56223491abbdc2a01467c5e6518993a68da687f6413a8ac7c14",
@@ -159,6 +159,10 @@
   "calls/meerkats.m4a": {
    "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
    "bytes": 25196
+  },
+  "calls/amazon-milk-frogs.m4a": {
+   "sha256": "1526b92ad272f75b80009e91d7e10f96cd39b1afdcbda17e0087268171d4a327",
+   "bytes": 33894
   },
   "calls/american-red-squirrels.m4a": {
    "sha256": "9dfbfc421c81ebe309c3086a0c785db78d7065ee8971d02f9d49098adac469d5",
@@ -207,6 +211,10 @@
   "calls/guinea-pigs.webp": {
    "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
    "bytes": 13680
+  },
+  "calls/amazon-milk-frogs.webp": {
+   "sha256": "81af08d9b8ad8271775fee0b2e41f9c5dba849a267af3b996db9c7bb57006abf",
+   "bytes": 14218
   },
   "calls/greater-rhea.m4a": {
    "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
@@ -3189,7 +3197,7 @@
   "features": 14,
   "viewpoints": 20,
   "images": 39,
-  "calls": 21,
+  "calls": 22,
   "catalogueEntries": 56,
   "audio": 702
  },
@@ -3200,7 +3208,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:53Z",
+ "updatedAt": "2026-12-31T11:30:54Z",
  "website": "https://www.tropiquaria.co.uk/",
  "ticketShop": "https://www.tropiquaria.co.uk/tickets/"
 }

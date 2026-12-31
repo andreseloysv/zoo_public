@@ -1,6 +1,6 @@
 {
  "id": "folly-farm",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Folly Farm Adventure Park & Zoo",
   "en": "Folly Farm Adventure Park & Zoo",
@@ -29,8 +29,8 @@
    "bytes": 22486
   },
   "species.json": {
-   "sha256": "ccaedf73dcbbffb2a6d2793ca40ba55e2b75165b2274ef41f6d6dff139c54346",
-   "bytes": 358866
+   "sha256": "288ebf55fe9f13c355c09d7988852eb2782fe9a62de1471a752dfd0e03f82e78",
+   "bytes": 359689
   },
   "paths.geojson": {
    "sha256": "b7916ebb49c15e3cf0e173a9569a3a528f9d07d8816b8bcf8da3acb83c3bf64d",
@@ -128,6 +128,10 @@
    "sha256": "112b044a4886142e8ec2d234df2c95651fb64f2c6446d1460a509ad09e4c3983",
    "bytes": 19346
   },
+  "calls/dhole.webp": {
+   "sha256": "2bc51ce95ddb969095eaac17a52cf35e56accebe72296ca460cf8ce01413a560",
+   "bytes": 28902
+  },
   "calls/emu.webp": {
    "sha256": "c86300e2c8c77033669e2f25170be23ff6466b75510e63d19ca88b17ddbd82f1",
    "bytes": 19918
@@ -160,6 +164,10 @@
    "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
    "bytes": 21636
   },
+  "calls/european-pond-turtle.webp": {
+   "sha256": "236e9e8c35f45ed42a77f03f93672b8216a3ec039ab8564a2adb8b5b8791da4e",
+   "bytes": 20632
+  },
   "calls/bronze-turkey.webp": {
    "sha256": "c307de5c0b4f2df4d67aa102bb317570e6ea67d89b8eb4edcfc9f213326c7347",
    "bytes": 21216
@@ -187,6 +195,10 @@
   "calls/masked-lapwing.m4a": {
    "sha256": "583519d2dd46638401cfbfbf2196ca162046f4c1263a8df9dff519229a9bd10b",
    "bytes": 32660
+  },
+  "calls/dhole.m4a": {
+   "sha256": "da93e1b14bb53d1b4dda702bfce4d26ee3f192b1a5d527a562f560e4cd9a0b1b",
+   "bytes": 16850
   },
   "calls/humboldt-penguin.m4a": {
    "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
@@ -233,12 +245,12 @@
    "bytes": 33811
   },
   "calls/kunekune-pig.m4a": {
-   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
-   "bytes": 29668
+   "sha256": "48d5742ca767948f15076e831a4ba8a258fe064191fe41c0573faaa3f22a345e",
+   "bytes": 29463
   },
   "calls/inca-tern.m4a": {
-   "sha256": "0200dee7ef97b143c7c31707f72754414df030519fba2b2a50f503bd6f4dd0b3",
-   "bytes": 19770
+   "sha256": "6c454050fe9313025cd5d89070b57f9b8cb06fc6109e01a4e63f0dff42fb1e2e",
+   "bytes": 18958
   },
   "calls/white-rumped-shama.m4a": {
    "sha256": "fa0081096688d8de29b2807ef53121cb813b233304a3164e573e606cf3931bc9",
@@ -269,8 +281,8 @@
    "bytes": 20642
   },
   "calls/chilean-flamingo.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/red-deer.webp": {
    "sha256": "b58a010877d5aac28ea3625853fce4082d00a92678942fe57c6b41a1ad7d96bd",
@@ -291,6 +303,10 @@
   "calls/alpaca.m4a": {
    "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
    "bytes": 25197
+  },
+  "calls/european-pond-turtle.m4a": {
+   "sha256": "ffbd86e3bd724a2fd0339289222f592a978e1d1c4095ec7fe630a96e9a67d223",
+   "bytes": 17107
   },
   "calls/valais-blacknose-sheep.webp": {
    "sha256": "e6337fb7bcc68a02e2d7b1fcaf60b7bc870ed00bab3caae2667f6762bafea348",
@@ -4577,7 +4593,7 @@
   "features": 52,
   "viewpoints": 60,
   "images": 56,
-  "calls": 33,
+  "calls": 35,
   "catalogueEntries": 93,
   "audio": 1008
  },
@@ -4588,7 +4604,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:52Z",
+ "updatedAt": "2026-12-31T11:29:56Z",
  "website": "https://www.folly-farm.co.uk/",
  "ticketShop": "https://www.folly-farm.co.uk/buy-tickets/"
 }

@@ -1,6 +1,6 @@
 {
  "id": "johnsons",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Johnson's Zoological Gardens",
   "en": "Johnson's Zoological Gardens",
@@ -29,8 +29,8 @@
    "bytes": 4725
   },
   "species.json": {
-   "sha256": "a5d7023e85ad06a415fac6b2a20e665ce908ac3d37fd37f42ef089392c3bd1b8",
-   "bytes": 301395
+   "sha256": "daf1565105d0743d582fde538c35d5229257b51fa2744eea10ac35ba8dcb8f45",
+   "bytes": 302794
   },
   "paths.geojson": {
    "sha256": "7e840eb372f2e652abe2c72574b104b9909749caae2eddb884c2059b9f51bb8c",
@@ -56,6 +56,10 @@
    "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
    "bytes": 17366
   },
+  "calls/tufted-duck.webp": {
+   "sha256": "7bf36033377b60891438dcf08832374d3e09f1ac93df20c9557d1daefa3feeb1",
+   "bytes": 15492
+  },
   "calls/african-lion.m4a": {
    "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
    "bytes": 27411
@@ -79,6 +83,10 @@
   "calls/highland-cow.webp": {
    "sha256": "85650411c0aec611549d2759bcc62dd61dc4733365dbd14cc05ecfcd6b4898e4",
    "bytes": 30496
+  },
+  "calls/tufted-duck.m4a": {
+   "sha256": "668f354f971a3f216012d70d41229beddc8d3d0671f828b20ee004fc2d37dbff",
+   "bytes": 32212
   },
   "calls/eurasian-eagle-owl.m4a": {
    "sha256": "e4811e365ad1851af000d2c1922b2e37526defb3730b8f5407b9281659527ec8",
@@ -109,8 +117,8 @@
    "bytes": 15218
   },
   "calls/indian-peafowl.m4a": {
-   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
-   "bytes": 37860
+   "sha256": "aab40f4e3c5783c08ee51eaeac8b099415c0371555d1fc6074c3fcabacd8e9a3",
+   "bytes": 28316
   },
   "calls/highland-cow.m4a": {
    "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
@@ -144,13 +152,25 @@
    "sha256": "3cecfe0ce9c33ea678fedfc073cd20c9ab0485507e2b9826b08a5af74a5507c8",
    "bytes": 25082
   },
+  "calls/nile-crocodile.m4a": {
+   "sha256": "ff963feb17946cc39323b395aabbee91626e66ecab60063b7d23dd582a7a0957",
+   "bytes": 13380
+  },
   "calls/bengal-tiger.webp": {
    "sha256": "d56fba8db6bb121886e5965e20872baa999213ddc8ba72f73e6b6cae315f2c1e",
    "bytes": 17402
   },
+  "calls/ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
+  },
   "calls/sulcata-tortoise.webp": {
    "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
    "bytes": 16286
+  },
+  "calls/nile-crocodile.webp": {
+   "sha256": "41421e93d26c1528b7a08e981ea2320736c7986b5ca4347fb74fb3200bc6414d",
+   "bytes": 11916
   },
   "calls/asian-small-clawed-otter.webp": {
    "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
@@ -199,6 +219,10 @@
   "calls/slender-tailed-meerkat.webp": {
    "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
    "bytes": 18982
+  },
+  "calls/ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
   },
   "calls/californian-rabbit.webp": {
    "sha256": "2c01c93836f2f672bbb469cadd06d3a9bb0e7d91cbecd5666af49e1f22c75b96",
@@ -3821,7 +3845,7 @@
   "features": 14,
   "viewpoints": 27,
   "images": 47,
-  "calls": 24,
+  "calls": 27,
   "catalogueEntries": 54,
   "audio": 846
  },
@@ -3832,7 +3856,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:56Z",
+ "updatedAt": "2026-12-31T11:30:15Z",
  "website": "https://www.johnsonsofoldhurst.co.uk/",
  "ticketShop": null
 }

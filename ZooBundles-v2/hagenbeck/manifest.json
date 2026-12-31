@@ -1,6 +1,6 @@
 {
  "id": "hagenbeck",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Tierpark Hagenbeck",
   "en": "Hagenbeck Zoo",
@@ -29,8 +29,8 @@
    "bytes": 130481
   },
   "species.json": {
-   "sha256": "e5a64c30364ee55351c2e1954bd153759bb134652b62a6f959fd9682e87088ef",
-   "bytes": 466803
+   "sha256": "2fc53793da6bf746b949e2d25b8c23d51ab7de9c43b6640439d359fc878bafc1",
+   "bytes": 469303
   },
   "paths.geojson": {
    "sha256": "a19c357059c7645a5a443c9000e8ae5172f6d373ebfba41f78f1a354eab7b84c",
@@ -51,6 +51,10 @@
   "calls/taxon-ursus-arctos-beringianus.m4a": {
    "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
    "bytes": 36582
+  },
+  "calls/taxon-alca-torda.webp": {
+   "sha256": "53210e395d6ee9efbd49d0b5ac0a0b7447616f9a0eb7a44f5c11b228e4c5e121",
+   "bytes": 16538
   },
   "calls/taxon-antilope-cervicapra.webp": {
    "sha256": "06fdb5a4621bda329912716e8ecd5d388b69757a6f45200edb88d71c3e1fc718",
@@ -73,8 +77,8 @@
    "bytes": 35589
   },
   "calls/taxon-cervus-canadensis.m4a": {
-   "sha256": "af3c70ecb6eb57d6b05a4dc4b6e1663e9ebcd4913ae1a062b4a5ab6230965d66",
-   "bytes": 25515
+   "sha256": "b6656d75cee21aca61b82416dcaf687e82170b431b2ea49ade5d0dc8c14e376d",
+   "bytes": 25616
   },
   "calls/taxon-camelus-bactrianus.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
@@ -83,6 +87,10 @@
   "calls/taxon-antigone-vipio.m4a": {
    "sha256": "9dd5d86de60ad90f1fac11349a4aac2cabf6822f0ed0c1aae0941d0ecbf6f7ca",
    "bytes": 39032
+  },
+  "calls/taxon-alca-torda.m4a": {
+   "sha256": "9b39b5fa10e605948c5e1fd0556abe48f67609a6a71f32216a8098187c49e18e",
+   "bytes": 17668
   },
   "calls/taxon-trichoglossus-haematodus.webp": {
    "sha256": "a2dfe5269ebf601c7dc1d363824aecf84f12dac8fa1214bda25e531adefcb482",
@@ -132,6 +140,10 @@
    "sha256": "87b6468bb0e5b0eb4e9d95bb6f1ac1c5b87b513452fb66032679d05aeeaae414",
    "bytes": 13942
   },
+  "calls/taxon-chelus-fimbriatus.webp": {
+   "sha256": "acf00c86e6760af884703463255a2995afc89dd1a3e463bb5075bc7db92cb104",
+   "bytes": 16684
+  },
   "calls/taxon-cervus-nippon-pseudaxis.m4a": {
    "sha256": "21fca612b35b2ca0b2dffb6120db98a83c2d192997da42208008d83d63ae5599",
    "bytes": 11564
@@ -145,8 +157,8 @@
    "bytes": 25332
   },
   "calls/taxon-phoenicopterus-chilensis.m4a": {
-   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
-   "bytes": 18177
+   "sha256": "d4b3e6eaebca67f81bae8c6b815a75d8509458e7e24d3a243c06cddfa5bda917",
+   "bytes": 17536
   },
   "calls/taxon-aepyceros-melampus.m4a": {
    "sha256": "8248eb598b442fdb6ea77887c8af7c2d3ebbdbf2f20a923aeafd3437f12056bd",
@@ -160,6 +172,10 @@
    "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
    "bytes": 26392
   },
+  "calls/taxon-crocodylus-niloticus.webp": {
+   "sha256": "41421e93d26c1528b7a08e981ea2320736c7986b5ca4347fb74fb3200bc6414d",
+   "bytes": 11916
+  },
   "calls/taxon-pteronura-brasiliensis.m4a": {
    "sha256": "edda17e62f428fdb202c73b96055f9d350b32afa540b32b56f756299b6dc304c",
    "bytes": 35209
@@ -171,6 +187,10 @@
   "calls/taxon-phoenicopterus-chilensis.webp": {
    "sha256": "f7c54edc7088eaabc3618450464a44c93ded391f274e8030338610b1882bb582",
    "bytes": 26582
+  },
+  "calls/taxon-crocodylus-niloticus.m4a": {
+   "sha256": "ff963feb17946cc39323b395aabbee91626e66ecab60063b7d23dd582a7a0957",
+   "bytes": 13380
   },
   "calls/taxon-rhea-americana.m4a": {
    "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
@@ -187,6 +207,10 @@
   "calls/taxon-equus-quagga-chapmani.webp": {
    "sha256": "cc0d8eb42eee94fd10e0fc4f9b038f728602a0711e61cd523bb5c074edf1568d",
    "bytes": 25898
+  },
+  "calls/taxon-pongo-abelii.m4a": {
+   "sha256": "9970f850b41bd64b9f4d856b285ba6912c9a0cb39270116adadc2025e5ef0212",
+   "bytes": 5385
   },
   "calls/taxon-tockus-deckeni.webp": {
    "sha256": "9bd4617076beb15ea4e7deeeea6641d52a4831749b1b9021cf86a14fd8e22d34",
@@ -248,6 +272,10 @@
    "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
    "bytes": 17900
   },
+  "calls/taxon-tragelaphus-strepsiceros.m4a": {
+   "sha256": "5b295f6cf422c1faac1f326c6f0db0bb7abf7e0b2499bffc17b539066a084fe2",
+   "bytes": 7703
+  },
   "calls/taxon-spheniscus-humboldti.webp": {
    "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
    "bytes": 14144
@@ -271,6 +299,10 @@
   "calls/taxon-phoenicopterus-roseus.m4a": {
    "sha256": "0eb36888017aba0ce3ada3240ef0cdcaecfbf62d69dfb29d873652bdf445c0b1",
    "bytes": 27913
+  },
+  "calls/taxon-chelus-fimbriatus.m4a": {
+   "sha256": "3494043bc97f5cd4a06d8c5058b9c13d9be19964cca9f1f6d288fe2eafd4d94c",
+   "bytes": 8920
   },
   "calls/taxon-bos-taurus-f-indicus.m4a": {
    "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
@@ -308,6 +340,10 @@
    "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
    "bytes": 11174
   },
+  "calls/taxon-pongo-abelii.webp": {
+   "sha256": "2ad073c071fb47315b0948b904608415d07be386b36f751bff5a8f3581955531",
+   "bytes": 17814
+  },
   "calls/taxon-phoenicopterus-roseus.webp": {
    "sha256": "032bc00ca7eda540e088fa19a3682966e44f8313ff9913fd5539f12662f51593",
    "bytes": 26420
@@ -335,6 +371,10 @@
   "calls/taxon-grus-japonensis.m4a": {
    "sha256": "c8fa932d0acb34c547a3023f7399298150bd45a5c20dd19b25d58529531023cb",
    "bytes": 28118
+  },
+  "calls/taxon-tragelaphus-strepsiceros.webp": {
+   "sha256": "03c6523f1555063f1d4602ca90253434bdd4b864efeb0944949bb02eb8d805d4",
+   "bytes": 12398
   },
   "images/taxon-antigone-vipio.jpg": {
    "sha256": "32be6bdc73298c9499c53cf39f8a8d7a894a7b67870cf184230d04e273192238",
@@ -5113,7 +5153,7 @@
   "features": 262,
   "viewpoints": 131,
   "images": 72,
-  "calls": 36,
+  "calls": 41,
   "animalLocations": 8,
   "catalogueEntries": 73,
   "audio": 1120
@@ -5128,7 +5168,7 @@
   "Some OSM animal labels, translations and taxon identifiers conflict with official profiles. Official source taxonomy takes precedence; approximate point-based enclosures have automatic guide disabled pending on-site verification.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-31T07:48:04Z",
+ "updatedAt": "2026-12-31T11:30:04Z",
  "website": "https://www.hagenbeck.de/",
  "ticketShop": "https://shop.hagenbeck.de/"
 }

@@ -1,6 +1,6 @@
 {
  "id": "yorkshire-wildlife-park",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Yorkshire Wildlife Park",
   "en": "Yorkshire Wildlife Park",
@@ -29,8 +29,8 @@
    "bytes": 99124
   },
   "species.json": {
-   "sha256": "7ce49951697e4553c3a7159b644203d519cd2bf295e79efb9f712e2916923c42",
-   "bytes": 290306
+   "sha256": "7be68ace337f065b94415ea03dce0a8e1f64d7ec95048708d7fa2224dafea7dd",
+   "bytes": 291911
   },
   "paths.geojson": {
    "sha256": "f0b5ad6660b84852dd0b8b3f9298c08ec150a974ec6a33bb0ef4eb599e56c1e0",
@@ -52,9 +52,17 @@
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
    "bytes": 26296
   },
+  "calls/eland.m4a": {
+   "sha256": "c80991521f074185ef3feea35bf7a0a6f46db9648a8f6a9c9afabdce6a103743",
+   "bytes": 21192
+  },
   "calls/capybara.m4a": {
    "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
    "bytes": 12261
+  },
+  "calls/rothschild-giraffe.m4a": {
+   "sha256": "7134bfcd6ef21b33326ac7d81760f0c8b46611019f5ce0316a326369295c84b6",
+   "bytes": 9924
   },
   "calls/lion.m4a": {
    "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
@@ -71,6 +79,10 @@
   "calls/lar-gibbon.webp": {
    "sha256": "ee784ad453df7edab44222cc2836f538f794f8d24542da9e5200e1b0451acc92",
    "bytes": 11024
+  },
+  "calls/rothschild-giraffe.webp": {
+   "sha256": "416527ede5bfb6827698fcb6881df79af72b4a7ae8069371dbe03e368cc9a524",
+   "bytes": 14962
   },
   "calls/giant-otter.webp": {
    "sha256": "a0beeb3d0c2da7df49f577b1090cdb7a99d5d423cd596d5f05c633245b36f15d",
@@ -148,6 +160,10 @@
    "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
    "bytes": 33811
   },
+  "calls/baboon.webp": {
+   "sha256": "cc3f61dc8d515b0d56233a554e2faa5dc3b4fdf1779e3c84aea48a69ba5875dc",
+   "bytes": 20180
+  },
   "calls/african-penguin.m4a": {
    "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
    "bytes": 34021
@@ -163,6 +179,10 @@
   "calls/sea-lion.webp": {
    "sha256": "887c32a1bcef9ac6010f78c1dda79333e7c4252cf0af3b3e15a1753c07d90879",
    "bytes": 20030
+  },
+  "calls/baboon.m4a": {
+   "sha256": "39044f5eb4a9e3840be1e3c1254551462e1c0e507649b698307d159adeb75ae2",
+   "bytes": 13371
   },
   "calls/lion.webp": {
    "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
@@ -187,6 +207,10 @@
   "calls/spotted-hyena.webp": {
    "sha256": "51f1b49883b54b07875a53906219d78596a7915cc9180204b84f5a978482b8b8",
    "bytes": 21756
+  },
+  "calls/eland.webp": {
+   "sha256": "1207f469560a97da84730097c35255fb2d1d81b061387f498baf23ab9f2d1bb6",
+   "bytes": 18562
   },
   "calls/ring-tailed-lemur.webp": {
    "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
@@ -3629,7 +3653,7 @@
   "features": 204,
   "viewpoints": 133,
   "images": 45,
-  "calls": 19,
+  "calls": 22,
   "catalogueEntries": 45,
   "audio": 810
  },
@@ -3640,7 +3664,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:37Z",
+ "updatedAt": "2026-12-31T11:31:05Z",
  "website": "https://www.yorkshirewildlifepark.com/",
  "ticketShop": "https://bookings.yorkshirewildlifepark.com/book/admission/5"
 }

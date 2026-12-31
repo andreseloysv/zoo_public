@@ -1,6 +1,6 @@
 {
  "id": "whipsnade",
- "version": 2,
+ "version": 3,
  "name": {
   "de": "Whipsnade Zoo",
   "en": "Whipsnade Zoo",
@@ -29,8 +29,8 @@
    "bytes": 85654
   },
   "species.json": {
-   "sha256": "66c48b34f50fcd645f2f858216affed700f6f570d301d4764ab9f579ef488a88",
-   "bytes": 573092
+   "sha256": "831871cb133e1dee0880e9854db7c91eba7477cd2bf3a3a3f07edd617b0671f4",
+   "bytes": 574420
   },
   "paths.geojson": {
    "sha256": "d0058857d2632eea05e34aefae4f210dac4f374df6a6232d472fc881c924e887",
@@ -52,6 +52,10 @@
    "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
    "bytes": 26296
   },
+  "calls/common-eider.m4a": {
+   "sha256": "ebbfb312eb271d7faa2ccae195a7d958bf3cb68eccdc8b53baf1c19426422656",
+   "bytes": 34012
+  },
   "calls/guinea-pig.webp": {
    "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
    "bytes": 13680
@@ -59,6 +63,10 @@
   "calls/przewalskis-wild-horse.m4a": {
    "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
    "bytes": 9698
+  },
+  "calls/sulawesi-crested-macaque.webp": {
+   "sha256": "042e0022ee551b1fde08e50279797d39b8a71f865a1b154c2856fb41109bdb2e",
+   "bytes": 15478
   },
   "calls/victoria-crowned-pigeon.m4a": {
    "sha256": "a9561a8f5f1b39e33806093a7b7e8a18e994f2910c629d342c84a6d8e728e588",
@@ -145,8 +153,8 @@
    "bytes": 21750
   },
   "calls/wild-boar.m4a": {
-   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
-   "bytes": 29668
+   "sha256": "48d5742ca767948f15076e831a4ba8a258fe064191fe41c0573faaa3f22a345e",
+   "bytes": 29463
   },
   "calls/magpie-goose.m4a": {
    "sha256": "c3e8c8d652df3a4cf23414e491daafc20ea22c2bf88c22c348bfa4393b1d2a57",
@@ -163,6 +171,10 @@
   "calls/grey-parrot.m4a": {
    "sha256": "5c2365b209bc1c8b34dfe163664dc7b7f95b91bbcdf76d1c4efcd3ecf1c25cea",
    "bytes": 15439
+  },
+  "calls/common-ostrich.m4a": {
+   "sha256": "e683927a8c84f7dd4d0e90a7349a26d6d33c804dbd7f456deeefae2790163114",
+   "bytes": 11751
   },
   "calls/bar-headed-goose.m4a": {
    "sha256": "4d3a85cf779900e0846ae9519c0e27ed6d9d0e7ef593ab78b201f7778552eeb8",
@@ -312,6 +324,10 @@
    "sha256": "c438386321c3c00a30467ebe55add5205940a38c5062d4380617358f86df756a",
    "bytes": 18402
   },
+  "calls/common-ostrich.webp": {
+   "sha256": "69137d0a826515603710ff8ae0676bee0584a8deebdd3034c0e1c251529a3187",
+   "bytes": 19228
+  },
   "calls/hippopotamus.webp": {
    "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
    "bytes": 17144
@@ -368,6 +384,10 @@
    "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
    "bytes": 16112
   },
+  "calls/sulawesi-crested-macaque.m4a": {
+   "sha256": "f52e4717830e72431e5bf0fadc3efe657ffab54bc91bd345f0bb50f579bae2f9",
+   "bytes": 11706
+  },
   "calls/african-wild-dog.webp": {
    "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
    "bytes": 20430
@@ -423,6 +443,10 @@
   "calls/bactrian-camel.m4a": {
    "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
    "bytes": 21528
+  },
+  "calls/common-eider.webp": {
+   "sha256": "e6e9b1f5ae4622271293a19b2cf7ca75eb093ab9a28df5703fcf8ecba2c5f4e5",
+   "bytes": 11354
   },
   "calls/ring-tailed-lemur.webp": {
    "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
@@ -7305,7 +7329,7 @@
   "features": 180,
   "viewpoints": 122,
   "images": 90,
-  "calls": 51,
+  "calls": 54,
   "catalogueEntries": 142,
   "audio": 1620
  },
@@ -7316,7 +7340,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T07:48:38Z",
+ "updatedAt": "2026-12-31T11:31:03Z",
  "website": "https://www.whipsnadezoo.org/",
  "ticketShop": null
 }
