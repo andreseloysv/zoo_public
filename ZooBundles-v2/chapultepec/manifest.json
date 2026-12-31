@@ -1,6 +1,6 @@
 {
  "id": "chapultepec",
- "version": 3,
+ "version": 4,
  "name": {
   "de": "Zoo Chapultepec",
   "en": "Chapultepec Zoo",
@@ -29,8 +29,8 @@
    "bytes": 13194
   },
   "species.json": {
-   "sha256": "ba6f3cd19b81ab6c7290364d3c057cd8a324a361ac8288bc7088aac9cc55b021",
-   "bytes": 365256
+   "sha256": "53308795d805ad2b663c028c6bd05619604d352b3fc2199a4b1c0e23efa47450",
+   "bytes": 365583
   },
   "paths.geojson": {
    "sha256": "ba90d4e6e0856121515d08cdfcf96d3365c0f92263c5828565d7d265e4a57249",
@@ -71,6 +71,10 @@
   "calls/hiena-moteada.m4a": {
    "sha256": "5cc2f56a4b3714fc5df68aba1df3e221a2a786a73cfb7f6bbf291aa6fcb538f9",
    "bytes": 31336
+  },
+  "calls/muflon.m4a": {
+   "sha256": "8e97668d60d1e8a2ea4c8e14cc3d252799e3ff68f44ea0756e2998edc457fd53",
+   "bytes": 16432
   },
   "calls/condor-andino.m4a": {
    "sha256": "bfbc405de1dc5ec608163193fe99b089eb395c4d7d760230c63a9820fdfedecc",
@@ -195,6 +199,10 @@
   "calls/zopilote-rey.webp": {
    "sha256": "a872633412e27b565e93a6129203b42ec29148fd1bac918123453da5128945d2",
    "bytes": 20050
+  },
+  "calls/muflon.webp": {
+   "sha256": "fd137ff859979be24d1ae605bf0db43712ea2bf9e1c1320c3edf3b34fd6e5f58",
+   "bytes": 24902
   },
   "calls/antilope-acuatico.m4a": {
    "sha256": "3aa40387bdb62f983d9658217a7fe675f3142f4e8bb85a096adc430b9f1cd4bc",
@@ -4625,7 +4633,7 @@
   "features": 38,
   "viewpoints": 58,
   "images": 56,
-  "calls": 39,
+  "calls": 40,
   "catalogueEntries": 75,
   "audio": 1008
  },
@@ -4636,7 +4644,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-31T11:29:43Z",
+ "updatedAt": "2026-12-31T12:37:23Z",
  "website": "http://data.sedema.cdmx.gob.mx/zoo_chapultepec/",
  "ticketShop": null
 }

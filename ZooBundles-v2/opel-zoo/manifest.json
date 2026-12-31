@@ -1,6 +1,6 @@
 {
  "id": "opel-zoo",
- "version": 3,
+ "version": 4,
  "name": {
   "de": "Opel-Zoo",
   "en": "Opel-Zoo",
@@ -29,8 +29,8 @@
    "bytes": 37202
   },
   "species.json": {
-   "sha256": "fed8772e13ec20787e6aaa66ea363000df3d420d65853b3a6a8ed74ee99d41d6",
-   "bytes": 557694
+   "sha256": "77fbe9cb2530b0b29075f9e016492b7f8c70a7f095a57effdb850fddba18fccb",
+   "bytes": 558023
   },
   "paths.geojson": {
    "sha256": "f06e5541e8b6924508988f99f8c184d6e69997ec3a15a1c32ab97e5a9b4ae22b",
@@ -195,6 +195,10 @@
   "calls/loeffelente.webp": {
    "sha256": "68b2a2f043dd394c3e8b072e0cbfecd3970f30e5dd5a8ede29d73158e7b4d0ec",
    "bytes": 14894
+  },
+  "calls/mufflon.m4a": {
+   "sha256": "8e97668d60d1e8a2ea4c8e14cc3d252799e3ff68f44ea0756e2998edc457fd53",
+   "bytes": 16432
   },
   "calls/russkoepfchen.m4a": {
    "sha256": "20a15a3c4010902b58048f59c460f77e6d99fddf9cb3e27aa76ae10e345c61c9",
@@ -519,6 +523,10 @@
   "calls/schwarzstorch.m4a": {
    "sha256": "d125dce0bb98a87a9a080e17c854e7fe62d7ad4eb1e42fbe31f0804c8c086da4",
    "bytes": 20455
+  },
+  "calls/mufflon.webp": {
+   "sha256": "fd137ff859979be24d1ae605bf0db43712ea2bf9e1c1320c3edf3b34fd6e5f58",
+   "bytes": 24902
   },
   "calls/weissohrturako.m4a": {
    "sha256": "eab7fa3b121499f8880336769966dcc2fc9335b342af48f44d5328f3880055f4",
@@ -7145,7 +7153,7 @@
   "features": 117,
   "viewpoints": 144,
   "images": 86,
-  "calls": 60,
+  "calls": 61,
   "catalogueEntries": 106,
   "audio": 1566
  },
@@ -7156,7 +7164,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own plan text names the species for that yard; every other OSM yard is tap-only."
  ],
- "updatedAt": "2026-12-31T11:30:40Z",
+ "updatedAt": "2026-12-31T12:37:24Z",
  "website": "https://www.opel-zoo.de/",
  "ticketShop": "https://www.opel-zoo.de/de/online-shop__551/"
 }

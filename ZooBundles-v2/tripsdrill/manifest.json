@@ -1,6 +1,6 @@
 {
  "id": "tripsdrill",
- "version": 7,
+ "version": 8,
  "name": {
   "de": "Wildparadies Tripsdrill",
   "en": "Wildparadies Tripsdrill",
@@ -29,8 +29,8 @@
    "bytes": 19210
   },
   "species.json": {
-   "sha256": "a14ab6680585cfadd4bb9860601c248033ea8c84b72ae2ed772a997934a811a1",
-   "bytes": 282959
+   "sha256": "6ce24ddff348a24953a0521758f1bd05fc07ae313e8a8f57f85673770d9448c5",
+   "bytes": 283288
   },
   "paths.geojson": {
    "sha256": "4af1917890ad5d2b98bb1641ecb6b048a00e80e235016cdf6d45640aec73c87d",
@@ -151,6 +151,10 @@
   "calls/waldrapp.m4a": {
    "sha256": "605f77055b353a1cab1eba5be26e1883384bc388b65682889462bde644b5b2c1",
    "bytes": 24802
+  },
+  "calls/mufflon.m4a": {
+   "sha256": "8e97668d60d1e8a2ea4c8e14cc3d252799e3ff68f44ea0756e2998edc457fd53",
+   "bytes": 16432
   },
   "calls/weisskopfseeadler.m4a": {
    "sha256": "97707255fe54a37cfa852a024bb8b573f672b11d368fc9f596f7cdb8be622bd1",
@@ -335,6 +339,10 @@
   "calls/schwarzstorch.m4a": {
    "sha256": "d125dce0bb98a87a9a080e17c854e7fe62d7ad4eb1e42fbe31f0804c8c086da4",
    "bytes": 20455
+  },
+  "calls/mufflon.webp": {
+   "sha256": "fd137ff859979be24d1ae605bf0db43712ea2bf9e1c1320c3edf3b34fd6e5f58",
+   "bytes": 24902
   },
   "calls/auerochse-rueckzuechtung.m4a": {
    "sha256": "d65d57afca30b6de892a5158e26b2683c17bf9c53e7836d859afad14aa0ba1f8",
@@ -3269,7 +3277,7 @@
   "features": 59,
   "viewpoints": 73,
   "images": 43,
-  "calls": 37,
+  "calls": 38,
   "animalLocations": 0,
   "catalogueEntries": 58,
   "audio": 687
@@ -3282,7 +3290,7 @@
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review.",
   "This bundle covers Wildparadies Tripsdrill only. The neighbouring Erlebnispark amusement park is not part of the zoo boundary."
  ],
- "updatedAt": "2026-12-31T11:30:53Z",
+ "updatedAt": "2026-12-31T12:37:23Z",
  "website": "https://tripsdrill.de/de/wildparadies/",
  "ticketShop": "https://tripsdrill.de/de/informationen/tickets-gutscheine/tickets"
 }
