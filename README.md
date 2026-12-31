@@ -18,4 +18,5 @@ To publish new content: run `python3 tools/build_bundle.py` in the app repositor
 `ZooBundles-v2/` here (`rsync -a --delete --exclude='*.tmp' --exclude='*.copy' --exclude='*.lock' --exclude='.DS_Store'`)
 and push. Raise a zoo's `version` in `tools/content/<zoo>/zoo.json` for installed apps to pick up the change.
 
-Map data © OpenStreetMap contributors (ODbL). Images from Wikimedia Commons under the licences listed in `attribution.html`.
+Map data © OpenStreetMap contributors (ODbL). Images from Wikimedia Commons and
+recordings of animals (`<zoo>/calls/`) under the licences listed in `attribution.html`.
