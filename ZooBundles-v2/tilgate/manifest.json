@@ -1,6 +1,6 @@
 {
  "id": "tilgate",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Tilgate Zoo",
   "en": "Tilgate Zoo",
@@ -29,8 +29,8 @@
    "bytes": 34978
   },
   "species.json": {
-   "sha256": "e0d72275891c67b2bd30c27353fd7b18330d06cc4fe5080fbf711218533e8576",
-   "bytes": 128181
+   "sha256": "9d2c04ac6975c4acf5106135aa347bdd5ef813cb0d6b45f22a283cd25cdccf6e",
+   "bytes": 134101
   },
   "paths.geojson": {
    "sha256": "32dcaaff119219f3e635567d37fcc224d254c380d15735350a119e2aace45743",
@@ -47,6 +47,134 @@
   "enclosures.geojson": {
    "sha256": "d0de24e355284fd6cf8658f01e995733b4e3c7d669c4f29e2328c5bdd9b181a6",
    "bytes": 13413
+  },
+  "calls/scottish-wildcat.webp": {
+   "sha256": "4ff1cf5476dfeb675caa3bf8a5615d34dc739ef173e51f08e7c4d2975bf1313b",
+   "bytes": 21504
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/barn-owl.webp": {
+   "sha256": "b4a186fc414af26c6468066d6915427df287a88a97c7aa4303289d2c0d2f93c2",
+   "bytes": 19210
+  },
+  "calls/naked-mole-rat.webp": {
+   "sha256": "ef47e723b34d71175d5aa4bb4ed5b1f765394294720c8c8317f68599093cbbbb",
+   "bytes": 22580
+  },
+  "calls/madagascar-hissing-cockroach.webp": {
+   "sha256": "0d96a3390ae36065b99dd9b1d970b68941250876ccf33b4f2c5a3dbcd322eabe",
+   "bytes": 12108
+  },
+  "calls/barn-owl.m4a": {
+   "sha256": "94a730746da9e5986aa5d922be499cae2ea445c1c9e17e38970606439c0fad85",
+   "bytes": 25608
+  },
+  "calls/marabou-stork.webp": {
+   "sha256": "6392e97d5f294fe6e30e029e235722a2d996895d8d0ba71a8a11fe19b3d0b601",
+   "bytes": 18286
+  },
+  "calls/emu.webp": {
+   "sha256": "c86300e2c8c77033669e2f25170be23ff6466b75510e63d19ca88b17ddbd82f1",
+   "bytes": 19918
+  },
+  "calls/serval.m4a": {
+   "sha256": "54c8d6842c358656089730efff1d41eaa0f5201fa9271ceb44f45b6e97598aa4",
+   "bytes": 15034
+  },
+  "calls/galah.m4a": {
+   "sha256": "bbb2ee13c5b927510b8204a49bcb1ec19af1c1db319afac8f65351303b03b1dc",
+   "bytes": 23214
+  },
+  "calls/andean-condor.webp": {
+   "sha256": "323b6147fbd81204c6014240673fe3bf800697c781f1e069970c58b49dcd4e6e",
+   "bytes": 8542
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/reindeer.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/reindeer.webp": {
+   "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
+   "bytes": 21636
+  },
+  "calls/whites-tree-frog.webp": {
+   "sha256": "5ad2959376b429423cf6ecbba23529814dde4c93932fa1a4ad903b761d6d819d",
+   "bytes": 25338
+  },
+  "calls/blue-crane.webp": {
+   "sha256": "2846febca1cd6e91e203c9a192c85255e5bf2827428528ea850515201c42f5da",
+   "bytes": 21996
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/scottish-wildcat.m4a": {
+   "sha256": "36b000d4ae7720e40bcff6aedb3cde994bd33f266e76b1b38c1f29fd83ba94e1",
+   "bytes": 14255
+  },
+  "calls/blue-crane.m4a": {
+   "sha256": "eed045b82f9757224e4feea6e2156bab7318647932a8e1be4681717408cc6230",
+   "bytes": 13015
+  },
+  "calls/serval.webp": {
+   "sha256": "32eff3e64573f56223491abbdc2a01467c5e6518993a68da687f6413a8ac7c14",
+   "bytes": 27714
+  },
+  "calls/emu.m4a": {
+   "sha256": "3f03301c33bd8efeb7e81b4dd877cdb1cd6c3ec806dc306e97c8466909096710",
+   "bytes": 12228
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/naked-mole-rat.m4a": {
+   "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
+   "bytes": 24428
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/marabou-stork.m4a": {
+   "sha256": "0872f0f0a635de555137bd006faafa7986b9564406f5254f464bcb62c19bafdc",
+   "bytes": 29478
+  },
+  "calls/galah.webp": {
+   "sha256": "7f3ecc99b83e5b73ac4433561ca80067225aa6e9028575907c13b279bc944c9c",
+   "bytes": 18190
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/andean-condor.m4a": {
+   "sha256": "bfbc405de1dc5ec608163193fe99b089eb395c4d7d760230c63a9820fdfedecc",
+   "bytes": 18524
+  },
+  "calls/madagascar-hissing-cockroach.m4a": {
+   "sha256": "4df5f15e75802a18f01c17a8dc4a1328377784d0560074ea4909606eadd5f4c3",
+   "bytes": 26609
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/whites-tree-frog.m4a": {
+   "sha256": "931c29c2fcb7f4de1c1c39ee1d23fddc514ce4e632a78fc5ea6a0569439e3ed7",
+   "bytes": 37773
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
   },
   "images/taxon-rangifer-tarandus.jpg": {
    "sha256": "64eef2f2ecff77d36514ff590b8977e793c1e0a9484eff710212ee766501efb3",
@@ -1653,6 +1781,7 @@
   "features": 80,
   "viewpoints": 39,
   "images": 21,
+  "calls": 16,
   "catalogueEntries": 31,
   "audio": 378
  },
@@ -1663,7 +1792,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:31:44Z",
+ "updatedAt": "2026-12-31T07:48:46Z",
  "website": "https://tilgatezoo.co.uk/",
  "ticketShop": "https://my.crawley.gov.uk/service/tilgate_zoo_entry"
 }

@@ -1,6 +1,6 @@
 {
  "id": "howletts",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Howletts Wild Animal Park",
   "en": "Howletts Wild Animal Park",
@@ -29,8 +29,8 @@
    "bytes": 4294
   },
   "species.json": {
-   "sha256": "ec185579b3a5ab97db068dd767da6af23599141504437f04ebf9af8213242696",
-   "bytes": 262287
+   "sha256": "a53b252d597fb8aa238778b81883b58edf7683164df0c4a304d890c6d04256aa",
+   "bytes": 268314
   },
   "paths.geojson": {
    "sha256": "e396151881b5e14a530e44c9f00e457f0df2edd9af03c9b53e58c0bc7d3e2862",
@@ -47,6 +47,126 @@
   "enclosures.geojson": {
    "sha256": "4d8811729db65ca1ddcce8c35d2814f9de0a9a51cb793826bfb84bc76690e0ed",
    "bytes": 3991
+  },
+  "calls/javan-gibbon.webp": {
+   "sha256": "d53ef2477994957e4f0a31b0cc40b405be34c393102a7257506652823af395a6",
+   "bytes": 18040
+  },
+  "calls/african-elephant.webp": {
+   "sha256": "2f0feba187b4d5c84028a7d8ff3a3f2f9552dcc828f99ce6e3879b65e36e2096",
+   "bytes": 24806
+  },
+  "calls/european-grey-wolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/african-lion.m4a": {
+   "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
+   "bytes": 27411
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/sumatran-tiger.webp": {
+   "sha256": "a2d99fab931b8551bc3f273b807ab6782859effbbb38c51c19e2d66443ea1333",
+   "bytes": 24556
+  },
+  "calls/siamang.webp": {
+   "sha256": "3b7ad6c0b3c7700b374fab7d22a5cbca2347e28193626690195a81202a402b61",
+   "bytes": 19920
+  },
+  "calls/african-lion.webp": {
+   "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
+   "bytes": 16112
+  },
+  "calls/black-and-white-ruffed-lemur.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/african-elephant.m4a": {
+   "sha256": "ce98e53cfc937da965dd7abbf741c03521756024aad37831a7390d98d6684041",
+   "bytes": 38444
+  },
+  "calls/gelada.webp": {
+   "sha256": "ec413f99ea00f2834af23226caa50491415b45773544c7c6696a47392818e710",
+   "bytes": 23412
+  },
+  "calls/serval.m4a": {
+   "sha256": "54c8d6842c358656089730efff1d41eaa0f5201fa9271ceb44f45b6e97598aa4",
+   "bytes": 15034
+  },
+  "calls/painted-dog.m4a": {
+   "sha256": "4efdb4b6b10238e3a9408cba328933eae0a3e90b620074f7df94c75d543419f5",
+   "bytes": 26997
+  },
+  "calls/western-lowland-gorilla.m4a": {
+   "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
+   "bytes": 10827
+  },
+  "calls/painted-dog.webp": {
+   "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
+   "bytes": 20430
+  },
+  "calls/sumatran-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/maned-wolf.m4a": {
+   "sha256": "1d02379a1418b95bb2b1b47b277440652bd24a35f42c4643f661ea02cccb65e8",
+   "bytes": 22276
+  },
+  "calls/gelada.m4a": {
+   "sha256": "cce6710826ed161a40b6e89b77d103d12ccb5562c65586101f792cafc5cacadf",
+   "bytes": 11133
+  },
+  "calls/banded-mongoose.webp": {
+   "sha256": "c8fe2ce67c13674825e179bbcce99a40aa42c17bff86266118b623ae1d782456",
+   "bytes": 10006
+  },
+  "calls/european-grey-wolf.webp": {
+   "sha256": "66d7982c69dd97521f2cbb45583047d144478715dbf5188b9bc664f998725456",
+   "bytes": 28662
+  },
+  "calls/serval.webp": {
+   "sha256": "32eff3e64573f56223491abbdc2a01467c5e6518993a68da687f6413a8ac7c14",
+   "bytes": 27714
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/black-and-white-ruffed-lemur.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/javan-gibbon.m4a": {
+   "sha256": "d6a66ce614d44fe316d3f7b95ffb6714e2024af042d96de87d9b5deef8fa283e",
+   "bytes": 38835
+  },
+  "calls/banded-mongoose.m4a": {
+   "sha256": "fec15752a50e67e8c8a972cfe0bd3e78898cfc83928f1ca55fe759aca2018433",
+   "bytes": 34912
+  },
+  "calls/maned-wolf.webp": {
+   "sha256": "b46f14e5a94801e7be064b9649806085575f82fced6af4f6b601ee9ca5877984",
+   "bytes": 16026
+  },
+  "calls/western-lowland-gorilla.webp": {
+   "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
+   "bytes": 26510
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/siamang.m4a": {
+   "sha256": "b10c7d39295e3c45fd0f9aacd5219eec0da855dabbe895f8fbdc48857a95b3c3",
+   "bytes": 37930
   },
   "images/taxon-cuon-alpinus.jpg": {
    "sha256": "6dc9d37f489c350b70bff23b0bbb37b5acf79a5aa03655850c4fe6238ea71c10",
@@ -3249,6 +3369,7 @@
   "features": 12,
   "viewpoints": 18,
   "images": 42,
+  "calls": 15,
   "catalogueEntries": 50,
   "audio": 756
  },
@@ -3259,7 +3380,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:31:38Z",
+ "updatedAt": "2026-12-31T07:48:43Z",
  "website": "https://www.aspinallfoundation.org/howletts/",
  "ticketShop": "https://www.aspinallfoundation.org/howletts/book-your-tickets/"
 }

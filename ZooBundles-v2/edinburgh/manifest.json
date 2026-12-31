@@ -1,6 +1,6 @@
 {
  "id": "edinburgh",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Zoo Edinburgh",
   "en": "Edinburgh Zoo",
@@ -29,8 +29,8 @@
    "bytes": 99162
   },
   "species.json": {
-   "sha256": "35247233659377eac66de89caf0446e8f463196319f294aaf7245b13375d4e72",
-   "bytes": 409656
+   "sha256": "6943606b95f97fface2ab086b8f895142dcc544e195078017e8141d41f33b449",
+   "bytes": 421082
   },
   "paths.geojson": {
    "sha256": "859f6bc1b720ba50ac58c1f794b65b527a0302ecbd369325cc7211e3349ec5cd",
@@ -47,6 +47,230 @@
   "enclosures.geojson": {
    "sha256": "6a3987b73fe0b10c677bcd447ebb76d9478a22c5f6b7d6e9c3494b128b99ebd0",
    "bytes": 34732
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/brown-capuchin.m4a": {
+   "sha256": "477fe1eba99fd4e9974ebbbc5ec93cd4f4f16c99a60a340bb92f7b3023f30f5f",
+   "bytes": 37676
+  },
+  "calls/wildcat.webp": {
+   "sha256": "4ff1cf5476dfeb675caa3bf8a5615d34dc739ef173e51f08e7c4d2975bf1313b",
+   "bytes": 21504
+  },
+  "calls/przewalskis-wild-horse.m4a": {
+   "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
+   "bytes": 9698
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/east-african-crowned-crane.webp": {
+   "sha256": "9084e241512c220f5904fa16d2a31bf05f5402c1e953e9dd9b78e2219583003b",
+   "bytes": 25028
+  },
+  "calls/gentoo-penguin.m4a": {
+   "sha256": "dc86b0a71c02aab6d1859fb688c16212b1888e1186284625aa82c2ba1127070e",
+   "bytes": 39256
+  },
+  "calls/highland-cow.webp": {
+   "sha256": "85650411c0aec611549d2759bcc62dd61dc4733365dbd14cc05ecfcd6b4898e4",
+   "bytes": 30496
+  },
+  "calls/sumatran-tiger.webp": {
+   "sha256": "a2d99fab931b8551bc3f273b807ab6782859effbbb38c51c19e2d66443ea1333",
+   "bytes": 24556
+  },
+  "calls/madagascan-hissing-cockroach.m4a": {
+   "sha256": "4df5f15e75802a18f01c17a8dc4a1328377784d0560074ea4909606eadd5f4c3",
+   "bytes": 26609
+  },
+  "calls/asian-small-clawed-otter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/highland-cow.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/brown-capuchin.webp": {
+   "sha256": "a2f74c22be8ae83b6a19423bd7a1ae74a95f15935b68e3cb675dcd92ad07f548",
+   "bytes": 17842
+  },
+  "calls/bactrian-camels.webp": {
+   "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
+   "bytes": 26052
+  },
+  "calls/przewalskis-wild-horse.webp": {
+   "sha256": "fc0262d7d71e015b4c2c6a6fb58bf3863cb13863e6f0953ce0b0a3e6a066803e",
+   "bytes": 17222
+  },
+  "calls/cheetah.m4a": {
+   "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
+   "bytes": 37083
+  },
+  "calls/chimpanzee.m4a": {
+   "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
+   "bytes": 37770
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/eastern-white-pelican.m4a": {
+   "sha256": "086c019260616a57abff6eea0a3772a1880909a04bc429f46f5f8ed060b5fef3",
+   "bytes": 18956
+  },
+  "calls/east-african-crowned-crane.m4a": {
+   "sha256": "3aba7d951c9189514dcddcaac9a65ea9ff476e9a874a6f7a3eef93916991e27b",
+   "bytes": 34101
+  },
+  "calls/asiatic-lion.m4a": {
+   "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
+   "bytes": 37909
+  },
+  "calls/asian-small-clawed-otter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/coppery-titi-monkey.webp": {
+   "sha256": "8662b431cd5de7f9491381f7fee803a65d65f4c9cfe94bc2800c20d2d7be6041",
+   "bytes": 28796
+  },
+  "calls/sumatran-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/bactrian-camels.m4a": {
+   "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
+   "bytes": 21528
+  },
+  "calls/gelada-baboon.m4a": {
+   "sha256": "cce6710826ed161a40b6e89b77d103d12ccb5562c65586101f792cafc5cacadf",
+   "bytes": 11133
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/asiatic-lion.webp": {
+   "sha256": "24386ef042ed56ce1a861d671ee9be18a0b97998a229f80b7b9c73014113e575",
+   "bytes": 18002
+  },
+  "calls/buff-cheeked-gibbon.m4a": {
+   "sha256": "7cae464e02eabe150d1731b53a361b8eab4166d634a56f077ffbab2b05bb733c",
+   "bytes": 37609
+  },
+  "calls/chilean-flamingo.webp": {
+   "sha256": "f7c54edc7088eaabc3618450464a44c93ded391f274e8030338610b1882bb582",
+   "bytes": 26582
+  },
+  "calls/coppery-titi-monkey.m4a": {
+   "sha256": "f4b7ac9543bdd562e1aa5496634d08d973c34637f7c1dddc636756cff55e4b54",
+   "bytes": 37165
+  },
+  "calls/cheetah.webp": {
+   "sha256": "a98ece3e7f598aa293f6d342283b96d1a78f43bdda7c0e04d13f804bbf157802",
+   "bytes": 20910
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/waldrapp-ibis.webp": {
+   "sha256": "34c9d524f171daef57a6c86c0fec746d1756a73c4b808b6c5f4b892fc9018ae4",
+   "bytes": 10094
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/gentoo-penguin.webp": {
+   "sha256": "97232657b400e86c61f23dbdb1ceea0e689b8c8d6b1ff2ba56d2185c70d883fc",
+   "bytes": 18988
+  },
+  "calls/wildcat.m4a": {
+   "sha256": "36b000d4ae7720e40bcff6aedb3cde994bd33f266e76b1b38c1f29fd83ba94e1",
+   "bytes": 14255
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/red-fronted-macaw.m4a": {
+   "sha256": "23c61f07d0aede88dd161c7a2c9fa6ebb90c2290bdb453e42cac645c85e45305",
+   "bytes": 13401
+  },
+  "calls/eastern-white-pelican.webp": {
+   "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
+   "bytes": 23304
+  },
+  "calls/red-fronted-macaw.webp": {
+   "sha256": "36c8653c9fa06ccf56f4d137bfc9dd36078e41068aa520ef42f372912df1f4ee",
+   "bytes": 18908
+  },
+  "calls/chilean-flamingo.m4a": {
+   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
+   "bytes": 18177
+  },
+  "calls/madagascan-hissing-cockroach.webp": {
+   "sha256": "0d96a3390ae36065b99dd9b1d970b68941250876ccf33b4f2c5a3dbcd322eabe",
+   "bytes": 12108
+  },
+  "calls/gelada-baboon.webp": {
+   "sha256": "ec413f99ea00f2834af23226caa50491415b45773544c7c6696a47392818e710",
+   "bytes": 23412
+  },
+  "calls/southern-cassowary.m4a": {
+   "sha256": "2aa08ec9e39ab2e182390dc27784805895cde83821fe7142f0281cfdbaf161eb",
+   "bytes": 36813
+  },
+  "calls/waldrapp-ibis.m4a": {
+   "sha256": "605f77055b353a1cab1eba5be26e1883384bc388b65682889462bde644b5b2c1",
+   "bytes": 24802
+  },
+  "calls/southern-cassowary.webp": {
+   "sha256": "475dafa6da9085a62f26839d4f2c1c7d45f57f3de7b961023f32d0b2927e5e5f",
+   "bytes": 19684
+  },
+  "calls/buff-cheeked-gibbon.webp": {
+   "sha256": "223186eb335a695d18b4ce1b0a64a5017d7a0e4f9f63855e15e6438007d7171f",
+   "bytes": 17592
+  },
+  "calls/king-penguin.m4a": {
+   "sha256": "8ee292f923ec17081475a4f14b549e395edef2dd08d698b8c3eef6f275b68c83",
+   "bytes": 32846
+  },
+  "calls/chimpanzee.webp": {
+   "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
+   "bytes": 14738
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/king-penguin.webp": {
+   "sha256": "9eb36c068fbd6b5fe68b507376755787339359af563076f7f44abbaf3e688518",
+   "bytes": 19194
+  },
+  "calls/japanese-macaque.m4a": {
+   "sha256": "d2867468bdcc70e8d45d4d86be9c6f97bf44433f491c41d417c2c07a674f0b22",
+   "bytes": 11073
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/japanese-macaque.webp": {
+   "sha256": "d6c6e16a3c16dab9e6fa39e5b646b84e666fb7adc5cc53ca5a92cdb076d77067",
+   "bytes": 17024
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
   },
   "images/taxon-rhinoceros-unicornis.jpg": {
    "sha256": "667e496ace4cb65d6988e453b637b95fe8472c64c1f06ead435fac40f3e379cd",
@@ -5073,6 +5297,7 @@
   "features": 240,
   "viewpoints": 158,
   "images": 66,
+  "calls": 28,
   "catalogueEntries": 69,
   "audio": 1188
  },
@@ -5083,7 +5308,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:27:43Z",
+ "updatedAt": "2026-12-31T07:48:32Z",
  "website": "https://www.edinburghzoo.org.uk/",
  "ticketShop": "https://www.edinburghzoo.org.uk/tickets"
 }

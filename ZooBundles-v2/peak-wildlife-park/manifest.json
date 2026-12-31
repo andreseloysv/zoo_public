@@ -1,6 +1,6 @@
 {
  "id": "peak-wildlife-park",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Peak Wildlife Park",
   "en": "Peak Wildlife Park",
@@ -29,8 +29,8 @@
    "bytes": 35940
   },
   "species.json": {
-   "sha256": "1c3ddb0c82af55482ea0293140b87c733d5078d3ad98350c3b5e48857a286f33",
-   "bytes": 143244
+   "sha256": "ebf64c93e02327c4a0b410cd30b404b3e778c905b03319bde2f33604d10c26b2",
+   "bytes": 149143
   },
   "paths.geojson": {
    "sha256": "486362538d8b7fab155d91d5412afab336816c3813919d88aaf5619f8bb06e74",
@@ -47,6 +47,118 @@
   "enclosures.geojson": {
    "sha256": "5ba8fcfc41ee6504f13d1f8dea4961ef3547d183d058940737ff4df1074d0e81",
    "bytes": 13907
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/african-spurred-tortoise.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/african-spurred-tortoise.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/african-pygmy-goat.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/black-and-white-ruffed-lemur.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/cameroon-sheep.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/continental-giant-rabbit.webp": {
+   "sha256": "2c01c93836f2f672bbb469cadd06d3a9bb0e7d91cbecd5666af49e1f22c75b96",
+   "bytes": 18820
+  },
+  "calls/vietnamese-sika-deer.m4a": {
+   "sha256": "21fca612b35b2ca0b2dffb6120db98a83c2d192997da42208008d83d63ae5599",
+   "bytes": 11564
+  },
+  "calls/humboldt-penguin.m4a": {
+   "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
+   "bytes": 37770
+  },
+  "calls/continental-giant-rabbit.m4a": {
+   "sha256": "b3a6cc7ba98518bd4bf4bd1a4155b50e48eb89020cb4164c32372401ce10cb68",
+   "bytes": 23489
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/cameroon-sheep.webp": {
+   "sha256": "6c9f611be3f82b70d046b602c2003ecb86754bcd85117d27cab0e418fc4bdb6a",
+   "bytes": 20714
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/humboldt-penguin.webp": {
+   "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
+   "bytes": 14144
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/black-and-white-ruffed-lemur.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/asian-short-clawed-otter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/asian-short-clawed-otter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/african-pygmy-goat.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/vietnamese-sika-deer.webp": {
+   "sha256": "348002d250efd9063ec348ea20eddc7dcece5c749d1e72738f1173aa4810b387",
+   "bytes": 21106
+  },
+  "calls/valais-blacknose-sheep.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/valais-blacknose-sheep.webp": {
+   "sha256": "e6337fb7bcc68a02e2d7b1fcaf60b7bc870ed00bab3caae2667f6762bafea348",
+   "bytes": 17906
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -1805,6 +1917,7 @@
   "features": 91,
   "viewpoints": 30,
   "images": 23,
+  "calls": 14,
   "catalogueEntries": 25,
   "audio": 414
  },
@@ -1815,7 +1928,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:33:18Z",
+ "updatedAt": "2026-12-31T07:48:50Z",
  "website": "https://www.peakwildlifepark.co.uk/",
  "ticketShop": "https://bookings.peakwildlifepark.co.uk/book"
 }

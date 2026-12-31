@@ -1,6 +1,6 @@
 {
  "id": "muenster",
- "version": 4,
+ "version": 5,
  "name": {
   "de": "Allwetterzoo Münster",
   "en": "Allwetterzoo Münster",
@@ -29,8 +29,8 @@
    "bytes": 178922
   },
   "species.json": {
-   "sha256": "d747a4e8e059c09ce54037cc4bf8dce064277a3a20680dd0d541acc5b9e633bd",
-   "bytes": 555112
+   "sha256": "5f9b04fc2a833a18e775123d4178830664b860389027403a9e7ae5b7ea9505df",
+   "bytes": 570193
   },
   "paths.geojson": {
    "sha256": "e29d831210082f5ca03efd5ae7c0ee216b279c71d3eed4ecf057683dcd972a4e",
@@ -47,6 +47,326 @@
   "enclosures.geojson": {
    "sha256": "a73aa9a296a9c31f6502951d6f523cb924d993666a46fba0d8d5ec0922b30467",
    "bytes": 51342
+  },
+  "calls/asiatischer-elefantenbulle.webp": {
+   "sha256": "18879ac4ea9e55f1fb615ddf4bce0714d2d365f5150b9666027d65fcd34a7baa",
+   "bytes": 15270
+  },
+  "calls/saebelschnaebler.m4a": {
+   "sha256": "478ca1907deb087eae7a7312e3fe61d3d88557c466f6e799e9f08d0474c399c3",
+   "bytes": 33818
+  },
+  "calls/cuy-meerschweinchen.webp": {
+   "sha256": "ebe81f290d551122971b4655b95de958718a1980883f321bd98b0dec60fb8e63",
+   "bytes": 22074
+  },
+  "calls/riesenotter.m4a": {
+   "sha256": "edda17e62f428fdb202c73b96055f9d350b32afa540b32b56f756299b6dc304c",
+   "bytes": 35209
+  },
+  "calls/schwarzer-bruellaffe.m4a": {
+   "sha256": "f9317b755fddf19aaaed70e742e3c3698bc1d8fbe2459292d02eb00ff46e96df",
+   "bytes": 22658
+  },
+  "calls/katta.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/toko-von-der-decken-toko.webp": {
+   "sha256": "9bd4617076beb15ea4e7deeeea6641d52a4831749b1b9021cf86a14fd8e22d34",
+   "bytes": 18834
+  },
+  "calls/asiatische-elefantenkuh.m4a": {
+   "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
+   "bytes": 17900
+  },
+  "calls/rotluchs.m4a": {
+   "sha256": "e9ab4284050bdc6f843936b3a86d0c6ad96e2f7df051876578d69c003b287d7e",
+   "bytes": 29270
+  },
+  "calls/klippschliefer.m4a": {
+   "sha256": "8c01cf576ef1350fc7b576437dbffa67b5a8f888f35c304427193c2aca002cc6",
+   "bytes": 35823
+  },
+  "calls/gorilla.webp": {
+   "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
+   "bytes": 26510
+  },
+  "calls/gepard.m4a": {
+   "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
+   "bytes": 37083
+  },
+  "calls/zwergesel.webp": {
+   "sha256": "3f89b0c719126e58e8052cd2e1ca0545ece8429fd5feb16314a9e2bf1efb0b00",
+   "bytes": 26966
+  },
+  "calls/gnu.webp": {
+   "sha256": "4706925616c62b64e3dc896ef29e2561a89b23454d0d9b79bbfc0ce2b3dfdb34",
+   "bytes": 18392
+  },
+  "calls/chinasittich.m4a": {
+   "sha256": "f31d9d55714ae3ba26bd7432f3f55e93495312010bd9634c8f06327d86abab5a",
+   "bytes": 31916
+  },
+  "calls/loewe.webp": {
+   "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
+   "bytes": 16112
+  },
+  "calls/gorilla.m4a": {
+   "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
+   "bytes": 10827
+  },
+  "calls/urwildpferd.m4a": {
+   "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
+   "bytes": 9698
+  },
+  "calls/gepard.webp": {
+   "sha256": "9f869c9ab2b38bc2a5c075c983982e237ad66f460357c9048e82f0eb43f345b1",
+   "bytes": 16782
+  },
+  "calls/gaensegeier.m4a": {
+   "sha256": "d81bea5d452b4032cbced2fc92b9908f39f9095a76a0c49d09a346142407d900",
+   "bytes": 20066
+  },
+  "calls/moenchsgeier.webp": {
+   "sha256": "d308717f6e005309d9052ba36df7bff3acfe8d4bfdd421841fa7db9529d5ec6a",
+   "bytes": 23330
+  },
+  "calls/alpaka.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/roter-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
+  },
+  "calls/roter-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/edwardsfasan.m4a": {
+   "sha256": "4da8e5e41fbe6a2d68c68be69c972a10e86728168a218f1fd95452c3aeb2f121",
+   "bytes": 29772
+  },
+  "calls/alpaka.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/roter-vari.webp": {
+   "sha256": "3669076180a3fcf5e7ad1640cf62e1568a94d9184d2fed8200970077efad46cc",
+   "bytes": 29328
+  },
+  "calls/warzenschwein.webp": {
+   "sha256": "2b7d03e7d1c1d3f526077896abb8ff209f6a5f131b287fb1099f8dba0cbb4f07",
+   "bytes": 21560
+  },
+  "calls/flamingo.m4a": {
+   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
+   "bytes": 18177
+  },
+  "calls/gnu.m4a": {
+   "sha256": "71f5062563cea55da10876a537baf37416649d93c2508e9bb81c67843006e984",
+   "bytes": 13082
+  },
+  "calls/trampeltier.webp": {
+   "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
+   "bytes": 26052
+  },
+  "calls/urwildpferd.webp": {
+   "sha256": "fc0262d7d71e015b4c2c6a6fb58bf3863cb13863e6f0953ce0b0a3e6a066803e",
+   "bytes": 17222
+  },
+  "calls/kegelrobbe.webp": {
+   "sha256": "ead1d225d0777be3a587ae734bd06597b8a00a81b8eabd904258216f10a6b2a1",
+   "bytes": 12100
+  },
+  "calls/rotluchs.webp": {
+   "sha256": "821d5d06b9073d0c74c24bb38d3376324cd1b3601cda2c406b37aff8e8164dc3",
+   "bytes": 21548
+  },
+  "calls/zebra.m4a": {
+   "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
+   "bytes": 23309
+  },
+  "calls/schamadrossel.webp": {
+   "sha256": "280d7a4735c37148859570c8e1b53eb660bc5c33c804d17aba15f58d6ed776b9",
+   "bytes": 16520
+  },
+  "calls/erdmaennchen.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/asiatischer-elefantenbulle.m4a": {
+   "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
+   "bytes": 17900
+  },
+  "calls/pinguin.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/schamadrossel.m4a": {
+   "sha256": "fa0081096688d8de29b2807ef53121cb813b233304a3164e573e606cf3931bc9",
+   "bytes": 38083
+  },
+  "calls/weissruessel-nasenbaer.m4a": {
+   "sha256": "3cf6fa738256cdc599c08829ae982e8c2a4683104e09fa1bcedfaf8aa7b516a4",
+   "bytes": 28198
+  },
+  "calls/moenchsgeier.m4a": {
+   "sha256": "404fbf61a72afe161dc81b0e970fd90e34113f3f43fa3ab4f9b6012397399898",
+   "bytes": 20224
+  },
+  "calls/zwergziege.m4a": {
+   "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
+   "bytes": 21513
+  },
+  "calls/roter-vari.m4a": {
+   "sha256": "a224d352ad4b0767b3357320066ef927ac5f45fef30b5c7fbc591c516cd00be2",
+   "bytes": 32274
+  },
+  "calls/cuy-meerschweinchen.m4a": {
+   "sha256": "56f1d44f416fd66de6c918d5e5cdbc810b8f59110ccaf5f21a92dddd1dbbd5ad",
+   "bytes": 36093
+  },
+  "calls/katta.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/loewe.m4a": {
+   "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
+   "bytes": 27411
+  },
+  "calls/erdmaennchen.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/balistar.m4a": {
+   "sha256": "088f2f42c6e9b1bae0b493c824a398b6937c4ad2fb5e88712ac711864870ee7c",
+   "bytes": 11128
+  },
+  "calls/zwergesel.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/goldenes-loewenaeffchen.m4a": {
+   "sha256": "08c005aa8fcab1d88c332cccbfc2f72fa18556e63a8ea9a5ee9154a2c61720c2",
+   "bytes": 21682
+  },
+  "calls/edwardsfasan.webp": {
+   "sha256": "9852867f8f7797c62c669cafa0fe60b80f62ffebfcb9a2f65be36a36198e43a2",
+   "bytes": 16288
+  },
+  "calls/weissruessel-nasenbaer.webp": {
+   "sha256": "957078011094de7d18b847390d1f2c538ae0b5b967554b3a4dc2547d58b6c6fa",
+   "bytes": 19634
+  },
+  "calls/schwarzer-bruellaffe.webp": {
+   "sha256": "4432efbe8b6e7944be7ea48de6e21560809a900666753af110cf60cce1fb06d8",
+   "bytes": 13800
+  },
+  "calls/schwarzweisser-vari.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/wolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/goldenes-loewenaeffchen.webp": {
+   "sha256": "e3607220a1d98a7ce3dc5e824bfdc558106793bc474d8baf4d2fc0cf5f7dd897",
+   "bytes": 14104
+  },
+  "calls/chinasittich.webp": {
+   "sha256": "eec739d103f619af7f25fdeeb89cf81bbbb583b7c4236812c960a582a056cf9b",
+   "bytes": 13226
+  },
+  "calls/balistar.webp": {
+   "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
+   "bytes": 13390
+  },
+  "calls/zebra.webp": {
+   "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
+   "bytes": 17536
+  },
+  "calls/asiatische-elefantenkuh.webp": {
+   "sha256": "18879ac4ea9e55f1fb615ddf4bce0714d2d365f5150b9666027d65fcd34a7baa",
+   "bytes": 15270
+  },
+  "calls/tiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/schwarzweisser-vari.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/flamingo.webp": {
+   "sha256": "f7c54edc7088eaabc3618450464a44c93ded391f274e8030338610b1882bb582",
+   "bytes": 26582
+  },
+  "calls/kegelrobbe.m4a": {
+   "sha256": "dc86d61a98a8016dccc7b46bfdcf4190dad68841a58b5fd2ccab178cf2ef4296",
+   "bytes": 11184
+  },
+  "calls/pinguin.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/zwergziege.webp": {
+   "sha256": "b2c67c770304850707ee33467c1b2bb8a62300d9ed7c6e0db7b600ef9a65e92f",
+   "bytes": 17994
+  },
+  "calls/breitmaulnashorn.webp": {
+   "sha256": "562d9fc5d2eefd3a245adc17b4775fb71982a72380d20804b98ae27cfd02d54e",
+   "bytes": 22022
+  },
+  "calls/wolf.webp": {
+   "sha256": "b7116a8b33ae49b2fcc63548a0691705c4bc54cb7dbc823f896b363f55d60f09",
+   "bytes": 22378
+  },
+  "calls/toko-von-der-decken-toko.m4a": {
+   "sha256": "9567a6693c0f98eebd1d7e8950876ea6021218579f757a1077ecf4ff8527e883",
+   "bytes": 31608
+  },
+  "calls/gaensegeier.webp": {
+   "sha256": "d917918496a2ef0b724c05627f1367c37d637578b13ed187e3c0a13914469de6",
+   "bytes": 14326
+  },
+  "calls/kea.m4a": {
+   "sha256": "7aa019ad6c6aa01767e2153000943ad4826ac8900b94d98248c078bdc1219221",
+   "bytes": 19336
+  },
+  "calls/warzenschwein.m4a": {
+   "sha256": "0845c6d7030da487f888a349b31760471dbb53ad02a1613066212176e2ef6592",
+   "bytes": 26546
+  },
+  "calls/breitmaulnashorn.m4a": {
+   "sha256": "00d1d81881440b5fad7e508926525efbd006fc929eb5c6d90fbaa2649bbbc144",
+   "bytes": 14639
+  },
+  "calls/klippschliefer.webp": {
+   "sha256": "aa2e589a11cfc2a6626c2464ca4d1576c3441229f07e37ff1e7391e74321a035",
+   "bytes": 15310
+  },
+  "calls/saebelschnaebler.webp": {
+   "sha256": "0406cfd1bd3bcada47b338886b525aa994191b249def3e262fa5283516f5f725",
+   "bytes": 12946
+  },
+  "calls/trampeltier.m4a": {
+   "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
+   "bytes": 21528
+  },
+  "calls/riesenotter.webp": {
+   "sha256": "a0beeb3d0c2da7df49f577b1090cdb7a99d5d423cd596d5f05c633245b36f15d",
+   "bytes": 17160
+  },
+  "calls/kea.webp": {
+   "sha256": "b62340a3b22716b3618f23a5ede7c946cad9b22858e6f46ca3e8fbe4153fb551",
+   "bytes": 19958
   },
   "images/taxon-cuon-alpinus.jpg": {
    "sha256": "6dc9d37f489c350b70bff23b0bbb37b5acf79a5aa03655850c4fe6238ea71c10",
@@ -5769,6 +6089,7 @@
   "features": 401,
   "viewpoints": 187,
   "images": 88,
+  "calls": 40,
   "animalLocations": 0,
   "catalogueEntries": 126,
   "audio": 1341
@@ -5781,7 +6102,7 @@
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review.",
   "The public sponsorship catalogue includes free-living native wildlife; these records are flagged and are not mapped as captive enclosures."
  ],
- "updatedAt": "2026-12-28T20:09:06Z",
+ "updatedAt": "2026-12-31T07:48:19Z",
  "website": "https://www.allwetterzoo.de/",
  "ticketShop": "https://allwetterzoo.shop/allwetterzoo/SynwayWarengruppen/data/shop/74961b57-27b5-47c4-8543-d5093ec7bda3"
 }

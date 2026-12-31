@@ -1,6 +1,6 @@
 {
  "id": "beale-park",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Beale Wildlife Park",
   "en": "Beale Wildlife Park",
@@ -29,8 +29,8 @@
    "bytes": 14077
   },
   "species.json": {
-   "sha256": "c2dd86080a7ff47802b9e80b5efb8eb5bcef0656108ed494783b5f32264a122d",
-   "bytes": 273479
+   "sha256": "0a81eeda39f9ca1abe76cbbae3dfb195c429487ff5bff4ae47675336ca1bda01",
+   "bytes": 284587
   },
   "paths.geojson": {
    "sha256": "1a790090bba582db3fcbe01d23a55015b9c45b70bfd294b32d1137868ceb4cc8",
@@ -47,6 +47,230 @@
   "enclosures.geojson": {
    "sha256": "9d3b5539690be026a91eb39b20bedf9fc779625fd264c400b58a664a3be3bfa6",
    "bytes": 11842
+  },
+  "calls/burrowing-owl.m4a": {
+   "sha256": "2eee14d81dd06f5852505afe02ed832bb0373205838448b78f4c671d9864da13",
+   "bytes": 24936
+  },
+  "calls/scottish-wildcat.webp": {
+   "sha256": "4ff1cf5476dfeb675caa3bf8a5615d34dc739ef173e51f08e7c4d2975bf1313b",
+   "bytes": 21504
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/black-tailed-prairie-dog.m4a": {
+   "sha256": "a0efe841a82d93d9f6f971655d6c03120daa4094a542d3955aa214e115339e21",
+   "bytes": 15067
+  },
+  "calls/pygmy-goat.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/shetland-pony.webp": {
+   "sha256": "df394d02027eb3d600853e8c1d83be84b10c8451bd2e3c75e2fe7b4435cf4aaf",
+   "bytes": 20264
+  },
+  "calls/naked-mole-rat.webp": {
+   "sha256": "ef47e723b34d71175d5aa4bb4ed5b1f765394294720c8c8317f68599093cbbbb",
+   "bytes": 22580
+  },
+  "calls/highland-cattle.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/rock-hyrax.webp": {
+   "sha256": "aa2e589a11cfc2a6626c2464ca4d1576c3441229f07e37ff1e7391e74321a035",
+   "bytes": 15310
+  },
+  "calls/snowy-owl.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/black-and-white-ruffed-lemur.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/snowy-owl.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/cameroon-sheep.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/eurasian-lynx.m4a": {
+   "sha256": "78e844734c2170630ed8e0f0b07023416fb540dc976949892c898739fd977904",
+   "bytes": 37379
+  },
+  "calls/green-winged-macaw.m4a": {
+   "sha256": "b0ac2785b4be595761a0c54012b6141eec5aec9a68c21656d470df70d1270f63",
+   "bytes": 22881
+  },
+  "calls/burrowing-owl.webp": {
+   "sha256": "8f5afa28338913cc4ade0996438f8976e8fae4f33fc341e7619d751b60d32e12",
+   "bytes": 17750
+  },
+  "calls/emu.webp": {
+   "sha256": "c86300e2c8c77033669e2f25170be23ff6466b75510e63d19ca88b17ddbd82f1",
+   "bytes": 19918
+  },
+  "calls/highland-cattle.webp": {
+   "sha256": "85650411c0aec611549d2759bcc62dd61dc4733365dbd14cc05ecfcd6b4898e4",
+   "bytes": 30496
+  },
+  "calls/white-faced-whistling-tree-duck.m4a": {
+   "sha256": "e814396dbf4751c11a5fc4e02eb0c5f13323702e48ad1e6ff569cc636ca6ad40",
+   "bytes": 36035
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/reindeer.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/reindeer.webp": {
+   "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
+   "bytes": 21636
+  },
+  "calls/sun-conure.m4a": {
+   "sha256": "726da0b985c617cbe05642042c41b058b311d3ab19667dfa530f1534341596fe",
+   "bytes": 21851
+  },
+  "calls/sulcata-tortoise.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/guanaco.m4a": {
+   "sha256": "24d6e517c0aae2950f524cf4a7da96c283d6694bf2a2e6d02963377d27998ed2",
+   "bytes": 37065
+  },
+  "calls/stanley-crane.m4a": {
+   "sha256": "eed045b82f9757224e4feea6e2156bab7318647932a8e1be4681717408cc6230",
+   "bytes": 13015
+  },
+  "calls/yellow-shouldered-amazon-parrot.webp": {
+   "sha256": "ac3c95136de02748da5729292d8311c249e71098db1915faa90b806d8f2fe47c",
+   "bytes": 21206
+  },
+  "calls/black-tailed-prairie-dog.webp": {
+   "sha256": "23ee43a528d33fd5adf5ce29b02eb2129f8e22adb52b5f757d613ad08423c063",
+   "bytes": 25738
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/cameroon-sheep.webp": {
+   "sha256": "6c9f611be3f82b70d046b602c2003ecb86754bcd85117d27cab0e418fc4bdb6a",
+   "bytes": 20714
+  },
+  "calls/guanaco.webp": {
+   "sha256": "dc7f90fc513f6cc4057dbdfaba9540a7f00358e3bd39d095b5b946319bdef6ef",
+   "bytes": 20638
+  },
+  "calls/scottish-wildcat.m4a": {
+   "sha256": "36b000d4ae7720e40bcff6aedb3cde994bd33f266e76b1b38c1f29fd83ba94e1",
+   "bytes": 14255
+  },
+  "calls/yellow-shouldered-amazon-parrot.m4a": {
+   "sha256": "25acaaa5af8e04ed0e201eea340cc1a38f3c1e5b19126eebfb9b27984c08eede",
+   "bytes": 16992
+  },
+  "calls/sulcata-tortoise.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/green-winged-macaw.webp": {
+   "sha256": "87b6468bb0e5b0eb4e9d95bb6f1ac1c5b87b513452fb66032679d05aeeaae414",
+   "bytes": 13942
+  },
+  "calls/sun-conure.webp": {
+   "sha256": "a89473c0e20f24918ac7efc5079e639bc40d67707dbc181058a650fe1a10b02e",
+   "bytes": 21832
+  },
+  "calls/pygmy-goat.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/emu.m4a": {
+   "sha256": "3f03301c33bd8efeb7e81b4dd877cdb1cd6c3ec806dc306e97c8466909096710",
+   "bytes": 12228
+  },
+  "calls/shetland-pony.m4a": {
+   "sha256": "91cd26a186610805c769f8d23745521a81a597d06a53f22453087ba5d0d6ce2c",
+   "bytes": 29019
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/naked-mole-rat.m4a": {
+   "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
+   "bytes": 24428
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/eurasian-lynx.webp": {
+   "sha256": "d6658a895ea18e5c1ad937d119dcb43dd9872e4690a01478022e026a83ee3a64",
+   "bytes": 22490
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/black-and-white-ruffed-lemur.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/stanley-crane.webp": {
+   "sha256": "2846febca1cd6e91e203c9a192c85255e5bf2827428528ea850515201c42f5da",
+   "bytes": 21996
+  },
+  "calls/asian-short-clawed-otter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/plains-zebra.m4a": {
+   "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
+   "bytes": 23309
+  },
+  "calls/asian-short-clawed-otter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/white-faced-whistling-tree-duck.webp": {
+   "sha256": "ecfa770f6e78bd1d9c4691498808eef99045a1e45679468322d72bb55cf2511e",
+   "bytes": 9848
+  },
+  "calls/rock-hyrax.m4a": {
+   "sha256": "8c01cf576ef1350fc7b576437dbffa67b5a8f888f35c304427193c2aca002cc6",
+   "bytes": 35823
+  },
+  "calls/indian-blue-peafowl.webp": {
+   "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
+   "bytes": 17366
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/indian-blue-peafowl.m4a": {
+   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
+   "bytes": 37860
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/plains-zebra.webp": {
+   "sha256": "ade5019efa2ce944e5b00d34ce4abe6d350f948c0bc5f5001c152c8220a25f90",
+   "bytes": 21630
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -3477,6 +3701,7 @@
   "features": 38,
   "viewpoints": 40,
   "images": 45,
+  "calls": 28,
   "catalogueEntries": 59,
   "audio": 810
  },
@@ -3487,7 +3712,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:33:13Z",
+ "updatedAt": "2026-12-31T07:48:52Z",
  "website": "https://bealepark.org.uk/",
  "ticketShop": "https://bealepark.org.uk/book-tickets/"
 }

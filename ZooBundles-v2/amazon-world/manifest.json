@@ -1,6 +1,6 @@
 {
  "id": "amazon-world",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Amazon World Zoo Park",
   "en": "Amazon World Zoo Park",
@@ -29,8 +29,8 @@
    "bytes": 3374
   },
   "species.json": {
-   "sha256": "372d036fa6868f441a03ef5dbda35a3200a5faa6721cb929dbf21b9f54605173",
-   "bytes": 297693
+   "sha256": "b6d6acc5cacb226509444f7f570a71f56f3994834be21cb75c6b0bd93008724d",
+   "bytes": 306548
   },
   "paths.geojson": {
    "sha256": "54a1da0b75745248df980e40ac8e8b89fa518c482b1189733fd562af98503e99",
@@ -47,6 +47,198 @@
   "enclosures.geojson": {
    "sha256": "1ae1ab87e2543b2863c2acddf3816df170910cd2946866a4e1715ddae7ee054d",
    "bytes": 6408
+  },
+  "calls/red-whiskered-bulbul.webp": {
+   "sha256": "b94414215619b73a686124ec899072ba6b8895662260b7811e9b49468a157ab2",
+   "bytes": 18778
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/african-spurred-tortoise.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/mandarin-duck.webp": {
+   "sha256": "5d2895d9e6deaab570c4f1828c9aea1cf3c0b1658f039e9dc42c4fd313098b5f",
+   "bytes": 16042
+  },
+  "calls/grey-winged-trumpeter.m4a": {
+   "sha256": "4fb961776c77365e0d492df3e2f6ad0a3bce0757582a8c33fcbf0d9b3e6503dc",
+   "bytes": 21968
+  },
+  "calls/african-spurred-tortoise.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/scarlet-ibis.m4a": {
+   "sha256": "5f5930f1d9d3f4889249d7dd31f4303f2f1f5a4c9b5e912774658357b9e6558b",
+   "bytes": 32422
+  },
+  "calls/hyacinth-macaw.m4a": {
+   "sha256": "22eadc0a0605f3fada32edb4da31686b9f197f608bd1e97d386afc844fe3fd4c",
+   "bytes": 21898
+  },
+  "calls/grey-winged-trumpeter.webp": {
+   "sha256": "7370610f8f0fc2781813e68c80d5ed7dbf2e53236dc6692baf0572c7ce08c808",
+   "bytes": 22990
+  },
+  "calls/nicobar-pigeon.m4a": {
+   "sha256": "d84091f4965e20cc439fe6b1e4d7f327cf03a659956daee1ae32a872022a7c54",
+   "bytes": 28218
+  },
+  "calls/white-faced-whistling-duck.m4a": {
+   "sha256": "e814396dbf4751c11a5fc4e02eb0c5f13323702e48ad1e6ff569cc636ca6ad40",
+   "bytes": 36035
+  },
+  "calls/green-winged-macaw.m4a": {
+   "sha256": "b0ac2785b4be595761a0c54012b6141eec5aec9a68c21656d470df70d1270f63",
+   "bytes": 22881
+  },
+  "calls/greater-flamingo.m4a": {
+   "sha256": "0eb36888017aba0ce3ada3240ef0cdcaecfbf62d69dfb29d873652bdf445c0b1",
+   "bytes": 27913
+  },
+  "calls/nicobar-pigeon.webp": {
+   "sha256": "908339fecfd9b01cd19429afb8730992534fb4bd5ab83acbfb364dda9e2b2422",
+   "bytes": 14066
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/white-faced-whistling-duck.webp": {
+   "sha256": "ecfa770f6e78bd1d9c4691498808eef99045a1e45679468322d72bb55cf2511e",
+   "bytes": 9848
+  },
+  "calls/blue-and-yellow-macaw.webp": {
+   "sha256": "26a369048bc74e9dbcad6dd4289f33191fec32b3d32bf4fed4491b1e3c4741e8",
+   "bytes": 25920
+  },
+  "calls/sun-conure.m4a": {
+   "sha256": "726da0b985c617cbe05642042c41b058b311d3ab19667dfa530f1534341596fe",
+   "bytes": 21851
+  },
+  "calls/toco-toucan.m4a": {
+   "sha256": "477e9bcb06f6248c25487887c8f769a5f7a9795b0179aef72fed179c21da8f08",
+   "bytes": 34931
+  },
+  "calls/hyacinth-macaw.webp": {
+   "sha256": "8df58e6ab0d48ff980a91ea2534fd6611850a3e517115e303fa13d76cee3428b",
+   "bytes": 13340
+  },
+  "calls/blue-and-yellow-macaw.m4a": {
+   "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
+   "bytes": 27162
+  },
+  "calls/coppery-titi-monkey.webp": {
+   "sha256": "8662b431cd5de7f9491381f7fee803a65d65f4c9cfe94bc2800c20d2d7be6041",
+   "bytes": 28796
+  },
+  "calls/white-rumped-shama.webp": {
+   "sha256": "280d7a4735c37148859570c8e1b53eb660bc5c33c804d17aba15f58d6ed776b9",
+   "bytes": 16520
+  },
+  "calls/greater-flamingo.webp": {
+   "sha256": "032bc00ca7eda540e088fa19a3682966e44f8313ff9913fd5539f12662f51593",
+   "bytes": 26420
+  },
+  "calls/scarlet-macaw.m4a": {
+   "sha256": "0f997cc74c982df3e55a473c691fa2c252cf0cf97bcf358b4dca1edc84d389a2",
+   "bytes": 26305
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/greater-rhea.webp": {
+   "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
+   "bytes": 17628
+  },
+  "calls/mandarin-duck.m4a": {
+   "sha256": "9a61d700be74962fde3950b76a63804cbcdae034df66d9da1d1b59973c828532",
+   "bytes": 11097
+  },
+  "calls/green-winged-macaw.webp": {
+   "sha256": "87b6468bb0e5b0eb4e9d95bb6f1ac1c5b87b513452fb66032679d05aeeaae414",
+   "bytes": 13942
+  },
+  "calls/coppery-titi-monkey.m4a": {
+   "sha256": "f4b7ac9543bdd562e1aa5496634d08d973c34637f7c1dddc636756cff55e4b54",
+   "bytes": 37165
+  },
+  "calls/sun-conure.webp": {
+   "sha256": "a89473c0e20f24918ac7efc5079e639bc40d67707dbc181058a650fe1a10b02e",
+   "bytes": 21832
+  },
+  "calls/scarlet-ibis.webp": {
+   "sha256": "e22ce58698f6a12d26a6027d8bca5d17ba6a85b8506ef0498fd9051c2f65db94",
+   "bytes": 18882
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/white-rumped-shama.m4a": {
+   "sha256": "fa0081096688d8de29b2807ef53121cb813b233304a3164e573e606cf3931bc9",
+   "bytes": 38083
+  },
+  "calls/bali-myna.m4a": {
+   "sha256": "088f2f42c6e9b1bae0b493c824a398b6937c4ad2fb5e88712ac711864870ee7c",
+   "bytes": 11128
+  },
+  "calls/crested-wood-partridge.m4a": {
+   "sha256": "c7cef078e6237dbf0672d200dece1758ef6cbca8547f2ec109a631076304e6ec",
+   "bytes": 25710
+  },
+  "calls/scarlet-macaw.webp": {
+   "sha256": "6df3275728c8578360b12144e24a1d57e23618779b5ca6d24117481a33c13f62",
+   "bytes": 15916
+  },
+  "calls/red-whiskered-bulbul.m4a": {
+   "sha256": "7d7f22933ec523a5a42511125dfa92628a18715f97776017616d0a5f64ffa52e",
+   "bytes": 33077
+  },
+  "calls/sunbittern.m4a": {
+   "sha256": "6b13063b9ec4e03dcb0573aabc0c18a69549133c5ca0b7e2440ae7408533fae5",
+   "bytes": 19127
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/crested-wood-partridge.webp": {
+   "sha256": "aa54c7f39d2081b2895c9aa40aca3415b58d767ec61c8d4960ef3dd5f52407bd",
+   "bytes": 25622
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/toco-toucan.webp": {
+   "sha256": "568bf8d37a86e758537f77c834a033e79c2549a0e709d265f4fd1686366de541",
+   "bytes": 16944
+  },
+  "calls/greater-rhea.m4a": {
+   "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
+   "bytes": 15428
+  },
+  "calls/bali-myna.webp": {
+   "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
+   "bytes": 13390
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
+  },
+  "calls/sunbittern.webp": {
+   "sha256": "cff82915ef257031af5a1e2c32cb2a20e7afff240a6c4137500acd161cb12d6b",
+   "bytes": 13452
   },
   "images/taxon-anodorhynchus-hyacinthinus.jpg": {
    "sha256": "0d383e61e224d8c8c2c4190a2710f22e6b7f70cc4af69967b07df45c321a2306",
@@ -3781,6 +3973,7 @@
   "features": 13,
   "viewpoints": 13,
   "images": 49,
+  "calls": 24,
   "catalogueEntries": 89,
   "audio": 882
  },
@@ -3791,7 +3984,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:33:45Z",
+ "updatedAt": "2026-12-31T07:48:55Z",
  "website": "https://amazonworld.co.uk/",
  "ticketShop": "https://amazonworld.co.uk/prices-opening-times"
 }

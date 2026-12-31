@@ -1,6 +1,6 @@
 {
  "id": "monkey-world",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Monkey World",
   "en": "Monkey World",
@@ -29,8 +29,8 @@
    "bytes": 21435
   },
   "species.json": {
-   "sha256": "bba9f1267ee0ddb30aa59164a3e22326f0f74b59da6de4ec4b92d8f3a3be47af",
-   "bytes": 67723
+   "sha256": "b4f4ee676e1f2c6bfe4b3b30904907d1916cbd1d9a6ab9ddc2757e03fd039cf4",
+   "bytes": 69524
   },
   "paths.geojson": {
    "sha256": "20847822205bdb9da982a8e45ec97b4fae80c128a9a31bdd736a512e190ef84f",
@@ -47,6 +47,46 @@
   "enclosures.geojson": {
    "sha256": "bfd6b4a52092e7ddd46beb58e2286fbbbf73d16677e970556bc310cb51b722c7",
    "bytes": 12410
+  },
+  "calls/lar-gibbon.webp": {
+   "sha256": "ee784ad453df7edab44222cc2836f538f794f8d24542da9e5200e1b0451acc92",
+   "bytes": 11024
+  },
+  "calls/siamang.webp": {
+   "sha256": "3b7ad6c0b3c7700b374fab7d22a5cbca2347e28193626690195a81202a402b61",
+   "bytes": 19920
+  },
+  "calls/lar-gibbon.m4a": {
+   "sha256": "9e0fc717ac555aab351b2cc2aa4752a5e08a5b58451933e98407ad26582def6d",
+   "bytes": 37449
+  },
+  "calls/chimpanzee.m4a": {
+   "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
+   "bytes": 37770
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/golden-cheeked-gibbon.webp": {
+   "sha256": "223186eb335a695d18b4ce1b0a64a5017d7a0e4f9f63855e15e6438007d7171f",
+   "bytes": 17592
+  },
+  "calls/golden-cheeked-gibbon.m4a": {
+   "sha256": "7cae464e02eabe150d1731b53a361b8eab4166d634a56f077ffbab2b05bb733c",
+   "bytes": 37609
+  },
+  "calls/chimpanzee.webp": {
+   "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
+   "bytes": 14738
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/siamang.m4a": {
+   "sha256": "b10c7d39295e3c45fd0f9aacd5219eec0da855dabbe895f8fbdc48857a95b3c3",
+   "bytes": 37930
   },
   "images/taxon-hylobates-lar.jpg": {
    "sha256": "cf53c9a72b785c2f00228e6fc206b8c2d82ae3dc72b37848aad33259b74633e6",
@@ -893,6 +933,7 @@
   "features": 47,
   "viewpoints": 44,
   "images": 11,
+  "calls": 5,
   "catalogueEntries": 20,
   "audio": 198
  },
@@ -903,7 +944,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:31:41Z",
+ "updatedAt": "2026-12-31T07:48:47Z",
  "website": "https://www.monkeyworld.org/",
  "ticketShop": "https://monkeyworld.org/book-tickets/"
 }

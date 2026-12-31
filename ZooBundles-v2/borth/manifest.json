@@ -1,6 +1,6 @@
 {
  "id": "borth",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Animalarium Borth",
   "en": "Borth Animalarium",
@@ -29,8 +29,8 @@
    "bytes": 1286
   },
   "species.json": {
-   "sha256": "e2621e7de0071be666df7604d8e8b5f1443eebb8fef87f0c5768e648e54dd7ee",
-   "bytes": 52852
+   "sha256": "bce1a6cb83726845ee4bd5a3ba6f5d8dd318d1659ebb32f840bf1f6d1be935b6",
+   "bytes": 55205
   },
   "paths.geojson": {
    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
@@ -47,6 +47,62 @@
   "enclosures.geojson": {
    "sha256": "4b5c7512361599b07541b44ea173152863a5f6b1022220d5893c25309f41a45f",
    "bytes": 3007
+  },
+  "calls/guinea-pig.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/barn-owl.webp": {
+   "sha256": "b4a186fc414af26c6468066d6915427df287a88a97c7aa4303289d2c0d2f93c2",
+   "bytes": 19210
+  },
+  "calls/pygmy-goat.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/barn-owl.m4a": {
+   "sha256": "94a730746da9e5986aa5d922be499cae2ea445c1c9e17e38970606439c0fad85",
+   "bytes": 25608
+  },
+  "calls/yellow-crested-cockatoo.m4a": {
+   "sha256": "3a0dbf73d0df7c1b06560ff9f62da10d85b7c717ba0f86ee0f47cb01e3e42dce",
+   "bytes": 37170
+  },
+  "calls/sulcata-tortoise.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/guinea-pig.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/sulcata-tortoise.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/pygmy-goat.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/kunekune-pig.webp": {
+   "sha256": "0fe0018af49c2e63d6026f8bf1ffc3c905641a9ac6c93472bc824e76ef041c6c",
+   "bytes": 22230
+  },
+  "calls/angora-rabbit.m4a": {
+   "sha256": "b3a6cc7ba98518bd4bf4bd1a4155b50e48eb89020cb4164c32372401ce10cb68",
+   "bytes": 23489
+  },
+  "calls/kunekune-pig.m4a": {
+   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
+   "bytes": 29668
+  },
+  "calls/yellow-crested-cockatoo.webp": {
+   "sha256": "84eb93cc5d6c857e074ccdd78b6b5e60ca66d9c7dd4756ba8c70143e4daa0967",
+   "bytes": 19870
+  },
+  "calls/angora-rabbit.webp": {
+   "sha256": "2c01c93836f2f672bbb469cadd06d3a9bb0e7d91cbecd5666af49e1f22c75b96",
+   "bytes": 18820
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -665,6 +721,7 @@
   "features": 5,
   "viewpoints": 0,
   "images": 8,
+  "calls": 7,
   "catalogueEntries": 13,
   "audio": 144
  },
@@ -675,7 +732,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:35:13Z",
+ "updatedAt": "2026-12-31T07:48:54Z",
  "website": "https://www.borthzoo.co.uk/",
  "ticketShop": "https://www.borthzoo.co.uk/shop/admission/HYQBQRGV24HDN7HBQKSPIARN"
 }

@@ -1,6 +1,6 @@
 {
  "id": "highland-wildlife-park",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Highland Wildlife Park",
   "en": "Highland Wildlife Park",
@@ -29,8 +29,8 @@
    "bytes": 7827
   },
   "species.json": {
-   "sha256": "eda5f5be7fbc3131644d8e3fb69b3631ccd2d05826eae7b00566c1a646ac63b6",
-   "bytes": 147205
+   "sha256": "042d168a19f25ffdebee8d145c78ca806bd7b5bc9d7d7a67be11ad48dd43ee75",
+   "bytes": 152585
   },
   "paths.geojson": {
    "sha256": "c3a8629f4a48e3b8daa36df06a01a72e159396d2bc21a963243100f7411fd0bf",
@@ -47,6 +47,118 @@
   "enclosures.geojson": {
    "sha256": "a4da0aad9a1f4d60c9d0b3c8ab17c9bd14424efe6e29d104dbef1f917fe5c93f",
    "bytes": 16378
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/european-grey-wolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/wildcat.webp": {
+   "sha256": "4ff1cf5476dfeb675caa3bf8a5615d34dc739ef173e51f08e7c4d2975bf1313b",
+   "bytes": 21504
+  },
+  "calls/przewalskis-wild-horse.m4a": {
+   "sha256": "b307929de3d14c2446e06c67ff1be860383845b2cf0527f584f7ff3476df5ff9",
+   "bytes": 9698
+  },
+  "calls/shetland-ponies.m4a": {
+   "sha256": "91cd26a186610805c769f8d23745521a81a597d06a53f22453087ba5d0d6ce2c",
+   "bytes": 29019
+  },
+  "calls/domestic-yak.webp": {
+   "sha256": "5cac6fe7525a0ca81f3495dc5f6ce1f651cc5ddf8fda573054985cba9672cb41",
+   "bytes": 14624
+  },
+  "calls/eurasian-lynx.m4a": {
+   "sha256": "78e844734c2170630ed8e0f0b07023416fb540dc976949892c898739fd977904",
+   "bytes": 37379
+  },
+  "calls/przewalskis-wild-horse.webp": {
+   "sha256": "fc0262d7d71e015b4c2c6a6fb58bf3863cb13863e6f0953ce0b0a3e6a066803e",
+   "bytes": 17222
+  },
+  "calls/domestic-yak.m4a": {
+   "sha256": "47abb928f3ec0c0c239649f341c5fbf6d50b1a8f32c2afa7ffd534f5974bdf56",
+   "bytes": 27559
+  },
+  "calls/eurasian-crane.m4a": {
+   "sha256": "062cb10731293d09be4c420e114f18c2488ed1f1f156158279ab6f5895cd5e39",
+   "bytes": 30576
+  },
+  "calls/european-forest-reindeer.webp": {
+   "sha256": "c2a03207faace6465aaca4b1bc68aea332ccbb372f6fa845fe307112aa18ac07",
+   "bytes": 21010
+  },
+  "calls/european-forest-reindeer.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/red-deer.m4a": {
+   "sha256": "2bd248fc5e35acefad9ca967dd6b129dc27325d1b6824fd94d2c37b125239288",
+   "bytes": 26761
+  },
+  "calls/european-grey-wolf.webp": {
+   "sha256": "66d7982c69dd97521f2cbb45583047d144478715dbf5188b9bc664f998725456",
+   "bytes": 28662
+  },
+  "calls/eurasian-elk.webp": {
+   "sha256": "258786209d2f5e8d18543afc4fae93e3318f6a62038a8285207511cb58fb6f04",
+   "bytes": 20358
+  },
+  "calls/wildcat.m4a": {
+   "sha256": "36b000d4ae7720e40bcff6aedb3cde994bd33f266e76b1b38c1f29fd83ba94e1",
+   "bytes": 14255
+  },
+  "calls/bactrian-camel.webp": {
+   "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
+   "bytes": 26052
+  },
+  "calls/eurasian-lynx.webp": {
+   "sha256": "d6658a895ea18e5c1ad937d119dcb43dd9872e4690a01478022e026a83ee3a64",
+   "bytes": 22490
+  },
+  "calls/eurasian-elk.m4a": {
+   "sha256": "9906d8c6ea5a063c2869a0dd330ddf219524aadfadc12561c441a95c3e43a1c4",
+   "bytes": 14093
+  },
+  "calls/eurasian-crane.webp": {
+   "sha256": "27a1d0dbb31d2edc470c12331ff58c1e0a15c84385044a27d248348891e5a7d6",
+   "bytes": 12486
+  },
+  "calls/red-deer.webp": {
+   "sha256": "b58a010877d5aac28ea3625853fce4082d00a92678942fe57c6b41a1ad7d96bd",
+   "bytes": 21932
+  },
+  "calls/shetland-ponies.webp": {
+   "sha256": "df394d02027eb3d600853e8c1d83be84b10c8451bd2e3c75e2fe7b4435cf4aaf",
+   "bytes": 20264
+  },
+  "calls/bactrian-camel.m4a": {
+   "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
+   "bytes": 21528
+  },
+  "calls/japanese-macaque.m4a": {
+   "sha256": "d2867468bdcc70e8d45d4d86be9c6f97bf44433f491c41d417c2c07a674f0b22",
+   "bytes": 11073
+  },
+  "calls/amur-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/japanese-macaque.webp": {
+   "sha256": "d6c6e16a3c16dab9e6fa39e5b646b84e666fb7adc5cc53ca5a92cdb076d77067",
+   "bytes": 17024
+  },
+  "calls/amur-tiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
   },
   "images/taxon-lynx-lynx.jpg": {
    "sha256": "0da57a19518d4b3b2661df8f50c618f0f3946148c59d860dc3839a398a84976c",
@@ -1881,6 +1993,7 @@
   "features": 20,
   "viewpoints": 19,
   "images": 24,
+  "calls": 14,
   "catalogueEntries": 31,
   "audio": 432
  },
@@ -1891,7 +2004,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:27:56Z",
+ "updatedAt": "2026-12-31T07:48:41Z",
  "website": "https://www.highlandwildlifepark.org.uk/",
  "ticketShop": "https://www.highlandwildlifepark.org.uk/tickets"
 }

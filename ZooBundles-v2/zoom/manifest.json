@@ -1,6 +1,6 @@
 {
  "id": "zoom",
- "version": 4,
+ "version": 5,
  "name": {
   "de": "ZOOM Erlebniswelt",
   "en": "ZOOM Erlebniswelt",
@@ -29,8 +29,8 @@
    "bytes": 84135
   },
   "species.json": {
-   "sha256": "149923ba0407a1f82a414314cf0c3e6c82464a79d7d75703842d37c607c59121",
-   "bytes": 431695
+   "sha256": "8e80dbfec70f983f28548da9782a150dfde51b61634e3b7d0c1d3337711a78bc",
+   "bytes": 447028
   },
   "paths.geojson": {
    "sha256": "48bc3497b0642791b86769afe5231bc70be528a8ff5d9338c59f3271f85c8742",
@@ -47,6 +47,326 @@
   "enclosures.geojson": {
    "sha256": "5912d530a5f09c6497f0364866aaf1fdc1bbaa55d63607c4a30237f70b9f0e5c",
    "bytes": 41137
+  },
+  "calls/waschbaer.m4a": {
+   "sha256": "ac20146e413fcc391ea23883d11337dea18c1616c7a8a7cd70f6673218aea9af",
+   "bytes": 25548
+  },
+  "calls/hammerkopf.m4a": {
+   "sha256": "479f8f0c16b877dd2997e8f3815d515bb3a37a9f2a00ea2591e4b959d15bf0a3",
+   "bytes": 33755
+  },
+  "calls/meerschweinchen.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/grant-zebra.webp": {
+   "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
+   "bytes": 17536
+  },
+  "calls/rothalsgans.webp": {
+   "sha256": "4c878086d04a39081028a545c2034a2b562538b6eaeff359ae231ad51d75a3ee",
+   "bytes": 14664
+  },
+  "calls/nordamerikanischer-baumstachler.m4a": {
+   "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
+   "bytes": 11174
+  },
+  "calls/rentier.webp": {
+   "sha256": "152c095120000cedbd6d0e93b5b1116cd557757efa8637a39ea495123936f64e",
+   "bytes": 14116
+  },
+  "calls/dahomey-zwergrind-2.webp": {
+   "sha256": "68592c2d9d1ea3f3e9f2894e6e9ee1fc1b71be6c4ee5fcf7c4d8a0003c06e207",
+   "bytes": 20268
+  },
+  "calls/katta.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/tuepfelhyaene.webp": {
+   "sha256": "51f1b49883b54b07875a53906219d78596a7915cc9180204b84f5a978482b8b8",
+   "bytes": 21756
+  },
+  "calls/kanadischer-biber.m4a": {
+   "sha256": "4e98158bd20564ba2ff422b2c933fb47fc48a6f7ad041cfe3512f737a0c6cda9",
+   "bytes": 34387
+  },
+  "calls/grant-zebra.m4a": {
+   "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
+   "bytes": 23309
+  },
+  "calls/braunbaer.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/kanadischer-biber.webp": {
+   "sha256": "d6f6c190c198a75bb6138059f90977cc24a8c6e6812201138aee2c4a3af787f6",
+   "bytes": 15696
+  },
+  "calls/klippschliefer.m4a": {
+   "sha256": "8c01cf576ef1350fc7b576437dbffa67b5a8f888f35c304427193c2aca002cc6",
+   "bytes": 35823
+  },
+  "calls/suedliches-breitmaulnashorn.webp": {
+   "sha256": "562d9fc5d2eefd3a245adc17b4775fb71982a72380d20804b98ae27cfd02d54e",
+   "bytes": 22022
+  },
+  "calls/hausesel.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/rentier.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/schimpanse.webp": {
+   "sha256": "8572328dd5a9c845108cf0eeae966ccd419df848ebb225087867d459eb24cbf8",
+   "bytes": 21604
+  },
+  "calls/asiatischer-zwergotter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/kalifornischer-seeloewe.m4a": {
+   "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
+   "bytes": 37693
+  },
+  "calls/serval.m4a": {
+   "sha256": "54c8d6842c358656089730efff1d41eaa0f5201fa9271ceb44f45b6e97598aa4",
+   "bytes": 15034
+  },
+  "calls/kamtschatkabaer.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/russkoepfchen.m4a": {
+   "sha256": "20a15a3c4010902b58048f59c460f77e6d99fddf9cb3e27aa76ae10e345c61c9",
+   "bytes": 17136
+  },
+  "calls/hammerkopf.webp": {
+   "sha256": "4fd9a6422f836cb48de34d3e0259ffbf3544f9656ce8ba4cdd2def08c5d56adb",
+   "bytes": 21016
+  },
+  "calls/loewe.webp": {
+   "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
+   "bytes": 16112
+  },
+  "calls/meerschweinchen.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/kleiner-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/somalischaf.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/brillenpinguin.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/schnee-eule.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/roter-vari.webp": {
+   "sha256": "3669076180a3fcf5e7ad1640cf62e1568a94d9184d2fed8200970077efad46cc",
+   "bytes": 29328
+  },
+  "calls/luchs.webp": {
+   "sha256": "d6658a895ea18e5c1ad937d119dcb43dd9872e4690a01478022e026a83ee3a64",
+   "bytes": 22490
+  },
+  "calls/somalischaf.webp": {
+   "sha256": "b5bc0d767a62de6c39b5a16a3415d734d52e662571c86cad28408ff13ee36f33",
+   "bytes": 22740
+  },
+  "calls/dreifarben-glanzstar.webp": {
+   "sha256": "a357e8503ece78c4bdd1f82bfd4a48a1982acac9f89142ae88de1e52c17d45ce",
+   "bytes": 17072
+  },
+  "calls/nordamerikanischer-fischotter.webp": {
+   "sha256": "425fadb82416d9e2ab2d2a217e3fec4e35b22a6df564cb6956233a791eef9a29",
+   "bytes": 8624
+  },
+  "calls/hinterwaelder-rind.webp": {
+   "sha256": "4ea37280226ccd6f844301c32d9c2b5da411132c1640d3a3ce5219cfe20e474a",
+   "bytes": 22282
+  },
+  "calls/erdmaennchen.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/elch.webp": {
+   "sha256": "2498fc7c48badba67dce868fa7a9b43a1b1dec664427830e86d67671bd12c2b1",
+   "bytes": 21706
+  },
+  "calls/braunbaer.webp": {
+   "sha256": "2c1e1444e4af9f344770e7bc0c8fcbdefe2f2c202c1d4c59dd191013a18de9d0",
+   "bytes": 10468
+  },
+  "calls/amurtiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/amurtiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/zwergziege.m4a": {
+   "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
+   "bytes": 21513
+  },
+  "calls/roter-vari.m4a": {
+   "sha256": "a224d352ad4b0767b3357320066ef927ac5f45fef30b5c7fbc591c516cd00be2",
+   "bytes": 32274
+  },
+  "calls/russkoepfchen.webp": {
+   "sha256": "934fe5fbf94abbd2d85dda231b3dbe7f9595e2b0d612b596346d8594c37d07b1",
+   "bytes": 18828
+  },
+  "calls/katta.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/moorschnucke.webp": {
+   "sha256": "98e33799a4b4160a50f0aee612d9705526f5e1361496649ffa97200db90f12a2",
+   "bytes": 18856
+  },
+  "calls/tuepfelhyaene.m4a": {
+   "sha256": "5cc2f56a4b3714fc5df68aba1df3e221a2a786a73cfb7f6bbf291aa6fcb538f9",
+   "bytes": 31336
+  },
+  "calls/flusspferd.webp": {
+   "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
+   "bytes": 17144
+  },
+  "calls/loewe.m4a": {
+   "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
+   "bytes": 27411
+  },
+  "calls/serval.webp": {
+   "sha256": "32eff3e64573f56223491abbdc2a01467c5e6518993a68da687f6413a8ac7c14",
+   "bytes": 27714
+  },
+  "calls/erdmaennchen.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/suedliches-breitmaulnashorn.m4a": {
+   "sha256": "00d1d81881440b5fad7e508926525efbd006fc929eb5c6d90fbaa2649bbbc144",
+   "bytes": 14639
+  },
+  "calls/spornschildkroete.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/elch.m4a": {
+   "sha256": "9906d8c6ea5a063c2869a0dd330ddf219524aadfadc12561c441a95c3e43a1c4",
+   "bytes": 14093
+  },
+  "calls/flusspferd.m4a": {
+   "sha256": "e19b17df978a1e453350f25e8729c823cd9a2750c46729c95d35a0b7b5d91cd9",
+   "bytes": 11533
+  },
+  "calls/nordamerikanischer-fischotter.m4a": {
+   "sha256": "a9458bad4d13fdac66b80d8080df5699b0df2491ecbf869e8d1a375b5e369448",
+   "bytes": 25396
+  },
+  "calls/schimpanse.m4a": {
+   "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
+   "bytes": 37770
+  },
+  "calls/spornschildkroete.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/schnee-eule.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/kamtschatkabaer.webp": {
+   "sha256": "9bd1858587114055d9c1792e46318ea904325bcbf7be41a5bda27c068f9e3ab1",
+   "bytes": 19998
+  },
+  "calls/blaugesicht-hornrabe.webp": {
+   "sha256": "e6e4dda4c03f4ae3de556a6e5ffd3e93e3bdc3478c387b164a1cf4085a1c89ee",
+   "bytes": 13146
+  },
+  "calls/hinterwaelder-rind.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/nordamerikanischer-baumstachler.webp": {
+   "sha256": "bd3e294f93b90e621d1d7a2f5966f439ffb5cf874c5ab1167debb1f17e443b9e",
+   "bytes": 18278
+  },
+  "calls/rothalsgans.m4a": {
+   "sha256": "e24faa0921c3b2940bf701e98511cb12f13b4125ced85aaa206859569a96152f",
+   "bytes": 25240
+  },
+  "calls/hausesel.webp": {
+   "sha256": "5fb7a4caa4b29c107e34997bfdb303535f2f5d44e0b6ad3d28fbfb21a5c43348",
+   "bytes": 26418
+  },
+  "calls/dreifarben-glanzstar.m4a": {
+   "sha256": "1d569f4a86107a5343deaa1413088c2913cc4a9cda7ab9c72bf2b749b3113d58",
+   "bytes": 14163
+  },
+  "calls/luchs.m4a": {
+   "sha256": "78e844734c2170630ed8e0f0b07023416fb540dc976949892c898739fd977904",
+   "bytes": 37379
+  },
+  "calls/blaugesicht-hornrabe.m4a": {
+   "sha256": "ab16f152db6fc37c8bbe15d8edf2cc2c887f81cb7eb156218844e695eefc9b07",
+   "bytes": 14791
+  },
+  "calls/witwenpfeifgans.webp": {
+   "sha256": "ecfa770f6e78bd1d9c4691498808eef99045a1e45679468322d72bb55cf2511e",
+   "bytes": 9848
+  },
+  "calls/moorschnucke.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/asiatischer-zwergotter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/zwergziege.webp": {
+   "sha256": "b2c67c770304850707ee33467c1b2bb8a62300d9ed7c6e0db7b600ef9a65e92f",
+   "bytes": 17994
+  },
+  "calls/brillenpinguin.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/kleiner-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
+  },
+  "calls/dahomey-zwergrind-2.m4a": {
+   "sha256": "d65d57afca30b6de892a5158e26b2683c17bf9c53e7836d859afad14aa0ba1f8",
+   "bytes": 36892
+  },
+  "calls/waschbaer.webp": {
+   "sha256": "7c418b4f676793e464c30c1083a5e1be17706cec6d952e909714f7ad2ba57031",
+   "bytes": 18652
+  },
+  "calls/witwenpfeifgans.m4a": {
+   "sha256": "e814396dbf4751c11a5fc4e02eb0c5f13323702e48ad1e6ff569cc636ca6ad40",
+   "bytes": 36035
+  },
+  "calls/kalifornischer-seeloewe.webp": {
+   "sha256": "887c32a1bcef9ac6010f78c1dda79333e7c4252cf0af3b3e15a1753c07d90879",
+   "bytes": 20030
+  },
+  "calls/klippschliefer.webp": {
+   "sha256": "aa2e589a11cfc2a6626c2464ca4d1576c3441229f07e37ff1e7391e74321a035",
+   "bytes": 15310
   },
   "images/taxon-lynx-lynx.jpg": {
    "sha256": "0da57a19518d4b3b2661df8f50c618f0f3946148c59d860dc3839a398a84976c",
@@ -4677,6 +4997,7 @@
   "features": 189,
   "viewpoints": 134,
   "images": 68,
+  "calls": 40,
   "animalLocations": 0,
   "catalogueEntries": 77,
   "audio": 1087
@@ -4689,7 +5010,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-28T20:09:24Z",
+ "updatedAt": "2026-12-31T07:48:11Z",
  "website": "https://www.zoom-erlebniswelt.de/",
  "ticketShop": "https://shop.zoom-erlebniswelt.de/"
 }

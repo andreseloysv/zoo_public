@@ -1,6 +1,6 @@
 {
  "id": "hanwell",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Hanwell Zoo",
   "en": "Hanwell Zoo",
@@ -29,8 +29,8 @@
    "bytes": 6332
   },
   "species.json": {
-   "sha256": "682e101919c7af9a3ab672d3e2f8a9f977b826585a08ad515d4163226e2735fc",
-   "bytes": 79690
+   "sha256": "ba9115ca5301ab0094e912cb277106901c7ccfa7a6a9efd2ca7a5be3e8839b6e",
+   "bytes": 84251
   },
   "paths.geojson": {
    "sha256": "4d17696327522c220f6ed1476f32fbd56ce30196db02cd1c7134899002ef3d99",
@@ -47,6 +47,102 @@
   "enclosures.geojson": {
    "sha256": "0d4d39e45206c623b6d97d1bb19ea2af2f9cbb1d2f30b48330c5b5c2e7460c17",
    "bytes": 11039
+  },
+  "calls/emperor-tamarin.webp": {
+   "sha256": "676e8aedec4fec98c539a1384f65abc384a09a617df2a2e9a8e2028af01e05d9",
+   "bytes": 16188
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/pygmy-goat.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/black-and-white-ruffed-lemur.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/miniature-donkey.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/sulcata-tortoise.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/caribbean-flamingo.webp": {
+   "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
+   "bytes": 22512
+  },
+  "calls/red-crowned-crane.webp": {
+   "sha256": "e23a0cdda924c304e697d7e14d62b9631503456616f3cf00c5e8c6fbc54a292b",
+   "bytes": 27332
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/sulcata-tortoise.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/caribbean-flamingo.m4a": {
+   "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
+   "bytes": 24960
+  },
+  "calls/pygmy-goat.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/black-cheeked-lovebird.m4a": {
+   "sha256": "20a15a3c4010902b58048f59c460f77e6d99fddf9cb3e27aa76ae10e345c61c9",
+   "bytes": 17136
+  },
+  "calls/black-and-white-ruffed-lemur.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/red-crowned-crane.m4a": {
+   "sha256": "c8fa932d0acb34c547a3023f7399298150bd45a5c20dd19b25d58529531023cb",
+   "bytes": 28118
+  },
+  "calls/emperor-tamarin.m4a": {
+   "sha256": "b0fe586fca6eb792810e8636d80abe3ffee255e96158744c0fc572c28bc0c84b",
+   "bytes": 29541
+  },
+  "calls/black-cheeked-lovebird.webp": {
+   "sha256": "934fe5fbf94abbd2d85dda231b3dbe7f9595e2b0d612b596346d8594c37d07b1",
+   "bytes": 18828
+  },
+  "calls/miniature-donkey.webp": {
+   "sha256": "3f89b0c719126e58e8052cd2e1ca0545ece8429fd5feb16314a9e2bf1efb0b00",
+   "bytes": 26966
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -1045,6 +1141,7 @@
   "features": 20,
   "viewpoints": 13,
   "images": 13,
+  "calls": 12,
   "catalogueEntries": 18,
   "audio": 234
  },
@@ -1055,7 +1152,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:33:37Z",
+ "updatedAt": "2026-12-31T07:48:53Z",
  "website": "https://hanwellzoo.co.uk/",
  "ticketShop": "https://hanwellzoo.co.uk/booking-form/"
 }

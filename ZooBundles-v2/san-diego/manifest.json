@@ -1,6 +1,6 @@
 {
  "id": "san-diego",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "San Diego Zoo",
   "en": "San Diego Zoo",
@@ -29,8 +29,8 @@
    "bytes": 79799
   },
   "species.json": {
-   "sha256": "0a804c7aa4926bd269c3ff6e065ad4350a7859d3418adc775d098cefca18d9dc",
-   "bytes": 383430
+   "sha256": "592defdd1cb89ecf91a3e73dfd9aa615240160d17664aa1c15babb399152fc57",
+   "bytes": 395789
   },
   "paths.geojson": {
    "sha256": "a5f19178ca803942cc41baf22f478ee36fb33fe144800b509dfee86b975b5109",
@@ -47,6 +47,262 @@
   "enclosures.geojson": {
    "sha256": "7248197913491a0095e4ba956958d5b2098b30a9d8369f9295c273a4fc9708a7",
    "bytes": 55177
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/burrowing-owl.m4a": {
+   "sha256": "2eee14d81dd06f5852505afe02ed832bb0373205838448b78f4c671d9864da13",
+   "bytes": 24936
+  },
+  "calls/malayan-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/african-elephant.webp": {
+   "sha256": "2f0feba187b4d5c84028a7d8ff3a3f2f9552dcc828f99ce6e3879b65e36e2096",
+   "bytes": 24806
+  },
+  "calls/lesser-flamingo.m4a": {
+   "sha256": "993e0061c4f26be14ed64ba889f436301b0daf00f068503bddc3f02000a03a38",
+   "bytes": 29849
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/lion.m4a": {
+   "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
+   "bytes": 27411
+  },
+  "calls/grizzly-bear.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/bonobo.webp": {
+   "sha256": "14972799cd95a2699a35bb63b6dd873a12f3ac81e3d47cf9cd94e8b9bb6cb041",
+   "bytes": 17466
+  },
+  "calls/forest-buffalo.webp": {
+   "sha256": "11f8ea7af571ff06eda19de3e3b8c401c4eaf8abbde2b946270b06da4bbf27a0",
+   "bytes": 28676
+  },
+  "calls/siamang.webp": {
+   "sha256": "3b7ad6c0b3c7700b374fab7d22a5cbca2347e28193626690195a81202a402b61",
+   "bytes": 19920
+  },
+  "calls/naked-mole-rat.webp": {
+   "sha256": "ef47e723b34d71175d5aa4bb4ed5b1f765394294720c8c8317f68599093cbbbb",
+   "bytes": 22580
+  },
+  "calls/rock-hyrax.webp": {
+   "sha256": "aa2e589a11cfc2a6626c2464ca4d1576c3441229f07e37ff1e7391e74321a035",
+   "bytes": 15310
+  },
+  "calls/bateleur.m4a": {
+   "sha256": "83527ce30f327e804e27f007fe11cfa43718c5e89672dbdd3ae095bb883e7a83",
+   "bytes": 18556
+  },
+  "calls/stellers-sea-eagle.webp": {
+   "sha256": "73a466755e01d24189b395b421ed53e1926cae9137c34513b265fe7865094965",
+   "bytes": 15762
+  },
+  "calls/burrowing-owl.webp": {
+   "sha256": "8f5afa28338913cc4ade0996438f8976e8fae4f33fc341e7619d751b60d32e12",
+   "bytes": 17750
+  },
+  "calls/african-elephant.m4a": {
+   "sha256": "ce98e53cfc937da965dd7abbf741c03521756024aad37831a7390d98d6684041",
+   "bytes": 38444
+  },
+  "calls/forest-buffalo.m4a": {
+   "sha256": "4ecefc150f992e4518ff503c82ac240bde8041facdc3570344870382e38cbc78",
+   "bytes": 14245
+  },
+  "calls/gelada.webp": {
+   "sha256": "ec413f99ea00f2834af23226caa50491415b45773544c7c6696a47392818e710",
+   "bytes": 23412
+  },
+  "calls/serval.m4a": {
+   "sha256": "54c8d6842c358656089730efff1d41eaa0f5201fa9271ceb44f45b6e97598aa4",
+   "bytes": 15034
+  },
+  "calls/cheetah.m4a": {
+   "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
+   "bytes": 37083
+  },
+  "calls/red-ruffed-lemur.webp": {
+   "sha256": "3669076180a3fcf5e7ad1640cf62e1568a94d9184d2fed8200970077efad46cc",
+   "bytes": 29328
+  },
+  "calls/tasmanian-devil.m4a": {
+   "sha256": "cb00c75a2f037499192330e1e9d26db74e3445f55c8950d48ecf79df46d36b94",
+   "bytes": 25064
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/western-lowland-gorilla.m4a": {
+   "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
+   "bytes": 10827
+  },
+  "calls/bonobo.m4a": {
+   "sha256": "3b0fde91dae7878f1ab8113bb1ebf97f03b4eed09bf00291a11e544cbd278aef",
+   "bytes": 31391
+  },
+  "calls/caribbean-flamingo.webp": {
+   "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
+   "bytes": 22512
+  },
+  "calls/dromedary.webp": {
+   "sha256": "720a68cd379c95e040af0e5a3481ae4bbc6f91b34848f00f0eeb4724a818d2a7",
+   "bytes": 28172
+  },
+  "calls/malayan-tiger.webp": {
+   "sha256": "150073caa0f8aae24ac751e2778ff15f7ce0c3b3edfeb458f2e479f30fdf7b6e",
+   "bytes": 16824
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/laughing-kookaburra.webp": {
+   "sha256": "8c0b2468f38b01c38f162de44f79dd1d0bd75e1662001645bd025f2971b7ad03",
+   "bytes": 14716
+  },
+  "calls/lesser-flamingo.webp": {
+   "sha256": "d58a8e5d43242d3994d3b0793bb112f1f4e1505e4a8eaf194415f6c7e8bae755",
+   "bytes": 13500
+  },
+  "calls/maned-wolf.m4a": {
+   "sha256": "1d02379a1418b95bb2b1b47b277440652bd24a35f42c4643f661ea02cccb65e8",
+   "bytes": 22276
+  },
+  "calls/gelada.m4a": {
+   "sha256": "cce6710826ed161a40b6e89b77d103d12ccb5562c65586101f792cafc5cacadf",
+   "bytes": 11133
+  },
+  "calls/serval.webp": {
+   "sha256": "32eff3e64573f56223491abbdc2a01467c5e6518993a68da687f6413a8ac7c14",
+   "bytes": 27714
+  },
+  "calls/caribbean-flamingo.m4a": {
+   "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
+   "bytes": 24960
+  },
+  "calls/hippopotamus.m4a": {
+   "sha256": "e19b17df978a1e453350f25e8729c823cd9a2750c46729c95d35a0b7b5d91cd9",
+   "bytes": 11533
+  },
+  "calls/cheetah.webp": {
+   "sha256": "9f869c9ab2b38bc2a5c075c983982e237ad66f460357c9048e82f0eb43f345b1",
+   "bytes": 16782
+  },
+  "calls/grizzly-bear.webp": {
+   "sha256": "513947940cae480395434b7608f4bd1c836e355df10918be2821741ab32b0223",
+   "bytes": 17492
+  },
+  "calls/mountain-lion.webp": {
+   "sha256": "3cecfe0ce9c33ea678fedfc073cd20c9ab0485507e2b9826b08a5af74a5507c8",
+   "bytes": 25082
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/naked-mole-rat.m4a": {
+   "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
+   "bytes": 24428
+  },
+  "calls/african-penguin.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/hippopotamus.webp": {
+   "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
+   "bytes": 17144
+  },
+  "calls/stellers-sea-eagle.m4a": {
+   "sha256": "0d58d390760682d572f46f7b6b80dfbb6cc166d61c4f52f1fb832cec2c06b379",
+   "bytes": 28972
+  },
+  "calls/laughing-kookaburra.m4a": {
+   "sha256": "7f95ec5559d8953214cfef32b83d2d7c5605781965ebdda5fe030b5b15f2313b",
+   "bytes": 24366
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/koala.webp": {
+   "sha256": "00bd5a90c73aa89765b9644a49c8ad9fe94ef014b983adc4b81ff615c6d043be",
+   "bytes": 26520
+  },
+  "calls/harpy-eagle.webp": {
+   "sha256": "9bdc39bb4330215da41a09399db8cd8fa9e9220747fe5e81d7b72782b970a536",
+   "bytes": 16160
+  },
+  "calls/harpy-eagle.m4a": {
+   "sha256": "a778b06f2f455e80e5b6bbe55678b5ddfa13cb66cc7f858435f6d136a403dec2",
+   "bytes": 24664
+  },
+  "calls/lion.webp": {
+   "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
+   "bytes": 16112
+  },
+  "calls/maned-wolf.webp": {
+   "sha256": "b46f14e5a94801e7be064b9649806085575f82fced6af4f6b601ee9ca5877984",
+   "bytes": 16026
+  },
+  "calls/western-lowland-gorilla.webp": {
+   "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
+   "bytes": 26510
+  },
+  "calls/tasmanian-devil.webp": {
+   "sha256": "6f4b28dfff0978347617e69e475bcaf116a9387c150d13aa3aa84ab5248c34ef",
+   "bytes": 18266
+  },
+  "calls/koala.m4a": {
+   "sha256": "8a40eb10de07b1a963d54e3f7325a08692b3dfa6fa71ed8fda7bf8d88ca35686",
+   "bytes": 31039
+  },
+  "calls/dromedary.m4a": {
+   "sha256": "f0bcf9e76cd2c4225ecaddbb0f8880910dea4615c971cba1a499a8e5ccc15071",
+   "bytes": 37864
+  },
+  "calls/bateleur.webp": {
+   "sha256": "c438386321c3c00a30467ebe55add5205940a38c5062d4380617358f86df756a",
+   "bytes": 18402
+  },
+  "calls/rock-hyrax.m4a": {
+   "sha256": "8c01cf576ef1350fc7b576437dbffa67b5a8f888f35c304427193c2aca002cc6",
+   "bytes": 35823
+  },
+  "calls/red-ruffed-lemur.m4a": {
+   "sha256": "a224d352ad4b0767b3357320066ef927ac5f45fef30b5c7fbc591c516cd00be2",
+   "bytes": 32274
+  },
+  "calls/african-penguin.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
+  },
+  "calls/siamang.m4a": {
+   "sha256": "b10c7d39295e3c45fd0f9aacd5219eec0da855dabbe895f8fbdc48857a95b3c3",
+   "bytes": 37930
+  },
+  "calls/mountain-lion.m4a": {
+   "sha256": "bd04c2eb3a10cdb9076f2d1381ceeded47fd4a11223b93f1d813277a169fca54",
+   "bytes": 18098
   },
   "images/taxon-phascolarctos-cinereus.jpg": {
    "sha256": "8c5ee2295c4a3981f2e62861df3bd402bdb55904c5bc3be20107376be339ccfc",
@@ -4769,6 +5025,7 @@
   "features": 156,
   "viewpoints": 154,
   "images": 62,
+  "calls": 32,
   "catalogueEntries": 85,
   "audio": 1116
  },
@@ -4779,7 +5036,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:32:57Z",
+ "updatedAt": "2026-12-31T07:49:00Z",
  "website": "https://zoo.sandiegozoo.org/",
  "ticketShop": "https://zoo.sandiegozoo.org/tickets"
 }

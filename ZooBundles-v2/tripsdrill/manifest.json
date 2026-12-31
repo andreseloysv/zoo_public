@@ -1,6 +1,6 @@
 {
  "id": "tripsdrill",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Wildparadies Tripsdrill",
   "en": "Wildparadies Tripsdrill",
@@ -29,8 +29,8 @@
    "bytes": 19210
   },
   "species.json": {
-   "sha256": "4309bd700e18fe8ef22b12b073937f9cd9b32ebf4f56e6a7f0581b88a81838fe",
-   "bytes": 269194
+   "sha256": "2e78afa1f1d6eca463595c57ae0421bdb1a4461143076f15a4c08a7864b638d1",
+   "bytes": 282157
   },
   "paths.geojson": {
    "sha256": "4af1917890ad5d2b98bb1641ecb6b048a00e80e235016cdf6d45640aec73c87d",
@@ -47,6 +47,286 @@
   "enclosures.geojson": {
    "sha256": "ea5fe3dcc0678ae9132daefbc4a4c97bebe5a01d76980dd1b50989d1f1b140b8",
    "bytes": 22352
+  },
+  "calls/waschbaer.m4a": {
+   "sha256": "ac20146e413fcc391ea23883d11337dea18c1616c7a8a7cd70f6673218aea9af",
+   "bytes": 25548
+  },
+  "calls/mandarinente.m4a": {
+   "sha256": "9a61d700be74962fde3950b76a63804cbcdae034df66d9da1d1b59973c828532",
+   "bytes": 11097
+  },
+  "calls/steppenadler.m4a": {
+   "sha256": "3e4bd85a5c1590b9703916f2ecc3c97d415850ad27d9b61080cc2d4b0b113121",
+   "bytes": 37411
+  },
+  "calls/sperbereule.webp": {
+   "sha256": "fb4cd3c2ea5a94a9d6c2fcae8b88b7715424d7701ce510f3c4e79ac9a1e0a385",
+   "bytes": 12466
+  },
+  "calls/damwild.webp": {
+   "sha256": "6371dd39c703d85bff138f00831cbf363aa001296a51c74157894fcf8ce2afc2",
+   "bytes": 17876
+  },
+  "calls/damwild.m4a": {
+   "sha256": "767536ccde073c921c7516637ca95444a664f58a4f4dc08c92bb578575e48374",
+   "bytes": 23026
+  },
+  "calls/waldrapp.webp": {
+   "sha256": "34c9d524f171daef57a6c86c0fec746d1756a73c4b808b6c5f4b892fc9018ae4",
+   "bytes": 10094
+  },
+  "calls/mandarinente.webp": {
+   "sha256": "5d2895d9e6deaab570c4f1828c9aea1cf3c0b1658f039e9dc42c4fd313098b5f",
+   "bytes": 16042
+  },
+  "calls/sperbereule.m4a": {
+   "sha256": "1532cc8cd2953159876c028909bacbb897ab1be383c7192905ed44be043a7448",
+   "bytes": 21436
+  },
+  "calls/graugans.webp": {
+   "sha256": "75340b780d2baf00667a240ee0c08ef5bdeb2d5750b9e613ed776381e3ad37f0",
+   "bytes": 26184
+  },
+  "calls/europaeischer-wolf.webp": {
+   "sha256": "b7116a8b33ae49b2fcc63548a0691705c4bc54cb7dbc823f896b363f55d60f09",
+   "bytes": 22378
+  },
+  "calls/braunbaer.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/uhu.webp": {
+   "sha256": "570032f166a32106bfbca183e8e4d3503f8fafeab27d2353c3c26c9b62ee28c7",
+   "bytes": 15074
+  },
+  "calls/europaeischer-wolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/andenkondor.webp": {
+   "sha256": "323b6147fbd81204c6014240673fe3bf800697c781f1e069970c58b49dcd4e6e",
+   "bytes": 8542
+  },
+  "calls/wildkatze.webp": {
+   "sha256": "4ff1cf5476dfeb675caa3bf8a5615d34dc739ef173e51f08e7c4d2975bf1313b",
+   "bytes": 21504
+  },
+  "calls/koenigsrauhfussbussard.webp": {
+   "sha256": "07834e39e58328cba2a3d76786dd4beb722fe3737828204f4ab150b8d75c0b83",
+   "bytes": 17396
+  },
+  "calls/wildschwein.webp": {
+   "sha256": "78193058e2daa58a22c369fdcd0526478bfc6222791931fd37794cb9dee9e8f2",
+   "bytes": 17160
+  },
+  "calls/zwergesel.webp": {
+   "sha256": "3f89b0c719126e58e8052cd2e1ca0545ece8429fd5feb16314a9e2bf1efb0b00",
+   "bytes": 26966
+  },
+  "calls/nachtreiher.m4a": {
+   "sha256": "da6743ce78270f83d90f8a4da2ee592c3e88654d3811e5ca33de5da93c3be37d",
+   "bytes": 26265
+  },
+  "calls/weissstorch.webp": {
+   "sha256": "e2dcbe50c51823c5494eeb72390cf6549a3f5145eb1481994ca8fb06a6ba5fdf",
+   "bytes": 16964
+  },
+  "calls/dybowskiwild.webp": {
+   "sha256": "83e6735de96f8e26499bd0138177eab58ae74fc89b773a798cc6797484af14b9",
+   "bytes": 26964
+  },
+  "calls/waldrapp.m4a": {
+   "sha256": "605f77055b353a1cab1eba5be26e1883384bc388b65682889462bde644b5b2c1",
+   "bytes": 24802
+  },
+  "calls/weisskopfseeadler.m4a": {
+   "sha256": "97707255fe54a37cfa852a024bb8b573f672b11d368fc9f596f7cdb8be622bd1",
+   "bytes": 37869
+  },
+  "calls/andenkondor.m4a": {
+   "sha256": "bfbc405de1dc5ec608163193fe99b089eb395c4d7d760230c63a9820fdfedecc",
+   "bytes": 18524
+  },
+  "calls/gaensegeier.m4a": {
+   "sha256": "d81bea5d452b4032cbced2fc92b9908f39f9095a76a0c49d09a346142407d900",
+   "bytes": 20066
+  },
+  "calls/schopfkarakara.webp": {
+   "sha256": "49667a60d5e979d3d3713a46123a05e5b715b72099976646e4ce6e8d3acce48c",
+   "bytes": 16380
+  },
+  "calls/moenchsgeier.webp": {
+   "sha256": "d308717f6e005309d9052ba36df7bff3acfe8d4bfdd421841fa7db9529d5ec6a",
+   "bytes": 23330
+  },
+  "calls/polarwolf.webp": {
+   "sha256": "cf3ab5802b9a42470060dd26c932581906fd304eafcab7f868852f9f39d10e1d",
+   "bytes": 16160
+  },
+  "calls/wildkatze.m4a": {
+   "sha256": "36b000d4ae7720e40bcff6aedb3cde994bd33f266e76b1b38c1f29fd83ba94e1",
+   "bytes": 14255
+  },
+  "calls/alpaka.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/schnee-eule.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/steppenadler.webp": {
+   "sha256": "3038bfa1f8054436969a78a28673cc2b6a4a3e562942777bb45909bcee7f23cc",
+   "bytes": 14968
+  },
+  "calls/honigbiene.m4a": {
+   "sha256": "b506981da037a975498bf3911cb4fd4e16194f34ee0d1970eb83dc5a8feab7f7",
+   "bytes": 34212
+  },
+  "calls/alpaka.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/weissstorch.m4a": {
+   "sha256": "7d48bf2bcdb1214b1683006ef6fc2d3d0966b9b9d5e3780e0a02f09f3566ad58",
+   "bytes": 26710
+  },
+  "calls/rotfuchs.webp": {
+   "sha256": "9fc2bcc589cbc7f56861e7cd65e648cc20c5451dd782f62de519ee54e3eb15a1",
+   "bytes": 20784
+  },
+  "calls/rotfuchs.m4a": {
+   "sha256": "0a2def9554de9611e48ee139b82d4832a0d829076e439814848a701b61a0ef4e",
+   "bytes": 36263
+  },
+  "calls/luchs.webp": {
+   "sha256": "d6658a895ea18e5c1ad937d119dcb43dd9872e4690a01478022e026a83ee3a64",
+   "bytes": 22490
+  },
+  "calls/auerochse-rueckzuechtung.webp": {
+   "sha256": "9ef46985a8cf2060ee8d253198d1ade78c53a92d9dfe0149e4f507d558344c29",
+   "bytes": 20000
+  },
+  "calls/ouessant-schaf.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/braunbaer.webp": {
+   "sha256": "9bd1858587114055d9c1792e46318ea904325bcbf7be41a5bda27c068f9e3ab1",
+   "bytes": 19998
+  },
+  "calls/moenchsgeier.m4a": {
+   "sha256": "404fbf61a72afe161dc81b0e970fd90e34113f3f43fa3ab4f9b6012397399898",
+   "bytes": 20224
+  },
+  "calls/zwergziege.m4a": {
+   "sha256": "10e511ef4e275a454901702cc078f3cd8e71f510d0ab522fba8be4e49d0d7f75",
+   "bytes": 21513
+  },
+  "calls/ouessant-schaf.webp": {
+   "sha256": "4363e00c9e79ea753a420d6e97054bd0202482a5336d5ada8a828fdd831f6abc",
+   "bytes": 22202
+  },
+  "calls/europaeischer-fischotter.webp": {
+   "sha256": "e5ffe8fca9daad92c598be56e761571f668a50d0cd875657ea69c42bba6b2f8b",
+   "bytes": 4506
+  },
+  "calls/wuestenbussard.webp": {
+   "sha256": "9a9e9d16c909e945078c560d6fad57cc5bd2ad59a48734bf56dd011e5631f58e",
+   "bytes": 20106
+  },
+  "calls/polarwolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/zwergesel.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/dybowskiwild.m4a": {
+   "sha256": "21fca612b35b2ca0b2dffb6120db98a83c2d192997da42208008d83d63ae5599",
+   "bytes": 11564
+  },
+  "calls/schnee-eule.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/nachtreiher.webp": {
+   "sha256": "31dd5fd40cfa8a809632c3c757fd9899799bb7491e9fc359206a08ce517bedfd",
+   "bytes": 21304
+  },
+  "calls/uhu.m4a": {
+   "sha256": "e4811e365ad1851af000d2c1922b2e37526defb3730b8f5407b9281659527ec8",
+   "bytes": 12514
+  },
+  "calls/europaeischer-fischotter.m4a": {
+   "sha256": "cbe312b35e08bd878e33b1688b2a92fe559b5c547909add91b75cd8692a7e0ef",
+   "bytes": 25614
+  },
+  "calls/rotwild.webp": {
+   "sha256": "b58a010877d5aac28ea3625853fce4082d00a92678942fe57c6b41a1ad7d96bd",
+   "bytes": 21932
+  },
+  "calls/schwarzstorch.webp": {
+   "sha256": "9ccab00575f9bd862a245cae004d39c6a3cf0330b35c4854f32d59dacf0fac7b",
+   "bytes": 21902
+  },
+  "calls/honigbiene.webp": {
+   "sha256": "d342a467b1c7b65564c3efe3e895ae1c13dab860a57c43cdffc03b7d7be9c73d",
+   "bytes": 14214
+  },
+  "calls/luchs.m4a": {
+   "sha256": "78e844734c2170630ed8e0f0b07023416fb540dc976949892c898739fd977904",
+   "bytes": 37379
+  },
+  "calls/schopfkarakara.m4a": {
+   "sha256": "4fd4a5e516b0114dcfe19552c1335cb47ec009bb42cbefc6243dec94a80fde6a",
+   "bytes": 37249
+  },
+  "calls/zwergziege.webp": {
+   "sha256": "b2c67c770304850707ee33467c1b2bb8a62300d9ed7c6e0db7b600ef9a65e92f",
+   "bytes": 17994
+  },
+  "calls/graugans.m4a": {
+   "sha256": "f7a8dfda6892959871770fca925bd304cac77af79ed3dcd9881aba87f6173a2c",
+   "bytes": 29823
+  },
+  "calls/gaensegeier.webp": {
+   "sha256": "d917918496a2ef0b724c05627f1367c37d637578b13ed187e3c0a13914469de6",
+   "bytes": 14326
+  },
+  "calls/waschbaer.webp": {
+   "sha256": "7c418b4f676793e464c30c1083a5e1be17706cec6d952e909714f7ad2ba57031",
+   "bytes": 18652
+  },
+  "calls/weisskopfseeadler.webp": {
+   "sha256": "81425faad04d2e8ba7f406f1b74b9268bfc071388426af00e617963bce8ed8b9",
+   "bytes": 16936
+  },
+  "calls/koenigsrauhfussbussard.m4a": {
+   "sha256": "1995025a3426ce8bd4d598b70d3f07a5922786154d88bb84cc57c8e4def97c31",
+   "bytes": 28103
+  },
+  "calls/wuestenbussard.m4a": {
+   "sha256": "227d86a1c63795ab4cb050d460d600f23aa534497d874f254d163f6b4e45d17c",
+   "bytes": 30474
+  },
+  "calls/rotwild.m4a": {
+   "sha256": "2bd248fc5e35acefad9ca967dd6b129dc27325d1b6824fd94d2c37b125239288",
+   "bytes": 26761
+  },
+  "calls/schwarzstorch.m4a": {
+   "sha256": "ad74f9547701ef50be14e0e5822140caf0a698cba7c30a33101f720dd5c8bd8e",
+   "bytes": 21209
+  },
+  "calls/auerochse-rueckzuechtung.m4a": {
+   "sha256": "d65d57afca30b6de892a5158e26b2683c17bf9c53e7836d859afad14aa0ba1f8",
+   "bytes": 36892
+  },
+  "calls/wildschwein.m4a": {
+   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
+   "bytes": 29668
   },
   "images/taxon-lynx-lynx.jpg": {
    "sha256": "0da57a19518d4b3b2661df8f50c618f0f3946148c59d860dc3839a398a84976c",
@@ -2973,6 +3253,7 @@
   "features": 59,
   "viewpoints": 73,
   "images": 43,
+  "calls": 35,
   "animalLocations": 0,
   "catalogueEntries": 58,
   "audio": 687
@@ -2985,7 +3266,7 @@
   "OSM animal features can be stale. Exact official-name or official-link matches are documented; unmatched OSM labels are retained as unconfirmed map features with no species assignment. Automatic guide remains disabled pending content and location review.",
   "This bundle covers Wildparadies Tripsdrill only. The neighbouring Erlebnispark amusement park is not part of the zoo boundary."
  ],
- "updatedAt": "2026-12-28T21:04:32Z",
+ "updatedAt": "2026-12-31T07:48:25Z",
  "website": "https://tripsdrill.de/de/wildparadies/",
  "ticketShop": "https://tripsdrill.de/de/informationen/tickets-gutscheine/tickets"
 }

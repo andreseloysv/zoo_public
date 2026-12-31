@@ -1,6 +1,6 @@
 {
  "id": "pets-corner-aberdeen",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Hazlehead Pets' Corner",
   "en": "Hazlehead Pets' Corner",
@@ -29,8 +29,8 @@
    "bytes": 1918
   },
   "species.json": {
-   "sha256": "a72507c8eae4271f8a45b1a7eab74a42899a1f12349dc5d6fc7103548b6f7931",
-   "bytes": 61379
+   "sha256": "e83ba800307dafd6284e231c02694dde94b724ee9568e56dbb175e72b5036119",
+   "bytes": 64262
   },
   "paths.geojson": {
    "sha256": "a99aa76cf566c758db1d539aa9aac07f363adfc46fb2f03677fecbeda6da395f",
@@ -47,6 +47,70 @@
   "enclosures.geojson": {
    "sha256": "de91e3dc60011fc69e19ddc1230c54b91c3d6c892e4e23ddfe35f06ed35eecfc",
    "bytes": 2245
+  },
+  "calls/guinea-pig.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/pygmy-goat.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/shetland-pony.webp": {
+   "sha256": "df394d02027eb3d600853e8c1d83be84b10c8451bd2e3c75e2fe7b4435cf4aaf",
+   "bytes": 20264
+  },
+  "calls/budgerigar.m4a": {
+   "sha256": "d9091d26e499f5ea35c2b0137d803a9a8bcc99a8e3d7f1051012b2e7684e8565",
+   "bytes": 29384
+  },
+  "calls/emu.webp": {
+   "sha256": "c86300e2c8c77033669e2f25170be23ff6466b75510e63d19ca88b17ddbd82f1",
+   "bytes": 19918
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/miniature-donkey.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/guinea-pig.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/pygmy-goat.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/emu.m4a": {
+   "sha256": "3f03301c33bd8efeb7e81b4dd877cdb1cd6c3ec806dc306e97c8466909096710",
+   "bytes": 12228
+  },
+  "calls/shetland-pony.m4a": {
+   "sha256": "91cd26a186610805c769f8d23745521a81a597d06a53f22453087ba5d0d6ce2c",
+   "bytes": 29019
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/miniature-donkey.webp": {
+   "sha256": "3f89b0c719126e58e8052cd2e1ca0545ece8429fd5feb16314a9e2bf1efb0b00",
+   "bytes": 26966
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/budgerigar.webp": {
+   "sha256": "e67e51f914ce0e619e891e0ce73b091b75f4cc0b97fc666eb32972e072ad52a0",
+   "bytes": 20702
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -817,6 +881,7 @@
   "features": 5,
   "viewpoints": 7,
   "images": 10,
+  "calls": 8,
   "catalogueEntries": 11,
   "audio": 180
  },
@@ -827,7 +892,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:35:07Z",
+ "updatedAt": "2026-12-31T07:48:56Z",
  "website": "https://www.aberdeencity.gov.uk/Council-Services/events-culture-and-outdoor-spaces/hazlehead-pets-corner",
  "ticketShop": null
 }

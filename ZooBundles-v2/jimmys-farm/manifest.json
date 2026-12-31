@@ -1,6 +1,6 @@
 {
  "id": "jimmys-farm",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Jimmy's Farm & Wildlife Park",
   "en": "Jimmy's Farm & Wildlife Park",
@@ -29,8 +29,8 @@
    "bytes": 15851
   },
   "species.json": {
-   "sha256": "31396ac6da4e53fad85623d4baef34082887bf4cb75006555ee75dc467d304b9",
-   "bytes": 286038
+   "sha256": "3a1e85d3eff8d3b082983d8221783155502a895fafa14eaba628eaccd47ce38c",
+   "bytes": 298909
   },
   "paths.geojson": {
    "sha256": "16534bba481461293cdda88ee8961aac396d480c2689cf5d97d04c927524a178",
@@ -47,6 +47,262 @@
   "enclosures.geojson": {
    "sha256": "9e896f32cb94a2c7a65df04921660163f9dca3dda66ad07630f04f35c78d57c6",
    "bytes": 9325
+  },
+  "calls/greylag-geese.webp": {
+   "sha256": "75340b780d2baf00667a240ee0c08ef5bdeb2d5750b9e613ed776381e3ad37f0",
+   "bytes": 26184
+  },
+  "calls/indian-peafowl.webp": {
+   "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
+   "bytes": 17366
+  },
+  "calls/guinea-pig.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/mandarin-duck.webp": {
+   "sha256": "5d2895d9e6deaab570c4f1828c9aea1cf3c0b1658f039e9dc42c4fd313098b5f",
+   "bytes": 16042
+  },
+  "calls/american-alligator.webp": {
+   "sha256": "996032ba9361fb21991c6ba32c3f02787fff547b1800700a560983de3ad7b108",
+   "bytes": 27420
+  },
+  "calls/highland-cow.webp": {
+   "sha256": "85650411c0aec611549d2759bcc62dd61dc4733365dbd14cc05ecfcd6b4898e4",
+   "bytes": 30496
+  },
+  "calls/rhea.webp": {
+   "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
+   "bytes": 17628
+  },
+  "calls/rabbit.webp": {
+   "sha256": "2c01c93836f2f672bbb469cadd06d3a9bb0e7d91cbecd5666af49e1f22c75b96",
+   "bytes": 18820
+  },
+  "calls/domestic-yak.webp": {
+   "sha256": "5cac6fe7525a0ca81f3495dc5f6ce1f651cc5ddf8fda573054985cba9672cb41",
+   "bytes": 14624
+  },
+  "calls/indian-peafowl.m4a": {
+   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
+   "bytes": 37860
+  },
+  "calls/highland-cow.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/black-and-white-ruffed-lemur.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/cameroon-sheep.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/rabbit.m4a": {
+   "sha256": "b3a6cc7ba98518bd4bf4bd1a4155b50e48eb89020cb4164c32372401ce10cb68",
+   "bytes": 23489
+  },
+  "calls/domestic-yak.m4a": {
+   "sha256": "47abb928f3ec0c0c239649f341c5fbf6d50b1a8f32c2afa7ffd534f5974bdf56",
+   "bytes": 27559
+  },
+  "calls/dwarf-zebu.webp": {
+   "sha256": "35456250af234b90850eb8c5ead0691dbb2ea691bee29d11ccf7692a7203cbcd",
+   "bytes": 28792
+  },
+  "calls/donkey.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/reindeer.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/blue-gold-macaw.webp": {
+   "sha256": "26a369048bc74e9dbcad6dd4289f33191fec32b3d32bf4fed4491b1e3c4741e8",
+   "bytes": 25920
+  },
+  "calls/reindeer.webp": {
+   "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
+   "bytes": 21636
+  },
+  "calls/somali-black-headed-sheep.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/red-breasted-goose.m4a": {
+   "sha256": "e24faa0921c3b2940bf701e98511cb12f13b4125ced85aaa206859569a96152f",
+   "bytes": 25240
+  },
+  "calls/asiatic-lion.m4a": {
+   "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
+   "bytes": 37909
+  },
+  "calls/guanaco.m4a": {
+   "sha256": "24d6e517c0aae2950f524cf4a7da96c283d6694bf2a2e6d02963377d27998ed2",
+   "bytes": 37065
+  },
+  "calls/ring-tailed-coati.m4a": {
+   "sha256": "2c3cd16937c6aff1f8274ff257af2d77d20c1604b526065e1d65c6cec123cf07",
+   "bytes": 13387
+  },
+  "calls/somali-black-headed-sheep.webp": {
+   "sha256": "b5bc0d767a62de6c39b5a16a3415d734d52e662571c86cad28408ff13ee36f33",
+   "bytes": 22740
+  },
+  "calls/brown-bear.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/laughing-kookaburra.webp": {
+   "sha256": "8c0b2468f38b01c38f162de44f79dd1d0bd75e1662001645bd025f2971b7ad03",
+   "bytes": 14716
+  },
+  "calls/cameroon-sheep.webp": {
+   "sha256": "6c9f611be3f82b70d046b602c2003ecb86754bcd85117d27cab0e418fc4bdb6a",
+   "bytes": 20714
+  },
+  "calls/guinea-pig.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/mandarin-duck.m4a": {
+   "sha256": "9a61d700be74962fde3950b76a63804cbcdae034df66d9da1d1b59973c828532",
+   "bytes": 11097
+  },
+  "calls/guanaco.webp": {
+   "sha256": "dc7f90fc513f6cc4057dbdfaba9540a7f00358e3bd39d095b5b946319bdef6ef",
+   "bytes": 20638
+  },
+  "calls/arctic-wolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/grants-zebra.webp": {
+   "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
+   "bytes": 17536
+  },
+  "calls/asiatic-lion.webp": {
+   "sha256": "24386ef042ed56ce1a861d671ee9be18a0b97998a229f80b7b9c73014113e575",
+   "bytes": 18002
+  },
+  "calls/red-breasted-goose.webp": {
+   "sha256": "4c878086d04a39081028a545c2034a2b562538b6eaeff359ae231ad51d75a3ee",
+   "bytes": 14664
+  },
+  "calls/grants-zebra.m4a": {
+   "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
+   "bytes": 23309
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/brown-bear.webp": {
+   "sha256": "9bd1858587114055d9c1792e46318ea904325bcbf7be41a5bda27c068f9e3ab1",
+   "bytes": 19998
+  },
+  "calls/slender-tailed-meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/rhea.m4a": {
+   "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
+   "bytes": 15428
+  },
+  "calls/north-american-raccoon.m4a": {
+   "sha256": "ac20146e413fcc391ea23883d11337dea18c1616c7a8a7cd70f6673218aea9af",
+   "bytes": 25548
+  },
+  "calls/bactrian-camel.webp": {
+   "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
+   "bytes": 26052
+  },
+  "calls/laughing-kookaburra.m4a": {
+   "sha256": "7f95ec5559d8953214cfef32b83d2d7c5605781965ebdda5fe030b5b15f2313b",
+   "bytes": 24366
+  },
+  "calls/black-and-white-ruffed-lemur.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/asian-short-clawed-otter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/arctic-wolf.webp": {
+   "sha256": "6d1987e4ec48af649ea5f47313c4419841b19f9feb6e235fd68b5ac61cfdd889",
+   "bytes": 21794
+  },
+  "calls/asian-short-clawed-otter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/greylag-geese.m4a": {
+   "sha256": "f7a8dfda6892959871770fca925bd304cac77af79ed3dcd9881aba87f6173a2c",
+   "bytes": 29823
+  },
+  "calls/black-swan.webp": {
+   "sha256": "bd870f3570a1e986211f99e952044e4b0c7d2200a17101d62eab6d9628b90434",
+   "bytes": 20154
+  },
+  "calls/donkey.webp": {
+   "sha256": "5fb7a4caa4b29c107e34997bfdb303535f2f5d44e0b6ad3d28fbfb21a5c43348",
+   "bytes": 26418
+  },
+  "calls/slender-tailed-meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/black-swan.m4a": {
+   "sha256": "4df9a7059bddbd03e137dcc84534ddc02ff0180ab241347ea52a82510dd4e573",
+   "bytes": 28748
+  },
+  "calls/american-alligator.m4a": {
+   "sha256": "b23a4b378ac1842ed6ba7883075c1aa048c7153cac34c645744936fdf14059c0",
+   "bytes": 26309
+  },
+  "calls/bactrian-camel.m4a": {
+   "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
+   "bytes": 21528
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/amur-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/dwarf-zebu.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/ring-tailed-coati.webp": {
+   "sha256": "36c393efb26c3e78e0c6b2f49f09ad5d12e5cc58106324820865f972df00078d",
+   "bytes": 16800
+  },
+  "calls/amur-tiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/blue-gold-macaw.m4a": {
+   "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
+   "bytes": 27162
+  },
+  "calls/north-american-raccoon.webp": {
+   "sha256": "7c418b4f676793e464c30c1083a5e1be17706cec6d952e909714f7ad2ba57031",
+   "bytes": 18652
   },
   "images/taxon-bos-grunniens.jpg": {
    "sha256": "5e7efb3f2b51f0bd56354b85a581170e246bf8a2f263e549ce799472d1b987c3",
@@ -3553,6 +3809,7 @@
   "features": 50,
   "viewpoints": 34,
   "images": 46,
+  "calls": 32,
   "catalogueEntries": 67,
   "audio": 828
  },
@@ -3563,7 +3820,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:34:45Z",
+ "updatedAt": "2026-12-31T07:48:57Z",
  "website": "https://jimmysfarm.com/",
  "ticketShop": null
 }

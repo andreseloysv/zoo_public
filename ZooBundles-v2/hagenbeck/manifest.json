@@ -1,6 +1,6 @@
 {
  "id": "hagenbeck",
- "version": 4,
+ "version": 5,
  "name": {
   "de": "Tierpark Hagenbeck",
   "en": "Hagenbeck Zoo",
@@ -29,8 +29,8 @@
    "bytes": 130481
   },
   "species.json": {
-   "sha256": "a56f8e8237ba4fbbcdefb87d03f02d69d5bcefced3c12cc3b2e10a7a6c9a21d9",
-   "bytes": 451991
+   "sha256": "e5a64c30364ee55351c2e1954bd153759bb134652b62a6f959fd9682e87088ef",
+   "bytes": 466803
   },
   "paths.geojson": {
    "sha256": "a19c357059c7645a5a443c9000e8ae5172f6d373ebfba41f78f1a354eab7b84c",
@@ -47,6 +47,294 @@
   "enclosures.geojson": {
    "sha256": "c2399aa98778aaaba2a71a6fb6c9e304b09078fcc48c472d7bbe1dc7da32cf30",
    "bytes": 36618
+  },
+  "calls/taxon-ursus-arctos-beringianus.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/taxon-antilope-cervicapra.webp": {
+   "sha256": "06fdb5a4621bda329912716e8ecd5d388b69757a6f45200edb88d71c3e1fc718",
+   "bytes": 28500
+  },
+  "calls/taxon-aldabrachelys-gigantea.webp": {
+   "sha256": "2c2918c316e152b6b2a86f9aee795e3bfeeb506dc798d72328f45f9933c689ba",
+   "bytes": 21250
+  },
+  "calls/taxon-hydrochoerus-hydrochaeris.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/taxon-panthera-tigris-altaica.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/taxon-trichoglossus-haematodus.m4a": {
+   "sha256": "eab72d753d5d4e2e62da7a597db54dfcd1ab1272f2a48cd7edf678f152b363e9",
+   "bytes": 35589
+  },
+  "calls/taxon-cervus-canadensis.m4a": {
+   "sha256": "af3c70ecb6eb57d6b05a4dc4b6e1663e9ebcd4913ae1a062b4a5ab6230965d66",
+   "bytes": 25515
+  },
+  "calls/taxon-camelus-bactrianus.m4a": {
+   "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
+   "bytes": 21528
+  },
+  "calls/taxon-antigone-vipio.m4a": {
+   "sha256": "9dd5d86de60ad90f1fac11349a4aac2cabf6822f0ed0c1aae0941d0ecbf6f7ca",
+   "bytes": 39032
+  },
+  "calls/taxon-trichoglossus-haematodus.webp": {
+   "sha256": "a2dfe5269ebf601c7dc1d363824aecf84f12dac8fa1214bda25e531adefcb482",
+   "bytes": 17628
+  },
+  "calls/taxon-equus-asinus-f-asinus.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/taxon-ursus-arctos-beringianus.webp": {
+   "sha256": "9bd1858587114055d9c1792e46318ea904325bcbf7be41a5bda27c068f9e3ab1",
+   "bytes": 19998
+  },
+  "calls/taxon-cynomys-ludovicianus.m4a": {
+   "sha256": "a0efe841a82d93d9f6f971655d6c03120daa4094a542d3955aa214e115339e21",
+   "bytes": 15067
+  },
+  "calls/taxon-aptenodytes-patagonicus.m4a": {
+   "sha256": "8ee292f923ec17081475a4f14b549e395edef2dd08d698b8c3eef6f275b68c83",
+   "bytes": 32846
+  },
+  "calls/taxon-ara-chloropterus.m4a": {
+   "sha256": "b0ac2785b4be595761a0c54012b6141eec5aec9a68c21656d470df70d1270f63",
+   "bytes": 22881
+  },
+  "calls/taxon-rhea-americana.webp": {
+   "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
+   "bytes": 17628
+  },
+  "calls/taxon-aptenodytes-patagonicus.webp": {
+   "sha256": "9eb36c068fbd6b5fe68b507376755787339359af563076f7f44abbaf3e688518",
+   "bytes": 19194
+  },
+  "calls/taxon-eudocimus-ruber.webp": {
+   "sha256": "e22ce58698f6a12d26a6027d8bca5d17ba6a85b8506ef0498fd9051c2f65db94",
+   "bytes": 18882
+  },
+  "calls/taxon-cynomys-ludovicianus.webp": {
+   "sha256": "23ee43a528d33fd5adf5ce29b02eb2129f8e22adb52b5f757d613ad08423c063",
+   "bytes": 25738
+  },
+  "calls/taxon-aepyceros-melampus.webp": {
+   "sha256": "5ce3ff05d314d38d0cfd4ed98beda58acd3d8accc162f78a85b6e024e1ba350e",
+   "bytes": 26094
+  },
+  "calls/taxon-ara-chloropterus.webp": {
+   "sha256": "87b6468bb0e5b0eb4e9d95bb6f1ac1c5b87b513452fb66032679d05aeeaae414",
+   "bytes": 13942
+  },
+  "calls/taxon-cervus-nippon-pseudaxis.m4a": {
+   "sha256": "21fca612b35b2ca0b2dffb6120db98a83c2d192997da42208008d83d63ae5599",
+   "bytes": 11564
+  },
+  "calls/taxon-phoenicopterus-ruber.webp": {
+   "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
+   "bytes": 22512
+  },
+  "calls/taxon-cervus-canadensis.webp": {
+   "sha256": "0ed7707bcda8a6a356fa57711f83886e6f874a5ead77f255c5913e8ea53a206e",
+   "bytes": 25332
+  },
+  "calls/taxon-phoenicopterus-chilensis.m4a": {
+   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
+   "bytes": 18177
+  },
+  "calls/taxon-aepyceros-melampus.m4a": {
+   "sha256": "8248eb598b442fdb6ea77887c8af7c2d3ebbdbf2f20a923aeafd3437f12056bd",
+   "bytes": 37723
+  },
+  "calls/taxon-bos-taurus-f-indicus.webp": {
+   "sha256": "35456250af234b90850eb8c5ead0691dbb2ea691bee29d11ccf7692a7203cbcd",
+   "bytes": 28792
+  },
+  "calls/taxon-panthera-tigris-altaica.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/taxon-pteronura-brasiliensis.m4a": {
+   "sha256": "edda17e62f428fdb202c73b96055f9d350b32afa540b32b56f756299b6dc304c",
+   "bytes": 35209
+  },
+  "calls/taxon-phoenicopterus-ruber.m4a": {
+   "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
+   "bytes": 24960
+  },
+  "calls/taxon-phoenicopterus-chilensis.webp": {
+   "sha256": "f7c54edc7088eaabc3618450464a44c93ded391f274e8030338610b1882bb582",
+   "bytes": 26582
+  },
+  "calls/taxon-rhea-americana.m4a": {
+   "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
+   "bytes": 15428
+  },
+  "calls/taxon-phacochoerus-africanus.m4a": {
+   "sha256": "0845c6d7030da487f888a349b31760471dbb53ad02a1613066212176e2ef6592",
+   "bytes": 26546
+  },
+  "calls/taxon-bucorvus-abyssinicus.m4a": {
+   "sha256": "ab16f152db6fc37c8bbe15d8edf2cc2c887f81cb7eb156218844e695eefc9b07",
+   "bytes": 14791
+  },
+  "calls/taxon-equus-quagga-chapmani.webp": {
+   "sha256": "cc0d8eb42eee94fd10e0fc4f9b038f728602a0711e61cd523bb5c074edf1568d",
+   "bytes": 25898
+  },
+  "calls/taxon-tockus-deckeni.webp": {
+   "sha256": "9bd4617076beb15ea4e7deeeea6641d52a4831749b1b9021cf86a14fd8e22d34",
+   "bytes": 18834
+  },
+  "calls/taxon-pygoscelis-papua.m4a": {
+   "sha256": "dc86b0a71c02aab6d1859fb688c16212b1888e1186284625aa82c2ba1127070e",
+   "bytes": 39256
+  },
+  "calls/taxon-lemur-catta.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/taxon-pteronura-brasiliensis.webp": {
+   "sha256": "a0beeb3d0c2da7df49f577b1090cdb7a99d5d423cd596d5f05c633245b36f15d",
+   "bytes": 17160
+  },
+  "calls/taxon-bucorvus-abyssinicus.webp": {
+   "sha256": "e6e4dda4c03f4ae3de556a6e5ffd3e93e3bdc3478c387b164a1cf4085a1c89ee",
+   "bytes": 13146
+  },
+  "calls/taxon-elephas-maximus.webp": {
+   "sha256": "18879ac4ea9e55f1fb615ddf4bce0714d2d365f5150b9666027d65fcd34a7baa",
+   "bytes": 15270
+  },
+  "calls/taxon-antilope-cervicapra.m4a": {
+   "sha256": "822be0c61381cdcedc38f48719cd6c2ceae6f811575b898414a2b69628ba517c",
+   "bytes": 11114
+  },
+  "calls/taxon-hydrochoerus-hydrochaeris.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/taxon-grus-japonensis.webp": {
+   "sha256": "e23a0cdda924c304e697d7e14d62b9631503456616f3cf00c5e8c6fbc54a292b",
+   "bytes": 27332
+  },
+  "calls/taxon-bubo-scandiacus.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/taxon-lemur-catta.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/taxon-equus-quagga-chapmani.m4a": {
+   "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
+   "bytes": 23309
+  },
+  "calls/taxon-nasua-narica.webp": {
+   "sha256": "957078011094de7d18b847390d1f2c538ae0b5b967554b3a4dc2547d58b6c6fa",
+   "bytes": 19634
+  },
+  "calls/taxon-antigone-vipio.webp": {
+   "sha256": "ab8f08aeb81162adb4fda7b0598e3d7b6e86249cf5866d7b1a3e1f338a9841e4",
+   "bytes": 13358
+  },
+  "calls/taxon-elephas-maximus.m4a": {
+   "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
+   "bytes": 17900
+  },
+  "calls/taxon-spheniscus-humboldti.webp": {
+   "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
+   "bytes": 14144
+  },
+  "calls/taxon-bubo-scandiacus.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/taxon-pygoscelis-papua.webp": {
+   "sha256": "97232657b400e86c61f23dbdb1ceea0e689b8c8d6b1ff2ba56d2185c70d883fc",
+   "bytes": 18988
+  },
+  "calls/taxon-camelus-bactrianus.webp": {
+   "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
+   "bytes": 26052
+  },
+  "calls/taxon-aldabrachelys-gigantea.m4a": {
+   "sha256": "6a0fdbb4d8500c047dad6a1a47e647107048df7ef0ac195f9ccfd7b998ad39ce",
+   "bytes": 13110
+  },
+  "calls/taxon-phoenicopterus-roseus.m4a": {
+   "sha256": "0eb36888017aba0ce3ada3240ef0cdcaecfbf62d69dfb29d873652bdf445c0b1",
+   "bytes": 27913
+  },
+  "calls/taxon-bos-taurus-f-indicus.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/taxon-cervus-nippon-pseudaxis.webp": {
+   "sha256": "348002d250efd9063ec348ea20eddc7dcece5c749d1e72738f1173aa4810b387",
+   "bytes": 21106
+  },
+  "calls/taxon-nasua-narica.m4a": {
+   "sha256": "3cf6fa738256cdc599c08829ae982e8c2a4683104e09fa1bcedfaf8aa7b516a4",
+   "bytes": 28198
+  },
+  "calls/taxon-erethizon-dorsatum.webp": {
+   "sha256": "bd3e294f93b90e621d1d7a2f5966f439ffb5cf874c5ab1167debb1f17e443b9e",
+   "bytes": 18278
+  },
+  "calls/taxon-equus-asinus-f-asinus.webp": {
+   "sha256": "bf22975e0f7f382aca510da70219abbacbc4f83e89545e7859fe1ca30194e48a",
+   "bytes": 18610
+  },
+  "calls/taxon-pelecanus-onocrotalus.m4a": {
+   "sha256": "086c019260616a57abff6eea0a3772a1880909a04bc429f46f5f8ed060b5fef3",
+   "bytes": 18956
+  },
+  "calls/taxon-tockus-deckeni.m4a": {
+   "sha256": "9567a6693c0f98eebd1d7e8950876ea6021218579f757a1077ecf4ff8527e883",
+   "bytes": 31608
+  },
+  "calls/taxon-spheniscus-humboldti.m4a": {
+   "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
+   "bytes": 37770
+  },
+  "calls/taxon-erethizon-dorsatum.m4a": {
+   "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
+   "bytes": 11174
+  },
+  "calls/taxon-phoenicopterus-roseus.webp": {
+   "sha256": "032bc00ca7eda540e088fa19a3682966e44f8313ff9913fd5539f12662f51593",
+   "bytes": 26420
+  },
+  "calls/taxon-bison-bison-bison.webp": {
+   "sha256": "3cfab3c1c3330a3142aa994db0aa2658f04e119b281bde5c513b56a76e4da8dc",
+   "bytes": 18160
+  },
+  "calls/taxon-pelecanus-onocrotalus.webp": {
+   "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
+   "bytes": 23304
+  },
+  "calls/taxon-bison-bison-bison.m4a": {
+   "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
+   "bytes": 25358
+  },
+  "calls/taxon-eudocimus-ruber.m4a": {
+   "sha256": "5f5930f1d9d3f4889249d7dd31f4303f2f1f5a4c9b5e912774658357b9e6558b",
+   "bytes": 32422
+  },
+  "calls/taxon-phacochoerus-africanus.webp": {
+   "sha256": "2b7d03e7d1c1d3f526077896abb8ff209f6a5f131b287fb1099f8dba0cbb4f07",
+   "bytes": 21560
+  },
+  "calls/taxon-grus-japonensis.m4a": {
+   "sha256": "c8fa932d0acb34c547a3023f7399298150bd45a5c20dd19b25d58529531023cb",
+   "bytes": 28118
   },
   "images/taxon-antigone-vipio.jpg": {
    "sha256": "32be6bdc73298c9499c53cf39f8a8d7a894a7b67870cf184230d04e273192238",
@@ -4825,6 +5113,7 @@
   "features": 262,
   "viewpoints": 131,
   "images": 72,
+  "calls": 36,
   "animalLocations": 8,
   "catalogueEntries": 73,
   "audio": 1120
@@ -4839,7 +5128,7 @@
   "Some OSM animal labels, translations and taxon identifiers conflict with official profiles. Official source taxonomy takes precedence; approximate point-based enclosures have automatic guide disabled pending on-site verification.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-28T20:09:19Z",
+ "updatedAt": "2026-12-31T07:48:04Z",
  "website": "https://www.hagenbeck.de/",
  "ticketShop": "https://shop.hagenbeck.de/"
 }

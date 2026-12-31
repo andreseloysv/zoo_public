@@ -1,6 +1,6 @@
 {
  "id": "murton-farm",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Murton Farm",
   "en": "Murton Farm",
@@ -29,8 +29,8 @@
    "bytes": 11258
   },
   "species.json": {
-   "sha256": "c0285025a38c377dd6364e2b1599085a45425228b33f74c964392695234abf44",
-   "bytes": 38195
+   "sha256": "2ef80c210f40cc499e9f1604b05a282e73a8328ff29744ac082d8a2a201c56cc",
+   "bytes": 39939
   },
   "paths.geojson": {
    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
@@ -47,6 +47,46 @@
   "enclosures.geojson": {
    "sha256": "8246f5c24d9c090792de7ad5f10b6f99b8a6b308f104deea3f8743e7a9b99985",
    "bytes": 7599
+  },
+  "calls/guinea-pig.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/pygmy-goat.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/golden-pheasant.m4a": {
+   "sha256": "56a684a532e625ba0b120c83eabbb28dfa3923f000fb1a8b590078edfc4ce370",
+   "bytes": 12198
+  },
+  "calls/donkey.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/guinea-pig.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/pygmy-goat.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/kunekune-pig.webp": {
+   "sha256": "0fe0018af49c2e63d6026f8bf1ffc3c905641a9ac6c93472bc824e76ef041c6c",
+   "bytes": 22230
+  },
+  "calls/kunekune-pig.m4a": {
+   "sha256": "3a9131f3101f0fe22ad9847f7ca77747cb6006b02dc65a8502d22a834a37201e",
+   "bytes": 29668
+  },
+  "calls/donkey.webp": {
+   "sha256": "5fb7a4caa4b29c107e34997bfdb303535f2f5d44e0b6ad3d28fbfb21a5c43348",
+   "bytes": 26418
+  },
+  "calls/golden-pheasant.webp": {
+   "sha256": "d06d283889b21a6a448d3aec4082d0b186edfa27b3f639b5ba98362d68fbceb4",
+   "bytes": 12964
   },
   "images/taxon-capra-aegagrus-hircus--westafrikanischezwergziege.jpg": {
    "sha256": "b06636aa42c4641f784cdebe6336569d069c2d5fc7f1ffc94c770049d973d9ca",
@@ -513,6 +553,7 @@
   "features": 20,
   "viewpoints": 0,
   "images": 6,
+  "calls": 5,
   "catalogueEntries": 6,
   "audio": 108
  },
@@ -523,7 +564,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:35:11Z",
+ "updatedAt": "2026-12-31T07:48:55Z",
  "website": "https://www.murtontrust.org.uk/",
  "ticketShop": null
 }

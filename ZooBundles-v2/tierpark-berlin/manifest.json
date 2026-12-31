@@ -1,6 +1,6 @@
 {
  "id": "tierpark-berlin",
- "version": 4,
+ "version": 5,
  "name": {
   "de": "Tierpark Berlin",
   "en": "Tierpark Berlin",
@@ -29,8 +29,8 @@
    "bytes": 191157
   },
   "species.json": {
-   "sha256": "c5a379f85a9906b89fcb15a22b52aa88789ce3bd2a7ad453331a1c15e8bb84b8",
-   "bytes": 292452
+   "sha256": "bfc8bd3f1c93be0331d5c2db7b9ef6651b1544c9aac9dbf4815dc383e95c0ca2",
+   "bytes": 299336
   },
   "paths.geojson": {
    "sha256": "18b5d519994712b260ef354aa33c96cfb6b8c936e4793e5f612699966e69df0d",
@@ -47,6 +47,150 @@
   "enclosures.geojson": {
    "sha256": "689a0db5101fcf560278c12af393c000b27516b1f7f3e58f48e2358adac80e40",
    "bytes": 43250
+  },
+  "calls/hyazinth-aras.webp": {
+   "sha256": "8df58e6ab0d48ff980a91ea2534fd6611850a3e517115e303fa13d76cee3428b",
+   "bytes": 13340
+  },
+  "calls/kubaflamingo.webp": {
+   "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
+   "bytes": 22512
+  },
+  "calls/nordamerikanischer-baumstachler.m4a": {
+   "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
+   "bytes": 11174
+  },
+  "calls/afrikanischer-wildhund.webp": {
+   "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
+   "bytes": 20430
+  },
+  "calls/katta.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/harpyie.webp": {
+   "sha256": "9bdc39bb4330215da41a09399db8cd8fa9e9220747fe5e81d7b72782b970a536",
+   "bytes": 16160
+  },
+  "calls/dschelada.webp": {
+   "sha256": "ec413f99ea00f2834af23226caa50491415b45773544c7c6696a47392818e710",
+   "bytes": 23412
+  },
+  "calls/nacktmull.webp": {
+   "sha256": "ef47e723b34d71175d5aa4bb4ed5b1f765394294720c8c8317f68599093cbbbb",
+   "bytes": 22580
+  },
+  "calls/waldbison.webp": {
+   "sha256": "11d4242b91cb544589f1fbde1fb6b34db91d84ac162fdac495d11abe2f85e472",
+   "bytes": 21422
+  },
+  "calls/sudan-gepard.webp": {
+   "sha256": "a98ece3e7f598aa293f6d342283b96d1a78f43bdda7c0e04d13f804bbf157802",
+   "bytes": 20910
+  },
+  "calls/kleiner-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/weisshandgibbon.webp": {
+   "sha256": "ee784ad453df7edab44222cc2836f538f794f8d24542da9e5200e1b0451acc92",
+   "bytes": 11024
+  },
+  "calls/brillenpinguin.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/zwergotter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/sudan-gepard.m4a": {
+   "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
+   "bytes": 37083
+  },
+  "calls/sumatra-tiger.webp": {
+   "sha256": "a2d99fab931b8551bc3f273b807ab6782859effbbb38c51c19e2d66443ea1333",
+   "bytes": 24556
+  },
+  "calls/nacktmull.m4a": {
+   "sha256": "de6d0e56baffbdf2ed67580979368b97b83a0adb490bc71db343e00282ca58f8",
+   "bytes": 24428
+  },
+  "calls/schwarzschwanz-praeriehund.webp": {
+   "sha256": "23ee43a528d33fd5adf5ce29b02eb2129f8e22adb52b5f757d613ad08423c063",
+   "bytes": 25738
+  },
+  "calls/afrikanischer-elefant.m4a": {
+   "sha256": "ce98e53cfc937da965dd7abbf741c03521756024aad37831a7390d98d6684041",
+   "bytes": 38444
+  },
+  "calls/sumatra-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/dschelada.m4a": {
+   "sha256": "cce6710826ed161a40b6e89b77d103d12ccb5562c65586101f792cafc5cacadf",
+   "bytes": 11133
+  },
+  "calls/kubaflamingo.m4a": {
+   "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
+   "bytes": 24960
+  },
+  "calls/katta.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/waldbison.m4a": {
+   "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
+   "bytes": 25358
+  },
+  "calls/hyazinth-aras.m4a": {
+   "sha256": "22eadc0a0605f3fada32edb4da31686b9f197f608bd1e97d386afc844fe3fd4c",
+   "bytes": 21898
+  },
+  "calls/afrikanischer-elefant.webp": {
+   "sha256": "2f0feba187b4d5c84028a7d8ff3a3f2f9552dcc828f99ce6e3879b65e36e2096",
+   "bytes": 24806
+  },
+  "calls/nordamerikanischer-baumstachler.webp": {
+   "sha256": "bd3e294f93b90e621d1d7a2f5966f439ffb5cf874c5ab1167debb1f17e443b9e",
+   "bytes": 18278
+  },
+  "calls/venezolanischer-roter-bruellaffe.webp": {
+   "sha256": "a8fb4f1d727f4f606aa8a64940139d3b18d110b904b92ae98e20995e8aa2b3ef",
+   "bytes": 20284
+  },
+  "calls/weisshandgibbon.m4a": {
+   "sha256": "9e0fc717ac555aab351b2cc2aa4752a5e08a5b58451933e98407ad26582def6d",
+   "bytes": 37449
+  },
+  "calls/venezolanischer-roter-bruellaffe.m4a": {
+   "sha256": "c17893881ff7448be9ad6a61e6e8e006115e90f6b2c757392bf7e75c7bfb1b52",
+   "bytes": 21150
+  },
+  "calls/schwarzschwanz-praeriehund.m4a": {
+   "sha256": "a0efe841a82d93d9f6f971655d6c03120daa4094a542d3955aa214e115339e21",
+   "bytes": 15067
+  },
+  "calls/brillenpinguin.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/kleiner-panda.webp": {
+   "sha256": "61df3f8e9c3c1ebbe42212a154da03f4fb83814a9c9a2005ad4d3b32c195bcb2",
+   "bytes": 14282
+  },
+  "calls/harpyie.m4a": {
+   "sha256": "a778b06f2f455e80e5b6bbe55678b5ddfa13cb66cc7f858435f6d136a403dec2",
+   "bytes": 24664
+  },
+  "calls/afrikanischer-wildhund.m4a": {
+   "sha256": "4efdb4b6b10238e3a9408cba328933eae0a3e90b620074f7df94c75d543419f5",
+   "bytes": 26997
+  },
+  "calls/zwergotter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
   },
   "images/taxon-giraffa-camelopardalis-rothschildi.jpg": {
    "sha256": "2d5b8e938d5bd4f1ca310c39322f3bbcfed5d524c0db1726f311689cdd29befb",
@@ -3141,6 +3285,7 @@
   "features": 505,
   "viewpoints": 138,
   "images": 47,
+  "calls": 18,
   "animalLocations": 0,
   "catalogueEntries": 55,
   "audio": 724
@@ -3153,7 +3298,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-28T21:04:18Z",
+ "updatedAt": "2026-12-31T07:48:03Z",
  "website": "https://www.tierpark-berlin.de/",
  "ticketShop": "https://shop.tierpark-berlin.de/"
 }

@@ -1,6 +1,6 @@
 {
  "id": "filey",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Filey Zoo",
   "en": "Filey Zoo",
@@ -29,8 +29,8 @@
    "bytes": 8778
   },
   "species.json": {
-   "sha256": "2346b3043746d922e8d4034d0ed34ca1a070d14cd072225e9b131a9f8ae4b288",
-   "bytes": 217736
+   "sha256": "67fb7afd65b180a2088ea4e924c232713cdb650ee962c68110640af0818b3c54",
+   "bytes": 226642
   },
   "paths.geojson": {
    "sha256": "298a943d4e390001bb3e80e5f587dd379292536c573668e9fef2f7ca4333dc52",
@@ -47,6 +47,190 @@
   "enclosures.geojson": {
    "sha256": "7e4f4b1b6a865dec0de26e6fb18892ef47de68eb3c110809d2376ef51b432f33",
    "bytes": 8179
+  },
+  "calls/blue-and-gold-macaw.webp": {
+   "sha256": "26a369048bc74e9dbcad6dd4289f33191fec32b3d32bf4fed4491b1e3c4741e8",
+   "bytes": 25920
+  },
+  "calls/guinea-pig.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/rainbow-lorikeet.webp": {
+   "sha256": "a2dfe5269ebf601c7dc1d363824aecf84f12dac8fa1214bda25e531adefcb482",
+   "bytes": 17628
+  },
+  "calls/mandarin-duck.webp": {
+   "sha256": "5d2895d9e6deaab570c4f1828c9aea1cf3c0b1658f039e9dc42c4fd313098b5f",
+   "bytes": 16042
+  },
+  "calls/barn-owl.webp": {
+   "sha256": "b4a186fc414af26c6468066d6915427df287a88a97c7aa4303289d2c0d2f93c2",
+   "bytes": 19210
+  },
+  "calls/blue-and-gold-macaw.m4a": {
+   "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
+   "bytes": 27162
+  },
+  "calls/african-grey-parrot.webp": {
+   "sha256": "299cc31e4e63ce148ccb8ce63a9c8fdc5247768f2abdd6fe0770731d53e4271b",
+   "bytes": 13284
+  },
+  "calls/golden-pheasant.m4a": {
+   "sha256": "56a684a532e625ba0b120c83eabbb28dfa3923f000fb1a8b590078edfc4ce370",
+   "bytes": 12198
+  },
+  "calls/yellow-naped-amazon.m4a": {
+   "sha256": "e8c06284cb77d4df900058417a6882351173588226e0b758abb67a6fb43387db",
+   "bytes": 27894
+  },
+  "calls/barn-owl.m4a": {
+   "sha256": "94a730746da9e5986aa5d922be499cae2ea445c1c9e17e38970606439c0fad85",
+   "bytes": 25608
+  },
+  "calls/budgerigar.m4a": {
+   "sha256": "d9091d26e499f5ea35c2b0137d803a9a8bcc99a8e3d7f1051012b2e7684e8565",
+   "bytes": 29384
+  },
+  "calls/black-and-white-ruffed-lemur.m4a": {
+   "sha256": "c25811b419f624f331d79316b625249c6cfb0e63ba4a56b8eb3b130ab5558862",
+   "bytes": 36588
+  },
+  "calls/yellow-naped-amazon.webp": {
+   "sha256": "7a84fa2e3b0a0086a816c708ef625500f7324f15b073f0315126572a348ac84b",
+   "bytes": 13362
+  },
+  "calls/ringnecked-parakeet.m4a": {
+   "sha256": "fd7371101b072ddca8b0aa2796468e77ecfe6c5f9eab6648a7f558c63fe0223d",
+   "bytes": 36529
+  },
+  "calls/donkey.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/miniature-zebu.webp": {
+   "sha256": "35456250af234b90850eb8c5ead0691dbb2ea691bee29d11ccf7692a7203cbcd",
+   "bytes": 28792
+  },
+  "calls/sulcata-tortoise.webp": {
+   "sha256": "1f6739835e2faeb1f4ca83b65520f15c79ac33b8958650e8e489d1485755f510",
+   "bytes": 16286
+  },
+  "calls/barrabands-parakeet.m4a": {
+   "sha256": "e19d9a96ead5d72eefcf8e52cbcd13ee01abd88bb914e967cad8a6db95c81050",
+   "bytes": 23862
+  },
+  "calls/ring-tailed-coati.m4a": {
+   "sha256": "2c3cd16937c6aff1f8274ff257af2d77d20c1604b526065e1d65c6cec123cf07",
+   "bytes": 13387
+  },
+  "calls/miniature-zebu.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/rainbow-lorikeet.m4a": {
+   "sha256": "eab72d753d5d4e2e62da7a597db54dfcd1ab1272f2a48cd7edf678f152b363e9",
+   "bytes": 35589
+  },
+  "calls/ouessant-sheep.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/roul-roul-partridge.m4a": {
+   "sha256": "c7cef078e6237dbf0672d200dece1758ef6cbca8547f2ec109a631076304e6ec",
+   "bytes": 25710
+  },
+  "calls/guinea-pig.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/greater-rhea.webp": {
+   "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
+   "bytes": 17628
+  },
+  "calls/mandarin-duck.m4a": {
+   "sha256": "9a61d700be74962fde3950b76a63804cbcdae034df66d9da1d1b59973c828532",
+   "bytes": 11097
+  },
+  "calls/sulcata-tortoise.m4a": {
+   "sha256": "01b8a2615ff27126e802f037cfec52e6ac8e7a4498e245e028d8161c65db1941",
+   "bytes": 29810
+  },
+  "calls/helmeted-guineafowl.m4a": {
+   "sha256": "825944445f70981d89224f8966a5cca688cc85aa934d7a321212f6795209a09a",
+   "bytes": 39148
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/roul-roul-partridge.webp": {
+   "sha256": "aa54c7f39d2081b2895c9aa40aca3415b58d767ec61c8d4960ef3dd5f52407bd",
+   "bytes": 25622
+  },
+  "calls/miniature-shetland-pony.webp": {
+   "sha256": "df394d02027eb3d600853e8c1d83be84b10c8451bd2e3c75e2fe7b4435cf4aaf",
+   "bytes": 20264
+  },
+  "calls/ouessant-sheep.webp": {
+   "sha256": "4363e00c9e79ea753a420d6e97054bd0202482a5336d5ada8a828fdd831f6abc",
+   "bytes": 22202
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/black-and-white-ruffed-lemur.webp": {
+   "sha256": "87e78d61311bfb325f4271794b0da1b8edea38d59d3108010c2ca7f539598d88",
+   "bytes": 20642
+  },
+  "calls/donkey.webp": {
+   "sha256": "5fb7a4caa4b29c107e34997bfdb303535f2f5d44e0b6ad3d28fbfb21a5c43348",
+   "bytes": 26418
+  },
+  "calls/ringnecked-parakeet.webp": {
+   "sha256": "9da5df64d21cb05d18763f3b3ce67888de5bb9c6cd95f44cf6b54f2cef471d06",
+   "bytes": 8682
+  },
+  "calls/helmeted-guineafowl.webp": {
+   "sha256": "b6865270ffe903571fd21bdc4004a55f9f1deb047f6db1b1ba38c53959fba758",
+   "bytes": 22856
+  },
+  "calls/golden-pheasant.webp": {
+   "sha256": "d06d283889b21a6a448d3aec4082d0b186edfa27b3f639b5ba98362d68fbceb4",
+   "bytes": 12964
+  },
+  "calls/miniature-shetland-pony.m4a": {
+   "sha256": "91cd26a186610805c769f8d23745521a81a597d06a53f22453087ba5d0d6ce2c",
+   "bytes": 29019
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/african-grey-parrot.m4a": {
+   "sha256": "5c2365b209bc1c8b34dfe163664dc7b7f95b91bbcdf76d1c4efcd3ecf1c25cea",
+   "bytes": 15439
+  },
+  "calls/budgerigar.webp": {
+   "sha256": "e67e51f914ce0e619e891e0ce73b091b75f4cc0b97fc666eb32972e072ad52a0",
+   "bytes": 20702
+  },
+  "calls/greater-rhea.m4a": {
+   "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
+   "bytes": 15428
+  },
+  "calls/ring-tailed-coati.webp": {
+   "sha256": "36c393efb26c3e78e0c6b2f49f09ad5d12e5cc58106324820865f972df00078d",
+   "bytes": 16800
+  },
+  "calls/barrabands-parakeet.webp": {
+   "sha256": "c9daa3358c526fb8039c354a3bc36eb00bab0c1b2d318a2408081b26e9eff81b",
+   "bytes": 16272
   },
   "images/taxon-numida-meleagris.jpg": {
    "sha256": "18c19bc899425f2aedf442986d4e0705c96dd1c971838ed9f057beecbaa70029",
@@ -2717,6 +2901,7 @@
   "features": 28,
   "viewpoints": 20,
   "images": 35,
+  "calls": 23,
   "catalogueEntries": 65,
   "audio": 630
  },
@@ -2727,7 +2912,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:33:33Z",
+ "updatedAt": "2026-12-31T07:48:52Z",
  "website": "https://www.fileyzoo.com/",
  "ticketShop": null
 }

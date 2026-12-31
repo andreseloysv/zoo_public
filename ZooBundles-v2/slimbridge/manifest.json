@@ -1,6 +1,6 @@
 {
  "id": "slimbridge",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "WWT Slimbridge Wetland Centre",
   "en": "WWT Slimbridge Wetland Centre",
@@ -29,8 +29,8 @@
    "bytes": 206667
   },
   "species.json": {
-   "sha256": "9ae76d12688e94464231a5eac2f104bc1eeb1945a3518e557d873e1880c7e0fe",
-   "bytes": 127758
+   "sha256": "2011ef8edc918aeae98d3e647cb4917c86322076b30484a8b402f04670e18cf4",
+   "bytes": 132512
   },
   "paths.geojson": {
    "sha256": "c53782447749f27a1481078350402b721714ddcc300159e1f5c6b33915d5081d",
@@ -47,6 +47,102 @@
   "enclosures.geojson": {
    "sha256": "0f759d82185c26511ab56898934f535bc4a7ef9cc1b5f96782e506a850d85203",
    "bytes": 11150
+  },
+  "calls/crested-screamer.m4a": {
+   "sha256": "f18462094d5bea6f4ebebd1c7d9a15af3cddff215a8ed838944092ccfd423c63",
+   "bytes": 11073
+  },
+  "calls/lesser-flamingo.m4a": {
+   "sha256": "993e0061c4f26be14ed64ba889f436301b0daf00f068503bddc3f02000a03a38",
+   "bytes": 29849
+  },
+  "calls/magpie-goose.webp": {
+   "sha256": "f38b621cbf332264ff1685d384ada69021090e07cc8e2abf782ff44a1b90c40c",
+   "bytes": 21634
+  },
+  "calls/nene.m4a": {
+   "sha256": "1e24c23c4c5c1617cb80a4b6b8f93d09047115f780c88332545314d76c5e0815",
+   "bytes": 14130
+  },
+  "calls/asian-small-clawed-otter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/greater-flamingo.m4a": {
+   "sha256": "0eb36888017aba0ce3ada3240ef0cdcaecfbf62d69dfb29d873652bdf445c0b1",
+   "bytes": 27913
+  },
+  "calls/magpie-goose.m4a": {
+   "sha256": "c3e8c8d652df3a4cf23414e491daafc20ea22c2bf88c22c348bfa4393b1d2a57",
+   "bytes": 35162
+  },
+  "calls/inca-tern.webp": {
+   "sha256": "7351ae109ae7451a57dcf88d133011011de90db4962188ce9aa86dbc675cf697",
+   "bytes": 21214
+  },
+  "calls/asian-small-clawed-otter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/cape-barren-goose.webp": {
+   "sha256": "34b967efd55edaf14709089167829e27a04b61b224b978e9f146eebe527a2d72",
+   "bytes": 21074
+  },
+  "calls/caribbean-flamingo.webp": {
+   "sha256": "11495a0215a662e8f7035d7bd5ceed44d6351d509e6c6d6c1179c45708f6cad5",
+   "bytes": 22512
+  },
+  "calls/crested-screamer.webp": {
+   "sha256": "a3408cf2c54608098ec06ea20f10ffccf777b1acaa7510a36a26da03a815c986",
+   "bytes": 18774
+  },
+  "calls/greater-flamingo.webp": {
+   "sha256": "032bc00ca7eda540e088fa19a3682966e44f8313ff9913fd5539f12662f51593",
+   "bytes": 26420
+  },
+  "calls/nene.webp": {
+   "sha256": "7d526710524a1b496e968e4e6e0388b96bf4343c106a011d8fb6a5af972744e4",
+   "bytes": 20754
+  },
+  "calls/cape-barren-goose.m4a": {
+   "sha256": "b838dd15ea9725f4fb887626c67c50fa1aa3e77c6afea95237e01d2b6e910dd7",
+   "bytes": 38487
+  },
+  "calls/turtle-dove.webp": {
+   "sha256": "f1bece9e690581b29f25e104ab37fcefb0c4d75ce13314099e9384cd582a52f2",
+   "bytes": 19396
+  },
+  "calls/lesser-flamingo.webp": {
+   "sha256": "d58a8e5d43242d3994d3b0793bb112f1f4e1505e4a8eaf194415f6c7e8bae755",
+   "bytes": 13500
+  },
+  "calls/chilean-flamingo.webp": {
+   "sha256": "f7c54edc7088eaabc3618450464a44c93ded391f274e8030338610b1882bb582",
+   "bytes": 26582
+  },
+  "calls/caribbean-flamingo.m4a": {
+   "sha256": "1c9ddf5d0b0c8693a539ed83498a994c8da7f492c1ecf252ddeabd0960b5f20e",
+   "bytes": 24960
+  },
+  "calls/redshank.m4a": {
+   "sha256": "be9555ef55078c825ccffafaae4d11ab2b9a4d5f239b88e567a47bfe02ff95f6",
+   "bytes": 37347
+  },
+  "calls/inca-tern.m4a": {
+   "sha256": "0200dee7ef97b143c7c31707f72754414df030519fba2b2a50f503bd6f4dd0b3",
+   "bytes": 19770
+  },
+  "calls/chilean-flamingo.m4a": {
+   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
+   "bytes": 18177
+  },
+  "calls/turtle-dove.m4a": {
+   "sha256": "840b6a2919ff64162aa8169986e83118afb91446d1cc34c8d63028fe0eaaf77a",
+   "bytes": 25749
+  },
+  "calls/redshank.webp": {
+   "sha256": "7df30144a93fb1741ad61a25ff5d3a03b5a74ea14987a4334595a805e845a053",
+   "bytes": 13838
   },
   "images/taxon-mantella-aurantiaca.jpg": {
    "sha256": "63e7a78a850fa4d484caaaca6747fb324fb451c07917be1721b369b4ca125ee7",
@@ -1653,6 +1749,7 @@
   "features": 245,
   "viewpoints": 25,
   "images": 21,
+  "calls": 12,
   "catalogueEntries": 26,
   "audio": 378
  },
@@ -1663,7 +1760,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:31:52Z",
+ "updatedAt": "2026-12-31T07:48:49Z",
  "website": "https://www.wwt.org.uk/wetland-centres/slimbridge/",
  "ticketShop": "https://www.wwt.org.uk/wetland-centres/slimbridge/plan-your-visit/tickets"
 }

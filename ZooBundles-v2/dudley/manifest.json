@@ -1,6 +1,6 @@
 {
  "id": "dudley",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Dudley Zoo & Castle",
   "en": "Dudley Zoo & Castle",
@@ -29,8 +29,8 @@
    "bytes": 101182
   },
   "species.json": {
-   "sha256": "1dcf267fef7c58bf3641ee11dc4401240bafb00568a186f10052d4dd69e30cc6",
-   "bytes": 151350
+   "sha256": "73258ed5bc0e5ebb2eea5a6115e4f6360505c2c031270f1684505e07134a4281",
+   "bytes": 155863
   },
   "paths.geojson": {
    "sha256": "4b7f4a025f39e199f0943af71eac7d480060c4ac16857d661c7990c2c31acfd3",
@@ -47,6 +47,110 @@
   "enclosures.geojson": {
    "sha256": "a583f5d5b9b442374638f2c66a58448c8bff02a958a3adf8c14f74c34f0c5d35",
    "bytes": 34697
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/sumatran-tiger.webp": {
+   "sha256": "a2d99fab931b8551bc3f273b807ab6782859effbbb38c51c19e2d66443ea1333",
+   "bytes": 24556
+  },
+  "calls/great-grey-owl.webp": {
+   "sha256": "a8ea0d1d5e8168d2ae9e955788e4cb0dc02a90ddd5b7c877aa791a0c65b97363",
+   "bytes": 17224
+  },
+  "calls/snowy-owl.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/snowy-owl.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/gelada.webp": {
+   "sha256": "ec413f99ea00f2834af23226caa50491415b45773544c7c6696a47392818e710",
+   "bytes": 23412
+  },
+  "calls/chimpanzee.m4a": {
+   "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
+   "bytes": 37770
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/reindeer.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/reindeer.webp": {
+   "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
+   "bytes": 21636
+  },
+  "calls/asiatic-lion.m4a": {
+   "sha256": "74872a5141614bd82dcd1202041cb6ca1a494b2d997cc80a5ceb3898912a7bff",
+   "bytes": 37909
+  },
+  "calls/sumatran-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/humboldt-penguin.m4a": {
+   "sha256": "ad0cccc8f494b4a1be05a8743a3d8f0b220d621e05d098921b195dda9db34c92",
+   "bytes": 37770
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/asiatic-lion.webp": {
+   "sha256": "24386ef042ed56ce1a861d671ee9be18a0b97998a229f80b7b9c73014113e575",
+   "bytes": 18002
+  },
+  "calls/gelada.m4a": {
+   "sha256": "cce6710826ed161a40b6e89b77d103d12ccb5562c65586101f792cafc5cacadf",
+   "bytes": 11133
+  },
+  "calls/humboldt-penguin.webp": {
+   "sha256": "a0de11fd9cad4019b214f90e2299db64623e06de10858985cc26c656e75949b9",
+   "bytes": 14144
+  },
+  "calls/carpathian-lynx.m4a": {
+   "sha256": "78e844734c2170630ed8e0f0b07023416fb540dc976949892c898739fd977904",
+   "bytes": 37379
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/great-grey-owl.m4a": {
+   "sha256": "c7228210e270787790f6bf3249a6af1eed66edf387dd344cb1f3fa2837c4e1d6",
+   "bytes": 25031
+  },
+  "calls/chimpanzee.webp": {
+   "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
+   "bytes": 14738
+  },
+  "calls/african-painted-dog.m4a": {
+   "sha256": "4efdb4b6b10238e3a9408cba328933eae0a3e90b620074f7df94c75d543419f5",
+   "bytes": 26997
+  },
+  "calls/african-painted-dog.webp": {
+   "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
+   "bytes": 20430
+  },
+  "calls/carpathian-lynx.webp": {
+   "sha256": "5177908c218c7accaeeb849c0c35a3bde4278ef8332744f6976c4450fcfa9a19",
+   "bytes": 11562
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
   },
   "images/taxon-panthera-tigris-sumatrae.jpg": {
    "sha256": "55f3800dc92a08817ee533c75660f14a37131b1c14c59f8f9f9893d557d2aac5",
@@ -1881,6 +1985,7 @@
   "features": 222,
   "viewpoints": 49,
   "images": 24,
+  "calls": 13,
   "catalogueEntries": 24,
   "audio": 432
  },
@@ -1891,7 +1996,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:28:01Z",
+ "updatedAt": "2026-12-31T07:48:39Z",
  "website": "https://www.dudleyzoo.org.uk/",
  "ticketShop": null
 }

@@ -1,6 +1,6 @@
 {
  "id": "hannover",
- "version": 5,
+ "version": 6,
  "name": {
   "de": "Erlebnis-Zoo Hannover",
   "en": "Erlebnis-Zoo Hannover",
@@ -29,8 +29,8 @@
    "bytes": 60812
   },
   "species.json": {
-   "sha256": "d6b71edbae888150b64606f6b7934262cb3a96c535c4b5eda3622ed0a9b45654",
-   "bytes": 584796
+   "sha256": "cb248de4738a75d43518b2c40a765762df9b9aa72ef7b4f160ffb417d407acf5",
+   "bytes": 605064
   },
   "paths.geojson": {
    "sha256": "6470f349afd97571f42a8234592d7ef6d019110531025de86e4c1b7ea72a96a6",
@@ -47,6 +47,422 @@
   "enclosures.geojson": {
    "sha256": "db44ce98fdcd270e0ae945c8f2d6109de8c7c78ed43107a85373986b59ef02c0",
    "bytes": 52812
+  },
+  "calls/waschbaer.m4a": {
+   "sha256": "ac20146e413fcc391ea23883d11337dea18c1616c7a8a7cd70f6673218aea9af",
+   "bytes": 25548
+  },
+  "calls/rotfuss-seriema.webp": {
+   "sha256": "dc0ed86bebe865e54e7e668e451240a94d6eac6af484c2b64023948c3c974c7d",
+   "bytes": 15974
+  },
+  "calls/brillenpinguin-spheniscus-demersus.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/suedamerikanischer-nasenbaer.m4a": {
+   "sha256": "2c3cd16937c6aff1f8274ff257af2d77d20c1604b526065e1d65c6cec123cf07",
+   "bytes": 13387
+  },
+  "calls/rentier.webp": {
+   "sha256": "466049bbea4b55d76b1c36219a03b4bb434693e43ae1d7057c640cb6d4cd6452",
+   "bytes": 21636
+  },
+  "calls/rotkardinal.webp": {
+   "sha256": "5555ed2d2059a76e9c32ee3c561766e939cd74779b2e2e90a3554bf6fac3381a",
+   "bytes": 26612
+  },
+  "calls/asiatischer-elefant-elephas-maximus.webp": {
+   "sha256": "18879ac4ea9e55f1fb615ddf4bce0714d2d365f5150b9666027d65fcd34a7baa",
+   "bytes": 15270
+  },
+  "calls/halsband-wehrvogel-tschaja.m4a": {
+   "sha256": "f18462094d5bea6f4ebebd1c7d9a15af3cddff215a8ed838944092ccfd423c63",
+   "bytes": 11073
+  },
+  "calls/katta.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/falklandkarakara.m4a": {
+   "sha256": "fb0e7aaf169eb9a960fa2dad945784915cbcf9c7ab297c230954daf1ef500f3c",
+   "bytes": 25935
+  },
+  "calls/timberwolf.m4a": {
+   "sha256": "0601aeda027a25b02ae24c9f77598fcf2e88aa22098366faa8ffb3a226c6012b",
+   "bytes": 37842
+  },
+  "calls/nandu.m4a": {
+   "sha256": "91b4f8e839784f929a4ce6022dccfd4ba74c2630106923a0ff8105c0484fd17e",
+   "bytes": 15428
+  },
+  "calls/suedlicher-hornrabe.m4a": {
+   "sha256": "66786ada270af4c3a577ad837daf19793f35ef09ff5bf85986fbda2a748fe550",
+   "bytes": 33067
+  },
+  "calls/rotfuss-seriema.m4a": {
+   "sha256": "39dc1af6a0b7c5e2d588e4eb60bc72b96579daff10e7568f1bdf1a5b74622e3c",
+   "bytes": 37746
+  },
+  "calls/emu.webp": {
+   "sha256": "c86300e2c8c77033669e2f25170be23ff6466b75510e63d19ca88b17ddbd82f1",
+   "bytes": 19918
+  },
+  "calls/rosapelikan.webp": {
+   "sha256": "1994b4a7366057fc6704c7d677cf518e681ac06e354e64410d32e8d02208bfe6",
+   "bytes": 23304
+  },
+  "calls/suedlicher-hornrabe.webp": {
+   "sha256": "f5ccca8d0ff86d6913a7e508d3089a200214636b050557387dfee3880b460724",
+   "bytes": 18544
+  },
+  "calls/halsband-wehrvogel-tschaja.webp": {
+   "sha256": "a3408cf2c54608098ec06ea20f10ffccf777b1acaa7510a36a26da03a815c986",
+   "bytes": 18774
+  },
+  "calls/rentier.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/kormoran.webp": {
+   "sha256": "6b1440af01854463c1ad2a42b9931fd183d9619d81f28a6cd9da866356c607d3",
+   "bytes": 18190
+  },
+  "calls/westliche-honigbiene.m4a": {
+   "sha256": "b506981da037a975498bf3911cb4fd4e16194f34ee0d1970eb83dc5a8feab7f7",
+   "bytes": 34212
+  },
+  "calls/schimpanse.webp": {
+   "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
+   "bytes": 14738
+  },
+  "calls/asiatischer-zwergotter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/rabengeier.m4a": {
+   "sha256": "5314dc5b9a0428bceb23de2db36cf5a88d1cbed81ad72a5648786eb6b271b58f",
+   "bytes": 37897
+  },
+  "calls/weissstorch.webp": {
+   "sha256": "e2dcbe50c51823c5494eeb72390cf6549a3f5145eb1481994ca8fb06a6ba5fdf",
+   "bytes": 16964
+  },
+  "calls/waldbison-bison-bison-athabascae.m4a": {
+   "sha256": "2ffab156f3e8a4f2b475104babddd2d05a94989590e3321cec1e60cc89fb5bb5",
+   "bytes": 25358
+  },
+  "calls/kalifornischer-seeloewe.m4a": {
+   "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
+   "bytes": 37693
+  },
+  "calls/schneeeule.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/kronenkranich.m4a": {
+   "sha256": "3aba7d951c9189514dcddcaac9a65ea9ff476e9a874a6f7a3eef93916991e27b",
+   "bytes": 34101
+  },
+  "calls/grant-steppenzebra.m4a": {
+   "sha256": "821bde10a4fbcc71019f52c9670518410e6f7eeede23652462c392fef080567c",
+   "bytes": 23309
+  },
+  "calls/russkoepfchen.m4a": {
+   "sha256": "20a15a3c4010902b58048f59c460f77e6d99fddf9cb3e27aa76ae10e345c61c9",
+   "bytes": 17136
+  },
+  "calls/weisskopfseeadler.m4a": {
+   "sha256": "97707255fe54a37cfa852a024bb8b573f672b11d368fc9f596f7cdb8be622bd1",
+   "bytes": 37869
+  },
+  "calls/rosapelikan.m4a": {
+   "sha256": "086c019260616a57abff6eea0a3772a1880909a04bc429f46f5f8ed060b5fef3",
+   "bytes": 18956
+  },
+  "calls/turteltaube.m4a": {
+   "sha256": "840b6a2919ff64162aa8169986e83118afb91446d1cc34c8d63028fe0eaaf77a",
+   "bytes": 25749
+  },
+  "calls/westlicher-Flachlandgorilla.webp": {
+   "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
+   "bytes": 26510
+  },
+  "calls/aldabra-riesenschildkroete.webp": {
+   "sha256": "2c2918c316e152b6b2a86f9aee795e3bfeeb506dc798d72328f45f9933c689ba",
+   "bytes": 21250
+  },
+  "calls/kleiner-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/marabu.m4a": {
+   "sha256": "0872f0f0a635de555137bd006faafa7986b9564406f5254f464bcb62c19bafdc",
+   "bytes": 29478
+  },
+  "calls/alpaka.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
+  },
+  "calls/kronenkranich.webp": {
+   "sha256": "123f481125274885cf56494101815bb14163b606392fa91ab49cddd989e4b63c",
+   "bytes": 9374
+  },
+  "calls/sibirischer-tiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/karibu-kanadisches-waldkaribu.webp": {
+   "sha256": "cdb97249a34bb36ff9465c4448291f4c9f4100b6f46eef9b30564f62553c199b",
+   "bytes": 15832
+  },
+  "calls/alpaka.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/weissstorch.m4a": {
+   "sha256": "7d48bf2bcdb1214b1683006ef6fc2d3d0966b9b9d5e3780e0a02f09f3566ad58",
+   "bytes": 26710
+  },
+  "calls/westlicher-Flachlandgorilla.m4a": {
+   "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
+   "bytes": 10827
+  },
+  "calls/moorente.webp": {
+   "sha256": "a02611ae3314060c1dbfa9f5a8320d272d4f02ad908a789027a1dcf7ac81e43e",
+   "bytes": 16988
+  },
+  "calls/flamingo.m4a": {
+   "sha256": "0eb36888017aba0ce3ada3240ef0cdcaecfbf62d69dfb29d873652bdf445c0b1",
+   "bytes": 27913
+  },
+  "calls/kookaburra.webp": {
+   "sha256": "8c0b2468f38b01c38f162de44f79dd1d0bd75e1662001645bd025f2971b7ad03",
+   "bytes": 14716
+  },
+  "calls/schwarzschwanz-praeriehund.webp": {
+   "sha256": "23ee43a528d33fd5adf5ce29b02eb2129f8e22adb52b5f757d613ad08423c063",
+   "bytes": 25738
+  },
+  "calls/kegelrobbe.webp": {
+   "sha256": "ead1d225d0777be3a587ae734bd06597b8a00a81b8eabd904258216f10a6b2a1",
+   "bytes": 12100
+  },
+  "calls/bartkauz-strix-nebulosa.webp": {
+   "sha256": "a8ea0d1d5e8168d2ae9e955788e4cb0dc02a90ddd5b7c877aa791a0c65b97363",
+   "bytes": 17224
+  },
+  "calls/altdeutsches-schwarzbuntes-niederungsrind.webp": {
+   "sha256": "1b91d34c18f23b4de1c37ff11f6cb97ecc19f81df0610ff1a15e672b19f56e2d",
+   "bytes": 21966
+  },
+  "calls/moorente.m4a": {
+   "sha256": "67c35a8e713ced8403140d32ae6d972e52e15b4d47bd0b6f05c4507fce975f75",
+   "bytes": 36493
+  },
+  "calls/erdmaennchen.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/urson-nordamerikanischer-baumstachler.m4a": {
+   "sha256": "3526199770a1320ca6c13a1dde9995b71ccbf759d189841484d6d222d57f474a",
+   "bytes": 11174
+  },
+  "calls/sibirischer-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/bartkauz-strix-nebulosa.m4a": {
+   "sha256": "c7228210e270787790f6bf3249a6af1eed66edf387dd344cb1f3fa2837c4e1d6",
+   "bytes": 25031
+  },
+  "calls/marabu.webp": {
+   "sha256": "6392e97d5f294fe6e30e029e235722a2d996895d8d0ba71a8a11fe19b3d0b601",
+   "bytes": 18286
+  },
+  "calls/aldabra-riesenschildkroete.m4a": {
+   "sha256": "6a0fdbb4d8500c047dad6a1a47e647107048df7ef0ac195f9ccfd7b998ad39ce",
+   "bytes": 13110
+  },
+  "calls/russkoepfchen.webp": {
+   "sha256": "934fe5fbf94abbd2d85dda231b3dbe7f9595e2b0d612b596346d8594c37d07b1",
+   "bytes": 18828
+  },
+  "calls/katta.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/kormoran.m4a": {
+   "sha256": "4ab0e9c8c2c6cbd3330f3d519dd9aa7607225d90f7fd0c164b1e8f11bc1f1862",
+   "bytes": 21065
+  },
+  "calls/westliche-honigbiene.webp": {
+   "sha256": "d342a467b1c7b65564c3efe3e895ae1c13dab860a57c43cdffc03b7d7be9c73d",
+   "bytes": 14214
+  },
+  "calls/flusspferd.webp": {
+   "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
+   "bytes": 17144
+  },
+  "calls/wuestenbussard.webp": {
+   "sha256": "9a9e9d16c909e945078c560d6fad57cc5bd2ad59a48734bf56dd011e5631f58e",
+   "bytes": 20106
+  },
+  "calls/impala.m4a": {
+   "sha256": "8248eb598b442fdb6ea77887c8af7c2d3ebbdbf2f20a923aeafd3437f12056bd",
+   "bytes": 37723
+  },
+  "calls/emu.m4a": {
+   "sha256": "3f03301c33bd8efeb7e81b4dd877cdb1cd6c3ec806dc306e97c8466909096710",
+   "bytes": 12228
+  },
+  "calls/erdmaennchen.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/rabengeier.webp": {
+   "sha256": "a9f8455a575dbe30f1178f7850bd5dd5259eb9766fe17479f5440520461b94b2",
+   "bytes": 21282
+  },
+  "calls/flusspferd.m4a": {
+   "sha256": "e19b17df978a1e453350f25e8729c823cd9a2750c46729c95d35a0b7b5d91cd9",
+   "bytes": 11533
+  },
+  "calls/schimpanse.m4a": {
+   "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
+   "bytes": 37770
+  },
+  "calls/rotkardinal.m4a": {
+   "sha256": "348104b8894fd8885258a5b170150504b97884dde9736776894f4344a0aa7865",
+   "bytes": 12351
+  },
+  "calls/rothoernchen.m4a": {
+   "sha256": "9dfbfc421c81ebe309c3086a0c785db78d7065ee8971d02f9d49098adac469d5",
+   "bytes": 35736
+  },
+  "calls/schneeeule.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/kuhreiher.m4a": {
+   "sha256": "1a4fb4abaccb30e873551c1858bebb42f6c26f95352e97e7423ece726437f6d3",
+   "bytes": 22846
+  },
+  "calls/turteltaube.webp": {
+   "sha256": "f1bece9e690581b29f25e104ab37fcefb0c4d75ce13314099e9384cd582a52f2",
+   "bytes": 19396
+  },
+  "calls/gelbbrustara.m4a": {
+   "sha256": "62649b75ae5f6d0fbdf95b4df3c714dc73ac3465cdacdbf2790f9488015e0315",
+   "bytes": 27162
+  },
+  "calls/kuhreiher.webp": {
+   "sha256": "85b58fd44fbf85b44836cd3590ebd1d76744364f945de6ac351fcec22b06c830",
+   "bytes": 6920
+  },
+  "calls/waldbison-bison-bison-athabascae.webp": {
+   "sha256": "11d4242b91cb544589f1fbde1fb6b34db91d84ac162fdac495d11abe2f85e472",
+   "bytes": 21422
+  },
+  "calls/timberwolf.webp": {
+   "sha256": "86bc9ccfdea86b2023ee9367a27f302a1d3dac1b54b464044c5460b1de506458",
+   "bytes": 19442
+  },
+  "calls/nandu.webp": {
+   "sha256": "519c3713d1311ce202f06cce1f865521e2cb9426b90939ba31f25a8543f5134d",
+   "bytes": 17628
+  },
+  "calls/flamingo.webp": {
+   "sha256": "032bc00ca7eda540e088fa19a3682966e44f8313ff9913fd5539f12662f51593",
+   "bytes": 26420
+  },
+  "calls/suedamerikanischer-nasenbaer.webp": {
+   "sha256": "36c393efb26c3e78e0c6b2f49f09ad5d12e5cc58106324820865f972df00078d",
+   "bytes": 16800
+  },
+  "calls/falklandkarakara.webp": {
+   "sha256": "ac48ffc444487ef99b19a80717536a540f4b2d9facd0e33a34203f424ab152f2",
+   "bytes": 25792
+  },
+  "calls/kegelrobbe.m4a": {
+   "sha256": "dc86d61a98a8016dccc7b46bfdcf4190dad68841a58b5fd2ccab178cf2ef4296",
+   "bytes": 11184
+  },
+  "calls/hausmeerschweinchen.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/schwarzschwanz-praeriehund.m4a": {
+   "sha256": "a0efe841a82d93d9f6f971655d6c03120daa4094a542d3955aa214e115339e21",
+   "bytes": 15067
+  },
+  "calls/brillenpinguin-spheniscus-demersus.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/asiatischer-zwergotter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/karibu-kanadisches-waldkaribu.m4a": {
+   "sha256": "91cd51eb3aaa83e63e29f389dd287845899bd672b33ced052e72081a0b2d2c47",
+   "bytes": 24491
+  },
+  "calls/kleiner-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
+  },
+  "calls/rothoernchen.webp": {
+   "sha256": "c81088b8fa60fea7bb848ea00f55648cc73e6bba4734fb9a0adb2c8b10db7169",
+   "bytes": 16178
+  },
+  "calls/waschbaer.webp": {
+   "sha256": "7c418b4f676793e464c30c1083a5e1be17706cec6d952e909714f7ad2ba57031",
+   "bytes": 18652
+  },
+  "calls/kalifornischer-seeloewe.webp": {
+   "sha256": "887c32a1bcef9ac6010f78c1dda79333e7c4252cf0af3b3e15a1753c07d90879",
+   "bytes": 20030
+  },
+  "calls/asiatischer-elefant-elephas-maximus.m4a": {
+   "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
+   "bytes": 17900
+  },
+  "calls/impala.webp": {
+   "sha256": "5ce3ff05d314d38d0cfd4ed98beda58acd3d8accc162f78a85b6e024e1ba350e",
+   "bytes": 26094
+  },
+  "calls/hausmeerschweinchen.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/weisskopfseeadler.webp": {
+   "sha256": "81425faad04d2e8ba7f406f1b74b9268bfc071388426af00e617963bce8ed8b9",
+   "bytes": 16936
+  },
+  "calls/gelbbrustara.webp": {
+   "sha256": "26a369048bc74e9dbcad6dd4289f33191fec32b3d32bf4fed4491b1e3c4741e8",
+   "bytes": 25920
+  },
+  "calls/kookaburra.m4a": {
+   "sha256": "7f95ec5559d8953214cfef32b83d2d7c5605781965ebdda5fe030b5b15f2313b",
+   "bytes": 24366
+  },
+  "calls/grant-steppenzebra.webp": {
+   "sha256": "599fe87638093feaf12ba5d2851691c49cc57450f2d857779f6271f93b855100",
+   "bytes": 17536
+  },
+  "calls/urson-nordamerikanischer-baumstachler.webp": {
+   "sha256": "bd3e294f93b90e621d1d7a2f5966f439ffb5cf874c5ab1167debb1f17e443b9e",
+   "bytes": 18278
+  },
+  "calls/altdeutsches-schwarzbuntes-niederungsrind.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/wuestenbussard.m4a": {
+   "sha256": "227d86a1c63795ab4cb050d460d600f23aa534497d874f254d163f6b4e45d17c",
+   "bytes": 30474
   },
   "images/taxon-callorhinus-ursinus.jpg": {
    "sha256": "8b4b173f8a889b77ce3635fa65dec88bd9fdc844d4ecfd423653c42fadfde7e5",
@@ -6317,6 +6733,7 @@
   "features": 162,
   "viewpoints": 100,
   "images": 93,
+  "calls": 52,
   "animalLocations": 14,
   "catalogueEntries": 127,
   "audio": 1471
@@ -6329,7 +6746,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-28T20:08:43Z",
+ "updatedAt": "2026-12-31T07:48:11Z",
  "website": "https://www.zoo-hannover.de/",
  "ticketShop": "https://shop.erlebnis-zoo.de/"
 }

@@ -1,6 +1,6 @@
 {
  "id": "berlin",
- "version": 4,
+ "version": 5,
  "name": {
   "de": "Zoo Berlin",
   "en": "Berlin Zoo",
@@ -29,8 +29,8 @@
    "bytes": 152757
   },
   "species.json": {
-   "sha256": "83affe16f369ee6402dd8db6e3bbadc1337b6acaf821de9cbbe468789febb28d",
-   "bytes": 344719
+   "sha256": "b6871f72daa19a9165f982ed8f8c691d9ccf8688d10879cc75fe758d91c2b49b",
+   "bytes": 357172
   },
   "paths.geojson": {
    "sha256": "ae886bf6bb1dc5a3a9f354818c5a6716412c15d8458917030f34ff2213ede8f3",
@@ -47,6 +47,262 @@
   "enclosures.geojson": {
    "sha256": "19069cf002493f0564628ababb9309fba0d1b16018a20e9eef682ba7dd0b3fd5",
    "bytes": 57046
+  },
+  "calls/vietnamesischer-fasan.webp": {
+   "sha256": "9852867f8f7797c62c669cafa0fe60b80f62ffebfcb9a2f65be36a36198e43a2",
+   "bytes": 16288
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/hyazinth-aras.webp": {
+   "sha256": "8df58e6ab0d48ff980a91ea2534fd6611850a3e517115e303fa13d76cee3428b",
+   "bytes": 13340
+  },
+  "calls/noerdlicher-hornrabe.m4a": {
+   "sha256": "ab16f152db6fc37c8bbe15d8edf2cc2c887f81cb7eb156218844e695eefc9b07",
+   "bytes": 14791
+  },
+  "calls/koenigspinguin.webp": {
+   "sha256": "9eb36c068fbd6b5fe68b507376755787339359af563076f7f44abbaf3e688518",
+   "bytes": 19194
+  },
+  "calls/bonobo.webp": {
+   "sha256": "14972799cd95a2699a35bb63b6dd873a12f3ac81e3d47cf9cd94e8b9bb6cb041",
+   "bytes": 17466
+  },
+  "calls/europaeischer-wolf.webp": {
+   "sha256": "66d7982c69dd97521f2cbb45583047d144478715dbf5188b9bc664f998725456",
+   "bytes": 28662
+  },
+  "calls/indische-laufente.webp": {
+   "sha256": "053f57007e86d5058287aac60a4a43d0c892d9e4980cfe82edaa5042206713b9",
+   "bytes": 30174
+  },
+  "calls/koenigspinguin.m4a": {
+   "sha256": "8ee292f923ec17081475a4f14b549e395edef2dd08d698b8c3eef6f275b68c83",
+   "bytes": 32846
+  },
+  "calls/europaeischer-wolf.m4a": {
+   "sha256": "19336fad25950652c3de1a078612d86e7d6471a7717637afaa028c94ce2a61f6",
+   "bytes": 37250
+  },
+  "calls/koenigsgeier.webp": {
+   "sha256": "a872633412e27b565e93a6129203b42ec29148fd1bac918123453da5128945d2",
+   "bytes": 20050
+  },
+  "calls/schimpanse.webp": {
+   "sha256": "c80931e9aca8e8e8c11565bccb56545a8ae9aaae68547a3b965f34ddcb51a8a3",
+   "bytes": 14738
+  },
+  "calls/kalifornischer-seeloewe.m4a": {
+   "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
+   "bytes": 37693
+  },
+  "calls/schneeeule.m4a": {
+   "sha256": "10855a2f41f72c0f35c6d199d9f748376b3a3b0097acd7a85ba8098f3a5c09e8",
+   "bytes": 22545
+  },
+  "calls/vietnamesischer-fasan.m4a": {
+   "sha256": "4da8e5e41fbe6a2d68c68be69c972a10e86728168a218f1fd95452c3aeb2f121",
+   "bytes": 29772
+  },
+  "calls/afrikanischer-loewe.m4a": {
+   "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
+   "bytes": 27411
+  },
+  "calls/noerdlicher-streifenkiwi.m4a": {
+   "sha256": "860cbbaa85dba883be7823a8038c9b4dcb15ab7181735bf2ec256feed57d7015",
+   "bytes": 37932
+  },
+  "calls/koenigsgeier.m4a": {
+   "sha256": "3660cd7787629e50ef6183fa628e180ecb4bb8bd16c98dbc55584565b28cd288",
+   "bytes": 22639
+  },
+  "calls/silberwangenhornvogel.m4a": {
+   "sha256": "c69132787c1f36a22432b79487f0de59d769118c82f5f1a292fb041709ce0acc",
+   "bytes": 12028
+  },
+  "calls/brillenpinguin.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/zwergotter.m4a": {
+   "sha256": "d2d79fc051bee4de9c6d2c269c93f6e215f2130635da734802397c5948c0e4b2",
+   "bytes": 15218
+  },
+  "calls/chileflamingo.m4a": {
+   "sha256": "1978ce5c5a2c444e7f737a761ccad122697b580e9b56fb2dabc09140327f9543",
+   "bytes": 18177
+  },
+  "calls/bonobo.m4a": {
+   "sha256": "3b0fde91dae7878f1ab8113bb1ebf97f03b4eed09bf00291a11e544cbd278aef",
+   "bytes": 31391
+  },
+  "calls/noerdlicher-streifenkiwi.webp": {
+   "sha256": "2ecf6c59156db128914255920ce4f23a9e2afb545c2c8d1e2eb5b919006f71b8",
+   "bytes": 18940
+  },
+  "calls/sumatra-tiger.webp": {
+   "sha256": "a2d99fab931b8551bc3f273b807ab6782859effbbb38c51c19e2d66443ea1333",
+   "bytes": 24556
+  },
+  "calls/hinterwaelder-rind.webp": {
+   "sha256": "4ea37280226ccd6f844301c32d9c2b5da411132c1640d3a3ce5219cfe20e474a",
+   "bytes": 22282
+  },
+  "calls/silberwangenhornvogel.webp": {
+   "sha256": "d517df76fbb3f43b42db46b8041cbf5ed3db300d725fcccf260c59bf226e08bf",
+   "bytes": 22994
+  },
+  "calls/watussi-rind.webp": {
+   "sha256": "bf628e3e2b04615a76530efe137f5fbc5ef6f5bbd2cf6d2c9d6a52cfa9e31d99",
+   "bytes": 25186
+  },
+  "calls/europaeischer-braunbaer.webp": {
+   "sha256": "2c1e1444e4af9f344770e7bc0c8fcbdefe2f2c202c1d4c59dd191013a18de9d0",
+   "bytes": 10468
+  },
+  "calls/erdmaennchen.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/westafrikanische-zwergziege.webp": {
+   "sha256": "7291ff357a52856b71046e444e58266bde1b47c1c366c4e76700c2fa5ba86ecc",
+   "bytes": 23134
+  },
+  "calls/sumatra-tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/amurtiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/amurtiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/asiatischer-elefant.m4a": {
+   "sha256": "03c763cb9f0518e5fc09bd2d12e6eb1e784eca47337080a3dcba957f39e4cd03",
+   "bytes": 17900
+  },
+  "calls/dromedar.m4a": {
+   "sha256": "f0bcf9e76cd2c4225ecaddbb0f8880910dea4615c971cba1a499a8e5ccc15071",
+   "bytes": 37864
+  },
+  "calls/flusspferd.webp": {
+   "sha256": "4b344706282b5a0b21a20c2e017a9f26556261c747c25d99de81c405e7e331ed",
+   "bytes": 17144
+  },
+  "calls/erdmaennchen.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/watussi-rind.m4a": {
+   "sha256": "d65d57afca30b6de892a5158e26b2683c17bf9c53e7836d859afad14aa0ba1f8",
+   "bytes": 36892
+  },
+  "calls/balistar.m4a": {
+   "sha256": "088f2f42c6e9b1bae0b493c824a398b6937c4ad2fb5e88712ac711864870ee7c",
+   "bytes": 11128
+  },
+  "calls/hyazinth-aras.m4a": {
+   "sha256": "22eadc0a0605f3fada32edb4da31686b9f197f608bd1e97d386afc844fe3fd4c",
+   "bytes": 21898
+  },
+  "calls/flusspferd.m4a": {
+   "sha256": "e19b17df978a1e453350f25e8729c823cd9a2750c46729c95d35a0b7b5d91cd9",
+   "bytes": 11533
+  },
+  "calls/schimpanse.m4a": {
+   "sha256": "59713cb9f4d2c460dadcb2eae03614a4c445630707d87765ee7dcbdfca6cdbed",
+   "bytes": 37770
+  },
+  "calls/sardischer-zwergesel.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/asiatischer-elefant.webp": {
+   "sha256": "18879ac4ea9e55f1fb615ddf4bce0714d2d365f5150b9666027d65fcd34a7baa",
+   "bytes": 15270
+  },
+  "calls/hinterwaelder-rind.m4a": {
+   "sha256": "6be000c59f59a4aae7f57992d99a6036e494ac21c0bfb5ea06ab96a7aa5c77e1",
+   "bytes": 23558
+  },
+  "calls/schneeeule.webp": {
+   "sha256": "54cc2cf55929e639142483f5e8cee27f64078982ee4b46a5dc13f93426396e6a",
+   "bytes": 16132
+  },
+  "calls/westlicher-flachland-gorilla.webp": {
+   "sha256": "85bcad8e69f0e75d04783599de2039ad55016e143fe8a6b737a6ce8a47ad4292",
+   "bytes": 26510
+  },
+  "calls/balistar.webp": {
+   "sha256": "8a13386f4b97996ead0d872f531b4ec4c5e000f6f54528fe50d60cc5ad3c1327",
+   "bytes": 13390
+  },
+  "calls/westafrikanische-zwergziege.m4a": {
+   "sha256": "de01455bcc08b6c4467344c5d48741aa8cbc226ba42b5fbc303e309afda437c6",
+   "bytes": 19687
+  },
+  "calls/chileflamingo.webp": {
+   "sha256": "f7c54edc7088eaabc3618450464a44c93ded391f274e8030338610b1882bb582",
+   "bytes": 26582
+  },
+  "calls/dromedar.webp": {
+   "sha256": "720a68cd379c95e040af0e5a3481ae4bbc6f91b34848f00f0eeb4724a818d2a7",
+   "bytes": 28172
+  },
+  "calls/coburger-fuchsschaf.m4a": {
+   "sha256": "52296a082d4b05c1831c3315826beae4e12585260d66627f8848c351d0a73c92",
+   "bytes": 37803
+  },
+  "calls/brillenpinguin.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/afrikanischer-loewe.webp": {
+   "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
+   "bytes": 16112
+  },
+  "calls/kalifornischer-seeloewe.webp": {
+   "sha256": "887c32a1bcef9ac6010f78c1dda79333e7c4252cf0af3b3e15a1753c07d90879",
+   "bytes": 20030
+  },
+  "calls/noerdlicher-hornrabe.webp": {
+   "sha256": "e6e4dda4c03f4ae3de556a6e5ffd3e93e3bdc3478c387b164a1cf4085a1c89ee",
+   "bytes": 13146
+  },
+  "calls/coburger-fuchsschaf.webp": {
+   "sha256": "ce10770d3234648209727df4b2d63dd423326a49286fa21f7304d1a26d658532",
+   "bytes": 18432
+  },
+  "calls/sardischer-zwergesel.webp": {
+   "sha256": "dc60f8c706f296cabc896e51ab72104bc55f39c28a59f5c87e9d0f6476cb17dc",
+   "bytes": 25934
+  },
+  "calls/westlicher-flachland-gorilla.m4a": {
+   "sha256": "d61db39bd4b8c4492204c3c1022a6964323f090f4f815fed4f284a514dc1d1c1",
+   "bytes": 10827
+  },
+  "calls/europaeischer-braunbaer.m4a": {
+   "sha256": "0d85ea1f7b07a33e8cf56f6b60526549ace244fa496f8230f80bbfdd482c114b",
+   "bytes": 36582
+  },
+  "calls/zwergotter.webp": {
+   "sha256": "3d94635222db5fc64688fe77af37f82a09a7f2e3b81367be1bea1feb52a4165b",
+   "bytes": 12636
+  },
+  "calls/indische-laufente.m4a": {
+   "sha256": "4763b7ff7780720df4009b335334596df91536fa8aa001869bb5add038822036",
+   "bytes": 27563
   },
   "images/taxon-rhinoceros-unicornis.jpg": {
    "sha256": "667e496ace4cb65d6988e453b637b95fe8472c64c1f06ead435fac40f3e379cd",
@@ -4089,6 +4345,7 @@
   "features": 273,
   "viewpoints": 181,
   "images": 54,
+  "calls": 32,
   "animalLocations": 1,
   "catalogueEntries": 55,
   "audio": 954
@@ -4101,7 +4358,7 @@
   "Images from Wikimedia Commons; individual author, source and licence shown on each profile.",
   "Fonts: Epilogue and Plus Jakarta Sans, SIL Open Font License 1.1"
  ],
- "updatedAt": "2026-12-28T20:09:14Z",
+ "updatedAt": "2026-12-31T07:48:05Z",
  "website": "https://www.zoo-berlin.de/",
  "ticketShop": "https://shop.zoo-berlin.de/"
 }

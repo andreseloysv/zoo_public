@@ -1,6 +1,6 @@
 {
  "id": "aldenham",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Aldenham Country Park Farm",
   "en": "Aldenham Country Park Farm",
@@ -29,8 +29,8 @@
    "bytes": 13045
   },
   "species.json": {
-   "sha256": "779ab884d7b53f46999b8b9ac6d6ca0b912d12ae2bea974c77e58c0eadf4d0d1",
-   "bytes": 25271
+   "sha256": "e702d361199a4c9491b00efca9824dcf32e3787c7e3e84282f883fb9816e133e",
+   "bytes": 26815
   },
   "paths.geojson": {
    "sha256": "43edb77c622a4728b889209fce0f30ca4e936b94bd0b3613009f0c39be2bd075",
@@ -47,6 +47,38 @@
   "enclosures.geojson": {
    "sha256": "5377fbfd4c9d87ade1ee453f46865431dd1d230616167b9005443470aa9555be",
    "bytes": 594
+  },
+  "calls/indian-peafowl.webp": {
+   "sha256": "5fff6abfd6a628c7121c2896331145eef8883921a66e85eed695c30d5a755514",
+   "bytes": 17366
+  },
+  "calls/guinea-pig.webp": {
+   "sha256": "9a6882c404a05860a43eece1106d310e88f7a578602d822cd102be3810cc8513",
+   "bytes": 13680
+  },
+  "calls/indian-peafowl.m4a": {
+   "sha256": "e5d39f8567bc242d3fb83e92d5c40d25a00ba0f8d9de65c6654c8069632e1335",
+   "bytes": 37860
+  },
+  "calls/donkey.m4a": {
+   "sha256": "b4d1b65d19d9798945c637c16cd7e97130ff259cbabf933a475875c69ea76ab9",
+   "bytes": 37921
+  },
+  "calls/guinea-pig.m4a": {
+   "sha256": "495177ef14fbff293a6f9f7be6e1760b83085e31fe989e9c27c81e1cbef84570",
+   "bytes": 20139
+  },
+  "calls/alpaca.webp": {
+   "sha256": "f1d2dad4306ed749809070d04f2ef1e82828574586cf0a7af95cc5e8723444e3",
+   "bytes": 15752
+  },
+  "calls/donkey.webp": {
+   "sha256": "5fb7a4caa4b29c107e34997bfdb303535f2f5d44e0b6ad3d28fbfb21a5c43348",
+   "bytes": 26418
+  },
+  "calls/alpaca.m4a": {
+   "sha256": "6e3a7b824fa3ea4c11799604d7d8470df27c7c1c040ccdc3d0aaac67bcb7c3b1",
+   "bytes": 25197
   },
   "images/taxon-pavo-cristatus.jpg": {
    "sha256": "a815cc12660e6f1e2639314f136c9db41490752cd53f03e47909329e359e1a83",
@@ -361,6 +393,7 @@
   "features": 42,
   "viewpoints": 2,
   "images": 4,
+  "calls": 4,
   "catalogueEntries": 4,
   "audio": 72
  },
@@ -371,7 +404,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:35:09Z",
+ "updatedAt": "2026-12-31T07:48:54Z",
  "website": "https://aldenhamcountrypark.co.uk/",
  "ticketShop": "https://aldenhamcountrypark.checkfront.com/reserve/"
 }

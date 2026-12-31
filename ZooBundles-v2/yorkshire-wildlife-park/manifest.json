@@ -1,6 +1,6 @@
 {
  "id": "yorkshire-wildlife-park",
- "version": 1,
+ "version": 2,
  "name": {
   "de": "Yorkshire Wildlife Park",
   "en": "Yorkshire Wildlife Park",
@@ -29,8 +29,8 @@
    "bytes": 99124
   },
   "species.json": {
-   "sha256": "b1a813e823cc212c099275f512ab6d5991899b83967140650e06dd9e2d57b589",
-   "bytes": 283129
+   "sha256": "7ce49951697e4553c3a7159b644203d519cd2bf295e79efb9f712e2916923c42",
+   "bytes": 290306
   },
   "paths.geojson": {
    "sha256": "f0b5ad6660b84852dd0b8b3f9298c08ec150a974ec6a33bb0ef4eb599e56c1e0",
@@ -47,6 +47,158 @@
   "enclosures.geojson": {
    "sha256": "ea65b338489e51317c08c8c8f38650c263010f6ef29830ad377496491a12731e",
    "bytes": 32003
+  },
+  "calls/red-panda.m4a": {
+   "sha256": "225f1fa3ad4ee476b7e3e46de1762875e5d2bf2911c8a0b3f0a23c761e99ac9b",
+   "bytes": 26296
+  },
+  "calls/capybara.m4a": {
+   "sha256": "84550f47e796c64f09e0559ff9bfbb09e594ddc3afc8b59c159f84cf2f958ca8",
+   "bytes": 12261
+  },
+  "calls/lion.m4a": {
+   "sha256": "0b1824159a4075fa798c67c23e9bda8f1d40a495e48580a3ee5b3c1175f39a09",
+   "bytes": 27411
+  },
+  "calls/spotted-hyena.m4a": {
+   "sha256": "5cc2f56a4b3714fc5df68aba1df3e221a2a786a73cfb7f6bbf291aa6fcb538f9",
+   "bytes": 31336
+  },
+  "calls/gelada-monkey.webp": {
+   "sha256": "ec413f99ea00f2834af23226caa50491415b45773544c7c6696a47392818e710",
+   "bytes": 23412
+  },
+  "calls/lar-gibbon.webp": {
+   "sha256": "ee784ad453df7edab44222cc2836f538f794f8d24542da9e5200e1b0451acc92",
+   "bytes": 11024
+  },
+  "calls/giant-otter.webp": {
+   "sha256": "a0beeb3d0c2da7df49f577b1090cdb7a99d5d423cd596d5f05c633245b36f15d",
+   "bytes": 17160
+  },
+  "calls/forest-buffalo.webp": {
+   "sha256": "11f8ea7af571ff06eda19de3e3b8c401c4eaf8abbde2b946270b06da4bbf27a0",
+   "bytes": 28676
+  },
+  "calls/lar-gibbon.m4a": {
+   "sha256": "9e0fc717ac555aab351b2cc2aa4752a5e08a5b58451933e98407ad26582def6d",
+   "bytes": 37449
+  },
+  "calls/forest-buffalo.m4a": {
+   "sha256": "4ecefc150f992e4518ff503c82ac240bde8041facdc3570344870382e38cbc78",
+   "bytes": 14245
+  },
+  "calls/red-howler-monkey.webp": {
+   "sha256": "a8fb4f1d727f4f606aa8a64940139d3b18d110b904b92ae98e20995e8aa2b3ef",
+   "bytes": 20284
+  },
+  "calls/gelada-monkey.m4a": {
+   "sha256": "cce6710826ed161a40b6e89b77d103d12ccb5562c65586101f792cafc5cacadf",
+   "bytes": 11133
+  },
+  "calls/golden-lion-tamarin.m4a": {
+   "sha256": "08c005aa8fcab1d88c332cccbfc2f72fa18556e63a8ea9a5ee9154a2c61720c2",
+   "bytes": 21682
+  },
+  "calls/cheetah.m4a": {
+   "sha256": "f30ca2f46cd580c955a946b318917da77a3ce85147d5f687c7c6f69bef386278",
+   "bytes": 37083
+  },
+  "calls/camel.webp": {
+   "sha256": "c73e5b3e549a413940e9fc3fe7b4efb27dcbdb73a1c888e4c6502ddd063abe14",
+   "bytes": 26052
+  },
+  "calls/meerkat.webp": {
+   "sha256": "eb4289544146f32b723479aedc34e75c78e0547db77508cf97fb87a0afa6bbf1",
+   "bytes": 18982
+  },
+  "calls/giant-otter.m4a": {
+   "sha256": "edda17e62f428fdb202c73b96055f9d350b32afa540b32b56f756299b6dc304c",
+   "bytes": 35209
+  },
+  "calls/tiger.m4a": {
+   "sha256": "bd93d8a84d4e365ba75e80c0874cb9384989b6adac3ac4c577a97bbbc672b89e",
+   "bytes": 18695
+  },
+  "calls/camel.m4a": {
+   "sha256": "47eac339aca75b4973e52f40f8864c8e15ed7cdb64122e5da1744f3762375a53",
+   "bytes": 21528
+  },
+  "calls/golden-lion-tamarin.webp": {
+   "sha256": "e3607220a1d98a7ce3dc5e824bfdc558106793bc474d8baf4d2fc0cf5f7dd897",
+   "bytes": 14104
+  },
+  "calls/red-howler-monkey.m4a": {
+   "sha256": "c17893881ff7448be9ad6a61e6e8e006115e90f6b2c757392bf7e75c7bfb1b52",
+   "bytes": 21150
+  },
+  "calls/capybara.webp": {
+   "sha256": "adb0fe5a8ed173bb91f259dc4c070e1f199ee03114688baa0ef9c83f3d44dea2",
+   "bytes": 21980
+  },
+  "calls/maned-wolf.m4a": {
+   "sha256": "1d02379a1418b95bb2b1b47b277440652bd24a35f42c4643f661ea02cccb65e8",
+   "bytes": 22276
+  },
+  "calls/cheetah.webp": {
+   "sha256": "a98ece3e7f598aa293f6d342283b96d1a78f43bdda7c0e04d13f804bbf157802",
+   "bytes": 20910
+  },
+  "calls/ring-tailed-lemur.m4a": {
+   "sha256": "ca769c230ccba1ee331b585bb4f7fe47da34eb119b6f415275acf30c0798d32e",
+   "bytes": 33811
+  },
+  "calls/african-penguin.m4a": {
+   "sha256": "dc93cdf6b1f5af56f49ab9bf7920d48625afe087a59976a0df099ceb881d2d74",
+   "bytes": 34021
+  },
+  "calls/meerkat.m4a": {
+   "sha256": "8dedb14d57ddf25b7f27fd09c627f96c1f70fdd7342a5618f680497d97edac09",
+   "bytes": 25196
+  },
+  "calls/tiger.webp": {
+   "sha256": "b3050468ebf16b2f5a5d6552167a45992b4194a47ba59401a6cdbe86107b6aae",
+   "bytes": 26392
+  },
+  "calls/sea-lion.webp": {
+   "sha256": "887c32a1bcef9ac6010f78c1dda79333e7c4252cf0af3b3e15a1753c07d90879",
+   "bytes": 20030
+  },
+  "calls/lion.webp": {
+   "sha256": "a0960dcae8f6be47310389502e90da5234481da3cb4c25257523d8038329a03b",
+   "bytes": 16112
+  },
+  "calls/maned-wolf.webp": {
+   "sha256": "b46f14e5a94801e7be064b9649806085575f82fced6af4f6b601ee9ca5877984",
+   "bytes": 16026
+  },
+  "calls/african-penguin.webp": {
+   "sha256": "4c263d5c026fbb02b66c3c6012af94ee22faa71f50a89539e2c58f2c026c0b92",
+   "bytes": 23376
+  },
+  "calls/african-painted-dog.m4a": {
+   "sha256": "4efdb4b6b10238e3a9408cba328933eae0a3e90b620074f7df94c75d543419f5",
+   "bytes": 26997
+  },
+  "calls/african-painted-dog.webp": {
+   "sha256": "a307476716e49d9e5a145e39d7eaa6c1ba3016642a90e10a40f58efc3c20db04",
+   "bytes": 20430
+  },
+  "calls/spotted-hyena.webp": {
+   "sha256": "51f1b49883b54b07875a53906219d78596a7915cc9180204b84f5a978482b8b8",
+   "bytes": 21756
+  },
+  "calls/ring-tailed-lemur.webp": {
+   "sha256": "573dc7db42ffa53bc09a42ff3a1217844ff0fbc103da1c2290199ef7ee4f6f40",
+   "bytes": 15080
+  },
+  "calls/sea-lion.m4a": {
+   "sha256": "3c3fb5f39653526372e07c3fded033590d66505b0c0250ea78b846caefaa9728",
+   "bytes": 37693
+  },
+  "calls/red-panda.webp": {
+   "sha256": "4a5893d9db0d837a3487fe8a01d2d0d36d6feaf86e8f891cbb0fbbe970c8773f",
+   "bytes": 14228
   },
   "images/taxon-giraffa-camelopardalis-rothschildi.jpg": {
    "sha256": "2d5b8e938d5bd4f1ca310c39322f3bbcfed5d524c0db1726f311689cdd29befb",
@@ -3477,6 +3629,7 @@
   "features": 204,
   "viewpoints": 133,
   "images": 45,
+  "calls": 19,
   "catalogueEntries": 45,
   "audio": 810
  },
@@ -3487,7 +3640,7 @@
   "Biological research, scripts, licensed species images and recordings are linked once through the central taxon library.",
   "Automatic guide is on only where the zoo's own map or pages place the species in that enclosure; every other OSM enclosure is tap-only."
  ],
- "updatedAt": "2026-12-28T16:27:51Z",
+ "updatedAt": "2026-12-31T07:48:37Z",
  "website": "https://www.yorkshirewildlifepark.com/",
  "ticketShop": "https://bookings.yorkshirewildlifepark.com/book/admission/5"
 }
